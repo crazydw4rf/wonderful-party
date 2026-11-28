@@ -59,7 +59,12 @@ def download_file(url: str, file_name: str, out_dir: str = ".") -> str:
         while chunk := resp.read(65536):
             out_file.write(chunk)
 
-    print(f"Downloaded '{file_name}' ({os.path.getsize(out_path):,} bytes).")
+    size = os.path.getsize(out_path)
+    if size == 0:
+        os.remove(out_path)
+        raise RuntimeError(f"Downloaded '{file_name}' from {url} is empty (0 bytes).")
+
+    print(f"Downloaded '{file_name}' ({size:,} bytes).")
     return out_path
 
 
@@ -105,38 +110,42 @@ def ensure_freemote_tools():
                     os.chmod(fpath, current_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
 
 
+def _needs_download(path: str) -> bool:
+    return not os.path.exists(path) or os.path.getsize(path) == 0
+
+
 def ensure_game_binaries():
     os.makedirs(WORKSPACE_DIR, exist_ok=True)
 
-    if not os.path.exists(SCENARIO_BODY_PATH):
+    if _needs_download(SCENARIO_BODY_PATH):
         download_file(
             GAME_SCENARIO_FILE_URL[SCENARIO_BODY_FILENAME],
             SCENARIO_BODY_FILENAME,
             WORKSPACE_DIR,
         )
 
-    if not os.path.exists(SCENARIO_INFOPSB_PATH):
+    if _needs_download(SCENARIO_INFOPSB_PATH):
         download_file(
             GAME_SCENARIO_FILE_URL[SCENARIO_INFOPSB_FILENAME],
             SCENARIO_INFOPSB_FILENAME,
             WORKSPACE_DIR,
         )
 
-    if not os.path.exists(SCRIPT_BODY_PATH):
+    if _needs_download(SCRIPT_BODY_PATH):
         download_file(
             GAME_SCRIPT_FILE_URL[SCRIPT_BODY_FILENAME],
             SCRIPT_BODY_FILENAME,
             WORKSPACE_DIR,
         )
 
-    if not os.path.exists(SCRIPT_INFOPSB_PATH):
+    if _needs_download(SCRIPT_INFOPSB_PATH):
         download_file(
             GAME_SCRIPT_FILE_URL[SCRIPT_INFOPSB_FILENAME],
             SCRIPT_INFOPSB_FILENAME,
             WORKSPACE_DIR,
         )
 
-    if not os.path.exists(MOTION_MAIN_PATH):
+    if _needs_download(MOTION_MAIN_PATH):
         download_file(
             GAME_MOTION_FILE_URL[MOTION_MAIN_FILENAME],
             MOTION_MAIN_FILENAME,

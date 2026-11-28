@@ -56,16 +56,18 @@ FREEMOTE_DOWNLOAD_URL = {
     },
 }
 
+R2_PUBLIC_BASE_URL = "https://pub-beaf40f3da71480396bd470780ca5129.r2.dev"
+
 GAME_SCENARIO_FILE_URL = {
-    SCENARIO_BODY_FILENAME: "https://files.catbox.moe/eouffa.bin",
-    SCENARIO_INFOPSB_FILENAME: "https://files.catbox.moe/pl12v0.m",
+    SCENARIO_BODY_FILENAME: f"{R2_PUBLIC_BASE_URL}/scenario_body.bin",
+    SCENARIO_INFOPSB_FILENAME: f"{R2_PUBLIC_BASE_URL}/scenario_info.psb.m",
 }
 
 GAME_SCRIPT_FILE_URL = {
-    SCRIPT_BODY_FILENAME: "https://files.catbox.moe/i1p0it.bin",
-    SCRIPT_INFOPSB_FILENAME: "https://files.catbox.moe/al8flm.m",
+    SCRIPT_BODY_FILENAME: f"{R2_PUBLIC_BASE_URL}/script_body.bin",
+    SCRIPT_INFOPSB_FILENAME: f"{R2_PUBLIC_BASE_URL}/script_info.psb.m",
 }
 
 GAME_MOTION_FILE_URL = {
-    MOTION_MAIN_FILENAME: "https://files.catbox.moe/yg5gm3.m",
+    MOTION_MAIN_FILENAME: f"{R2_PUBLIC_BASE_URL}/motion/main.psb.m",
 }
