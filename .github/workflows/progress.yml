@@ -17,14 +17,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up uv
+        uses: astral-sh/setup-uv@main
         with:
           python-version: "3.13"
 
+      - name: Install Python dependencies
+        run: uv sync --locked
+
       - name: Calculate progress and update badges
-        run: |
-          python cli.py progress
+        run: uv run python cli.py progress
 
       - name: Commit updated badges
         uses: stefanzweifel/git-auto-commit-action@v5
