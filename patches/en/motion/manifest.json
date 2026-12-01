@@ -74,9 +74,9 @@
             ]
           },
           "0004": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "選択 / 決定 / 戻る",
+            "translation": "Select / Confirm / Back",
             "objects": [
               "YESNO"
             ],
@@ -90,9 +90,9 @@
             ]
           },
           "0005": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "次へ",
+            "translation": "Next",
             "objects": [
               "OK"
             ],
@@ -106,9 +106,9 @@
             ]
           },
           "0006": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "いいえ",
+            "translation": "No",
             "objects": [
               "bt_no"
             ],
@@ -122,9 +122,9 @@
             ]
           },
           "0007": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "はい",
+            "translation": "Yes",
             "objects": [
               "bt_yes"
             ],
@@ -138,9 +138,9 @@
             ]
           },
           "0008": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "次へ",
+            "translation": "Next",
             "objects": [
               "bt_next"
             ],
@@ -154,9 +154,9 @@
             ]
           },
           "0009": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "いいえ",
+            "translation": "No",
             "objects": [
               "bt_no"
             ],
@@ -171,9 +171,9 @@
             ]
           },
           "0010": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "はい",
+            "translation": "Yes",
             "objects": [
               "bt_yes"
             ],
@@ -188,9 +188,9 @@
             ]
           },
           "0011": {
-            "status": "untranslated",
-            "original": "",
-            "translation": "",
+            "status": "translated",
+            "original": "次へ",
+            "translation": "Next",
             "objects": [
               "bt_next"
             ],
