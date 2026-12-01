@@ -209,7 +209,8 @@ def ensure_raw_binaries_extracted():
     ]
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise RuntimeError(f"Raw extraction failed (code {res.returncode}):\n{res.stderr}")
+        err = res.stderr.strip() or res.stdout.strip()
+        raise RuntimeError(f"Raw extraction failed (code {res.returncode}):\n{err}")
 
 
 def ensure_raw_motion_extracted():
@@ -234,7 +235,8 @@ def ensure_raw_motion_extracted():
     ]
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise RuntimeError(f"Raw motion extraction failed (code {res.returncode}):\n{res.stderr}")
+        err = res.stderr.strip() or res.stdout.strip()
+        raise RuntimeError(f"Raw motion extraction failed (code {res.returncode}):\n{err}")
 
 
 def decompile_scenario():
@@ -253,7 +255,8 @@ def decompile_scenario():
     ]
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise RuntimeError(f"Decompilation failed (code {res.returncode}):\n{res.stderr}")
+        err = res.stderr.strip() or res.stdout.strip()
+        raise RuntimeError(f"Decompilation failed (code {res.returncode}):\n{err}")
     print("Decompilation complete.")
 
 
@@ -274,7 +277,8 @@ def decompile_motion():
     ]
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise RuntimeError(f"Motion decompilation failed (code {res.returncode}):\n{res.stderr}")
+        err = res.stderr.strip() or res.stdout.strip()
+        raise RuntimeError(f"Motion decompilation failed (code {res.returncode}):\n{err}")
     print("Motion decompilation complete.")
 
 
