@@ -3,6 +3,7 @@ import sys
 
 from .constants import SUPPORTED_LANGUAGES
 from .extractor import extract_all_patches
+from .motion import export_motion_templates, print_motion_status
 from .patcher import apply_patches, build_binaries
 from .progress import update_progress_and_badges
 from .scenario_list import show_scenario_progress
@@ -44,6 +45,55 @@ def main():
 
     # progress
     subparsers.add_parser("progress", help="Calculate progress statistics and update Shields.io badges")
+
+    # motion-export
+    motion_export_parser = subparsers.add_parser(
+        "motion-export",
+        help="Export classified motion PNG templates and HTML previews for Photoshop editing",
+    )
+    motion_export_parser.add_argument(
+        "--lang",
+        choices=list(SUPPORTED_LANGUAGES.keys()),
+        default="en",
+        help="Language patch overlay to highlight in preview.html (default: en)",
+    )
+
+    # motion-status
+    motion_status_parser = subparsers.add_parser(
+        "motion-status",
+        help="Show or sync motion UI sprite translation manifest (patches/{lang}/motion/manifest.json)",
+    )
+    motion_status_parser.add_argument(
+        "lang",
+        choices=list(SUPPORTED_LANGUAGES.keys()),
+        help="Target language code",
+    )
+    motion_status_parser.add_argument(
+        "--priority",
+        choices=["high", "medium", "low"],
+        default=None,
+        help="Filter by priority tier",
+    )
+    motion_status_parser.add_argument(
+        "--psb",
+        default=None,
+        help="Filter by PSB name (e.g. dialog.psb.m)",
+    )
+    motion_status_parser.add_argument(
+        "--todo",
+        action="store_true",
+        help="List only untranslated sprites",
+    )
+    motion_status_parser.add_argument(
+        "--sync",
+        action="store_true",
+        help="Sync/create patches/{lang}/motion/manifest.json from extracted PSBs before reporting",
+    )
+    motion_status_parser.add_argument(
+        "--json",
+        action="store_true",
+        help="Output machine-readable JSON for AI agents",
+    )
 
     # list
     list_parser = subparsers.add_parser(
@@ -109,6 +159,19 @@ def main():
 
     elif args.command == "progress":
         update_progress_and_badges()
+
+    elif args.command == "motion-export":
+        export_motion_templates(lang=args.lang)
+
+    elif args.command == "motion-status":
+        print_motion_status(
+            lang=args.lang,
+            priority=args.priority,
+            psb=args.psb,
+            todo_only=args.todo,
+            as_json=args.json,
+            sync=args.sync,
+        )
 
     elif args.command in ("list", "status"):
         if args.plain:

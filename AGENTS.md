@@ -7,13 +7,13 @@ The game uses M2's E-mote / PSB engine with MDF (Mersenne Twister encrypted Zlib
 
 ## Architecture
 
-- **Game Archive**: `scenario_body.bin` (data payload) and `scenario_info.psb.m` (archive catalog).
+- **Game Archives**: `scenario_body.bin` + `scenario_info.psb.m`, `motion_body.bin` + `motion_info.psb.m`, `script_body.bin` + `script_info.psb.m`.
 - **Tools**: FreeMote (`PsbDecompile` and `PsBuild`) in `workspace/tools/`.
 - **Extraction**:
-  - `workspace/extracted/scenario/` contains 501 decompiled AST JSON files (`*.scn.m.json`) and `.resx.json` sidecars.
-  - `workspace/raw/scenario/` contains 501 pre-extracted binary slices used for ultra-fast incremental repacking.
-- **Patches**: Small, semantic JSON patches stored in `patches/{lang}/{scenario_id}.scn.json`.
-- **Build Output**: Patched game binaries in `workspace/build/{lang}/` and rePatch zip bundles.
+  - `workspace/extracted/scenario/` (501 AST JSONs) and `workspace/raw/scenario/` (pre-extracted slices).
+  - `workspace/extracted/motion/` (36 decompiled motion PSBs) and `workspace/motion_templates/` (cropped sprite templates + `preview.html`).
+- **Patches**: Semantic JSONs in `patches/{lang}/{scenario_id}.scn.json`, UI sprites + `manifest.json` in `patches/{lang}/motion/`.
+- **Build Output**: Patched binaries in `workspace/build/{lang}/` (`patch_*`, `script_*`, and `--repatch` `rePatch/PCSG00786/`).
 
 ## Key Constants
 
@@ -78,16 +78,25 @@ Stored at `patches/{lang}/speakers.json`:
 - Automatically translates nameplates in dialogue lines (`scene['texts']`) and choice prompts (`selectInfo`).
 - Compound speakers (e.g. `"ココア＆チノ"`) are either mapped directly or automatically resolved via component lookup.
 
+## Motion UI Textures (`patches/{lang}/motion/`)
+
+- **Scope**: 21 translatable `RGBA4444_SW` atlases (`779` sprites across `20` PSBs; see `TRANSLATABLE_MOTION_TEXTURES` in `src/motion.py` and `workspace/motion_templates/index.html`).
+- **Editing Rule**: Export templates via `motion-export`, then save edited cropped sprites at `patches/{lang}/motion/{psb_name}/{src_key}/{icon_id}.png` (e.g. `dialog.psb.m/tex/0006.png`). Widening/resizing sprites is safe: `cli.py build` repacks atlases automatically and scales `originX`/`originY` (`origins.json` can override `originX`, `originY`, or `anchor`: `center`/`start`/`end`/`custom`).
+- **Multi-State Buttons**: Button states (`off`, `on`, `press`, `disable`) often map to separate `icon_id`s; inspect `state_groups.json` or `preview.html` so all states stay consistent.
+- **Agent Progress Manifest**: `patches/{lang}/motion/manifest.json` tracks every sprite's `status` (`untranslated`, `translated`, `proofread`, `skip`), `original`, and `translation`. Always update `manifest.json` alongside PNG edits and verify with `validate`.
+
 ## CLI Commands
 
 ```bash
-python cli.py setup                 # Bootstrap FreeMote tools and extract scenario data
-python cli.py extract <lang>        # Extract or sync patch templates from extracted JSONs
-python cli.py validate [lang]       # Validate patch syntax and original text integrity
-python cli.py apply <lang>          # Overlay patches onto staging workspace
-python cli.py build <lang> [--repatch] # Compile modified scenarios and pack release archives
-python cli.py progress              # Recalculate translation stats and update badges
-python cli.py list [lang]           # List per-scenario translation progress (interactive TUI/pager)
+uv run python cli.py setup                 # Bootstrap tools, game binaries, raw slices, and motion templates
+uv run python cli.py extract <lang>        # Extract or sync scenario patch templates
+uv run python cli.py validate [lang]       # Validate scenario JSONs, motion PNGs, origins.json, and manifest.json
+uv run python cli.py apply <lang>          # Overlay scenario patches onto staging workspace
+uv run python cli.py build <lang> [--repatch] # Compile scenario + motion patches and pack release/rePatch zips
+uv run python cli.py motion-export [--lang <lang>] # Export sprite PNGs, metadata, and HTML previews
+uv run python cli.py motion-status <lang> [--priority high|medium|low] [--psb <name>] [--todo] [--sync] [--json]
+uv run python cli.py progress              # Recalculate scenario translation stats and update badges
+uv run python cli.py list [lang]           # List per-scenario translation progress (interactive TUI/pager)
 ```
 
 ## Agent Guidelines

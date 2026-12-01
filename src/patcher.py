@@ -15,6 +15,9 @@ from .constants import (
     BUILD_DIR,
     MDF_KEY,
     MDF_KEY_LEN,
+    MOTION_BODY_FILENAME,
+    MOTION_EXTRACTED_DIR,
+    MOTION_INFOPSB_FILENAME,
     MOTION_MAIN_FILENAME,
     MOTION_MAIN_PATH,
     PATCH_BODY_FILENAME,
@@ -32,7 +35,18 @@ from .constants import (
     SPEAKERS_FILENAME,
     TITLE_ID,
 )
-from .utils import ensure_game_binaries, get_psbuild_path
+from .motion import (
+    find_texture_filename_for_source_key,
+    get_patched_motion_psbs,
+    repack_motion_atlas,
+)
+from .utils import (
+    decompile_motion,
+    ensure_game_binaries,
+    ensure_raw_motion_extracted,
+    get_psbuild_path,
+    verify_motion_decompiled,
+)
 
 
 def translate_speaker(orig_spk: Optional[str], speaker_map: Dict[str, Any]) -> Optional[str]:
@@ -348,6 +362,121 @@ def apply_patches(lang: str, pretty: bool = True) -> List[str]:
     return modified_files
 
 
+def _compile_single_motion_psb(
+    psb_name: str,
+    patch_info: Dict[str, Any],
+    staging_dir: str,
+    patch_motion_dir: str,
+    psbuild: str,
+) -> str:
+    src_json = os.path.join(MOTION_EXTRACTED_DIR, f"{psb_name}.json")
+    src_resx = os.path.join(MOTION_EXTRACTED_DIR, f"{psb_name}.resx.json")
+    src_tex_dir = os.path.join(MOTION_EXTRACTED_DIR, psb_name)
+    if not os.path.exists(src_json):
+        raise FileNotFoundError(f"Base motion JSON not found for '{psb_name}': {src_json}")
+
+    psb_stage = os.path.join(staging_dir, psb_name)
+    os.makedirs(psb_stage, exist_ok=True)
+    dst_json = os.path.join(psb_stage, f"{psb_name}.json")
+    dst_resx = os.path.join(psb_stage, f"{psb_name}.resx.json")
+    shutil.copy2(src_json, dst_json)
+    if os.path.exists(src_resx):
+        shutil.copy2(src_resx, dst_resx)
+
+    dst_tex_dir = os.path.join(psb_stage, psb_name)
+    if os.path.exists(src_tex_dir):
+        shutil.copytree(src_tex_dir, dst_tex_dir, dirs_exist_ok=True)
+    else:
+        os.makedirs(dst_tex_dir, exist_ok=True)
+
+    for atlas_path in patch_info["atlases"]:
+        shutil.copy2(atlas_path, os.path.join(dst_tex_dir, os.path.basename(atlas_path)))
+
+    sprite_groups = patch_info["sprite_groups"]
+    if sprite_groups:
+        with open(dst_json, "r", encoding="utf-8") as jf:
+            psb_data = json.load(jf)
+        with open(dst_resx, "r", encoding="utf-8") as rf:
+            resx_data = json.load(rf)
+
+        for src_key, grp in sprite_groups.items():
+            tex_fn = find_texture_filename_for_source_key(psb_data, resx_data, src_key)
+            if not tex_fn:
+                raise ValueError(f"Could not resolve texture file for '{psb_name}/{src_key}'")
+            origins = None
+            if grp["origins_path"]:
+                with open(grp["origins_path"], "r", encoding="utf-8") as of:
+                    origins = json.load(of)
+            repack_motion_atlas(
+                psb_data,
+                src_key,
+                os.path.join(dst_tex_dir, tex_fn),
+                grp["sprites"],
+                origins,
+            )
+
+        with open(dst_json, "w", encoding="utf-8") as jf:
+            json.dump(psb_data, jf, ensure_ascii=False, separators=(",", ":"))
+
+    out_psb = os.path.join(patch_motion_dir, psb_name)
+    res = subprocess.run([psbuild, dst_json, "-o", out_psb], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if res.returncode != 0:
+        err = res.stderr.strip() or res.stdout.strip()
+        raise RuntimeError(f"Failed to compile motion '{psb_name}':\n{err}")
+
+    return psb_name
+
+
+def _build_motion_patches(
+    lang: str,
+    build_lang_dir: str,
+    patch_motion_dir: str,
+    psbuild: str,
+    jobs: Optional[int] = None,
+) -> List[str]:
+    os.makedirs(patch_motion_dir, exist_ok=True)
+    shutil.copy2(MOTION_MAIN_PATH, os.path.join(patch_motion_dir, MOTION_MAIN_FILENAME))
+
+    patched_motion = get_patched_motion_psbs(lang)
+    if not patched_motion:
+        return []
+
+    if not verify_motion_decompiled():
+        decompile_motion()
+
+    staging_dir = os.path.join(build_lang_dir, "motion_staging")
+    if os.path.exists(staging_dir):
+        shutil.rmtree(staging_dir)
+    os.makedirs(staging_dir, exist_ok=True)
+
+    worker_count = _resolve_compile_workers(jobs, len(patched_motion))
+    print(f"Compiling {len(patched_motion)} patched motion PSB(s) (workers: {worker_count})...")
+    compiled: List[str] = []
+    try:
+        with ThreadPoolExecutor(max_workers=worker_count) as executor:
+            futures = {
+                executor.submit(
+                    _compile_single_motion_psb,
+                    psb_name,
+                    patch_info,
+                    staging_dir,
+                    patch_motion_dir,
+                    psbuild,
+                ): psb_name
+                for psb_name, patch_info in patched_motion.items()
+            }
+            try:
+                for future in as_completed(futures):
+                    compiled.append(future.result())
+            except Exception:
+                executor.shutdown(wait=False, cancel_futures=True)
+                raise
+    finally:
+        shutil.rmtree(staging_dir, ignore_errors=True)
+
+    return compiled
+
+
 def build_binaries(lang: str, repatch: bool = False, jobs: Optional[int] = None) -> Dict[str, str]:
     psbuild = get_psbuild_path()
     build_lang_dir = os.path.join(BUILD_DIR, lang)
@@ -378,8 +507,9 @@ def build_binaries(lang: str, repatch: bool = False, jobs: Optional[int] = None)
 
     ensure_game_binaries()
     patch_motion_dir = os.path.join(build_lang_dir, "patch", "motion")
-    os.makedirs(patch_motion_dir, exist_ok=True)
-    shutil.copy2(MOTION_MAIN_PATH, os.path.join(patch_motion_dir, MOTION_MAIN_FILENAME))
+    patched_motion_names = _build_motion_patches(
+        lang, build_lang_dir, patch_motion_dir, psbuild, jobs=jobs
+    )
 
     print("Building patch archive (patch_info.psb.m & patch_body.bin)...")
     patch_info_json = {
@@ -483,12 +613,60 @@ def build_binaries(lang: str, repatch: bool = False, jobs: Optional[int] = None)
         artifacts["scenario_body"] = out_scenario_body
         artifacts["scenario_info"] = out_scenario_info
 
+        out_motion_body = None
+        out_motion_info = None
+        if patched_motion_names:
+            print("Repacking full motion archive for rePatch (motion_info.psb.m & motion_body.bin)...")
+            ensure_raw_motion_extracted()
+            build_motion_dir = os.path.join(build_lang_dir, "motion")
+            shutil.copytree(os.path.join(RAW_DIR, "motion"), build_motion_dir, dirs_exist_ok=True)
+            shutil.copy2(
+                os.path.join(RAW_DIR, f"{MOTION_INFOPSB_FILENAME}.json"),
+                os.path.join(build_lang_dir, f"{MOTION_INFOPSB_FILENAME}.json"),
+            )
+            shutil.copy2(
+                os.path.join(RAW_DIR, f"{MOTION_INFOPSB_FILENAME}.resx.json"),
+                os.path.join(build_lang_dir, f"{MOTION_INFOPSB_FILENAME}.resx.json"),
+            )
+            for psb_name in patched_motion_names:
+                slice_name = psb_name[:-6] if psb_name.endswith(".psb.m") else psb_name
+                shutil.copy2(
+                    os.path.join(patch_motion_dir, psb_name),
+                    os.path.join(build_motion_dir, slice_name),
+                )
+
+            motion_info_json = os.path.join(build_lang_dir, f"{MOTION_INFOPSB_FILENAME}.json")
+            pack_motion_cmd = [
+                psbuild,
+                "info-psb",
+                "-k",
+                MDF_KEY,
+                "-l",
+                str(MDF_KEY_LEN),
+                "-b",
+                MOTION_BODY_FILENAME,
+                "-o",
+                build_lang_dir,
+                motion_info_json,
+            ]
+            pack_m_res = subprocess.run(pack_motion_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+            if pack_m_res.returncode != 0:
+                raise RuntimeError(f"Failed to pack motion archive:\n{pack_m_res.stderr}")
+
+            out_motion_body = os.path.join(build_lang_dir, MOTION_BODY_FILENAME)
+            out_motion_info = os.path.join(build_lang_dir, MOTION_INFOPSB_FILENAME)
+            artifacts["motion_body"] = out_motion_body
+            artifacts["motion_info"] = out_motion_info
+
         repatch_zip_path = os.path.join(build_lang_dir, f"wonderful-party-repatch-{lang}.zip")
         with zipfile.ZipFile(repatch_zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
-            arc_body = f"rePatch/{TITLE_ID}/{SCENARIO_BODY_FILENAME}"
-            arc_info = f"rePatch/{TITLE_ID}/{SCENARIO_INFOPSB_FILENAME}"
-            zf.write(out_scenario_body, arc_body)
-            zf.write(out_scenario_info, arc_info)
+            zf.write(out_scenario_body, f"rePatch/{TITLE_ID}/{SCENARIO_BODY_FILENAME}")
+            zf.write(out_scenario_info, f"rePatch/{TITLE_ID}/{SCENARIO_INFOPSB_FILENAME}")
+            zf.write(out_script_body, f"rePatch/{TITLE_ID}/{SCRIPT_BODY_FILENAME}")
+            zf.write(out_script_info, f"rePatch/{TITLE_ID}/{SCRIPT_INFOPSB_FILENAME}")
+            if out_motion_body and out_motion_info:
+                zf.write(out_motion_body, f"rePatch/{TITLE_ID}/{MOTION_BODY_FILENAME}")
+                zf.write(out_motion_info, f"rePatch/{TITLE_ID}/{MOTION_INFOPSB_FILENAME}")
         artifacts["zip_repatch"] = repatch_zip_path
 
     print(f"Build complete for '{lang}'!")

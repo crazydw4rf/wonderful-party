@@ -14,7 +14,13 @@ from .constants import (
     GAME_SCRIPT_FILE_URL,
     INFOPSB_JSON_PATH,
     MDF_KEY,
+    MDF_KEY_LEN,
+    MOTION_BODY_FILENAME,
+    MOTION_BODY_PATH,
     MOTION_DIR,
+    MOTION_EXTRACTED_DIR,
+    MOTION_INFOPSB_FILENAME,
+    MOTION_INFOPSB_PATH,
     MOTION_MAIN_FILENAME,
     MOTION_MAIN_PATH,
     OUT_EXTRACTED_DIR,
@@ -145,6 +151,20 @@ def ensure_game_binaries():
             WORKSPACE_DIR,
         )
 
+    if _needs_download(MOTION_BODY_PATH):
+        download_file(
+            GAME_MOTION_FILE_URL[MOTION_BODY_FILENAME],
+            MOTION_BODY_FILENAME,
+            WORKSPACE_DIR,
+        )
+
+    if _needs_download(MOTION_INFOPSB_PATH):
+        download_file(
+            GAME_MOTION_FILE_URL[MOTION_INFOPSB_FILENAME],
+            MOTION_INFOPSB_FILENAME,
+            WORKSPACE_DIR,
+        )
+
     if _needs_download(MOTION_MAIN_PATH):
         download_file(
             GAME_MOTION_FILE_URL[MOTION_MAIN_FILENAME],
@@ -160,6 +180,13 @@ def verify_scenario_decompiled() -> bool:
         return False
     scn_files = [f for f in os.listdir(SCENARIO_EXTRACTED_DIR) if f.endswith(".scn.m.json")]
     return len(scn_files) >= 500
+
+
+def verify_motion_decompiled() -> bool:
+    if not os.path.exists(MOTION_EXTRACTED_DIR):
+        return False
+    psb_files = [f for f in os.listdir(MOTION_EXTRACTED_DIR) if f.endswith(".psb.m.json")]
+    return len(psb_files) >= 35
 
 
 def ensure_raw_binaries_extracted():
@@ -185,6 +212,31 @@ def ensure_raw_binaries_extracted():
         raise RuntimeError(f"Raw extraction failed (code {res.returncode}):\n{res.stderr}")
 
 
+def ensure_raw_motion_extracted():
+    raw_motion_dir = os.path.join(RAW_DIR, "motion")
+    raw_info_json = os.path.join(RAW_DIR, f"{MOTION_INFOPSB_FILENAME}.json")
+    if os.path.exists(raw_motion_dir) and len(os.listdir(raw_motion_dir)) >= 35 and os.path.exists(raw_info_json):
+        return
+
+    print("Extracting raw motion binary slices...")
+    psbdecompile = get_psbdecompile_path()
+    cmd = [
+        psbdecompile,
+        "info-psb",
+        "-k",
+        MDF_KEY,
+        "-l",
+        str(MDF_KEY_LEN),
+        "-raw",
+        MOTION_INFOPSB_PATH,
+        "-o",
+        RAW_DIR,
+    ]
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if res.returncode != 0:
+        raise RuntimeError(f"Raw motion extraction failed (code {res.returncode}):\n{res.stderr}")
+
+
 def decompile_scenario():
     print("Decompiling scenario archive with FreeMote...")
     psbdecompile = get_psbdecompile_path()
@@ -205,6 +257,27 @@ def decompile_scenario():
     print("Decompilation complete.")
 
 
+def decompile_motion():
+    print("Decompiling motion archive with FreeMote...")
+    psbdecompile = get_psbdecompile_path()
+    cmd = [
+        psbdecompile,
+        "info-psb",
+        "-k",
+        MDF_KEY,
+        "-l",
+        str(MDF_KEY_LEN),
+        "-a",
+        MOTION_INFOPSB_PATH,
+        "-o",
+        OUT_EXTRACTED_DIR,
+    ]
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if res.returncode != 0:
+        raise RuntimeError(f"Motion decompilation failed (code {res.returncode}):\n{res.stderr}")
+    print("Motion decompilation complete.")
+
+
 def ensure_workspace_setup():
     for d in [WORKSPACE_DIR, TOOLS_DIR, CACHE_DIR, OUT_EXTRACTED_DIR, RAW_DIR]:
         os.makedirs(d, exist_ok=True)
@@ -212,8 +285,15 @@ def ensure_workspace_setup():
     ensure_freemote_tools()
     ensure_game_binaries()
     ensure_raw_binaries_extracted()
+    ensure_raw_motion_extracted()
 
     if not verify_scenario_decompiled():
         decompile_scenario()
+
+    if not verify_motion_decompiled():
+        decompile_motion()
+
+    from .motion import export_motion_templates
+    export_motion_templates()
 
     print("Workspace is ready.")

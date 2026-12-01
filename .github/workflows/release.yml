@@ -20,22 +20,23 @@ jobs:
         with:
           dotnet-version: "9.0.x"
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up uv
+        uses: astral-sh/setup-uv@main
         with:
           python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python dependencies
+        run: uv sync --locked
 
       - name: Bootstrap workspace
-        run: |
-          python cli.py setup
+        run: uv run python cli.py setup
 
       - name: Build English patches
-        run: |
-          python cli.py build en --repatch
+        run: uv run python cli.py build en --repatch
 
       - name: Build Indonesian patches
-        run: |
-          python cli.py build id --repatch
+        run: uv run python cli.py build id --repatch
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
