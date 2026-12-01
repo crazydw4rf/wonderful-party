@@ -7,7 +7,7 @@
       "sources": {
         "tex": {
           "0000": {
-            "status": "untranslated",
+            "status": "skip",
             "original": "",
             "translation": "",
             "objects": [
@@ -21,7 +21,7 @@
             ]
           },
           "0001": {
-            "status": "untranslated",
+            "status": "skip",
             "original": "",
             "translation": "",
             "objects": [
@@ -39,7 +39,7 @@
             ]
           },
           "0002": {
-            "status": "untranslated",
+            "status": "skip",
             "original": "",
             "translation": "",
             "objects": [
@@ -58,7 +58,7 @@
             ]
           },
           "0003": {
-            "status": "untranslated",
+            "status": "skip",
             "original": "",
             "translation": "",
             "objects": [
@@ -205,7 +205,7 @@
             ]
           },
           "0012": {
-            "status": "untranslated",
+            "status": "skip",
             "original": "",
             "translation": "",
             "objects": [
