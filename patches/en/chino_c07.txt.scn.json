@@ -6,116 +6,116 @@
         "0": {
           "speaker": "リゼ",
           "original": "止まれ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Halt!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "え？　どうかしたの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What's wrong?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "目標の足が止まった。\\nどうやら目的地に着いたようだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The target has stopped moving.\\nLooks like she's reached her destination.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "え？　でもここって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Wait, isn't this...",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア（Ｍ）",
           "original": "（甘兎庵だよね？\\n　わざわざ秘密にしてまで甘兎庵に？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Ama Usa An, right?\\nShe went out of her way to keep coming\\nhere a secret?)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "こんにちは、千夜さん。\\n今日もよろしくお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hello, Chiya-san.\\nThank you again for today.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "千夜",
           "original": "待ってたわ。\\n今日も頑張りましょうね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I've been waiting for you.\\nLet's do our best again today.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "はい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "チノちゃん、お店の中に入っていったね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan just went inside the shop.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "何か話していたが、\\nさすがに聞き取れなかったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "They were talking about something, but\\nI couldn't make it out from here.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "ともかく、これで結論が出た。\\nチノはバイトを早上がりして\\n甘兎庵に来ていたわけだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Anyway, that settles it.\\nChino's been leaving her shift early\\nto come to Ama Usa An.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア",
           "original": "むむむ～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmmmm...",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "そんな顔するな、ココア。\\nよかったじゃないか、トラブルに\\n巻き込まれたりしていなかったんだし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't make that face, Cocoa.\\nIsn't it a relief? At least she's not\\ncaught up in any trouble.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "でも、甘兎庵に行くなら\\n私も誘ってくれればよかったのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, if she was going to Ama Usa An,\\nshe could've invited me along too.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "リゼ",
           "original": "そんなことで怒るなよ。\\n１人で来たい時だってあるだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't get sulky over that.\\nPeople want to visit places alone\\nsometimes, right?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "……はっ！\\nそうだよ、逆に考えてみると、私に黙ったまま\\n甘兎庵に行かなくちゃならないってことで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Gasp!\\nWait--flip that around! That means she\\nhad to come to Ama Usa An behind my back...",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "ココア",
           "original": "まさかこれは、\\n本当は私じゃなくて千夜ちゃんの妹に\\nなりたかったってこと！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't tell me...\\nShe actually wants to be Chiya-chan's\\nlittle sister instead of mine?!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "リゼ",
           "original": "どう受け取ったらそういう考えになるんだ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How on earth did you jump to that\\nconclusion?!",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ココア（Ｍ）",
           "original": "（ど、どうしよう？\\n　私はどうしたら……！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wh-What do I do?\\nWhat should I do...!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -123,24 +123,24 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（ど、どうしよう？\\n　私はどうしたら……！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Wh-What do I do?\\nWhat should I do...!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "チノちゃんに真相を聞かなくちゃ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I have to ask Chino-chan the truth!",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "少し様子を見てみよっか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's watch and see for a bit.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "ま、まずは落ち着かなくちゃ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "F-First, I need to calm down!",
+          "status": "machine_translated"
         }
       }
     },
@@ -149,38 +149,38 @@
         "0": {
           "speaker": "ココア",
           "original": "チノちゃんに真相を聞かなくちゃ！\\n私、行ってくる！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I have to ask Chino-chan the truth!\\nI'm going in!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "待て！　落ち着け、ココア！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hold on! Calm down, Cocoa!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "止めないで、リゼちゃん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't stop me, Rize-chan!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "いざとなったら、千夜ちゃんと私、\\nどっちがお姉ちゃんにふさわしいか、\\nはっきりさせるんだから！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If it comes to it, Chiya-chan and I will\\nsettle once and for all who's worthy of\\nbeing her big sister!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "だから、落ち着け！\\nまだ店の中に入っていっただけだ。\\nもう少し様子を見てみよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I said calm down!\\nAll she did was walk inside the shop.\\nLet's watch a little longer first.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "……うん、わかった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Okay, fine.",
+          "status": "machine_translated"
         }
       }
     },
@@ -189,8 +189,8 @@
         "0": {
           "speaker": "ココア",
           "original": "少し様子を見てみよっか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's watch and see for a bit.",
+          "status": "machine_translated"
         }
       }
     },
@@ -199,32 +199,32 @@
         "0": {
           "speaker": "リゼ",
           "original": "お？　そんな冷静な判断をするとは\\n思わなかったよ。\\nココアも成長したな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh? Didn't expect such a level-headed\\ncall from you. You've really grown,\\nCocoa.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "と、と、と、当然だよ？\\nきっと、これは、その、な、な、何かの間違いで\\nチノちゃんは、わ、私の妹なんだからね！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "O-O-O-Of course I have!\\nTh-This has gotta be some kind of mistake,\\nbecause Chino-chan is m-my little sister!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "全然冷静じゃない！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're not level-headed at all!!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "い、いざとなったら、千夜ちゃんと\\n真のお姉ちゃんの座を賭けた\\n勝負だってする覚悟だよ～！！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-If it comes to it, I'm ready to duel\\nChiya-chan for the throne of the one\\ntrue big sister!!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "落ち着け、ココア！\\nそんな大声出したら見つかるだろ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Calm down, Cocoa!\\nKeep shouting like that and we'll get\\ncaught!",
+          "status": "machine_translated"
         }
       }
     },
@@ -233,8 +233,8 @@
         "0": {
           "speaker": "ココア",
           "original": "ま、まずは落ち着かなくちゃ！\\n真のお姉ちゃんは、どんな時でも\\n妹を信じてあげるものなんだからね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "F-First, I need to calm down!\\nA true big sister always believes in her\\nlittle sister, no matter what.",
+          "status": "machine_translated"
         }
       }
     },
@@ -243,26 +243,26 @@
         "0": {
           "speaker": "リゼ",
           "original": "ああ、そうだ。\\nチノだって、何か考えがあって\\n黙っていたんだろうからな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that's right.\\nChino must have had her own reasons\\nfor keeping quiet about this.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "それを見極めて、きちんと対応しよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's figure out what's going on and\\nhandle it properly.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "うん！\\nリゼちゃん、うかつな行動は禁物だよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right!\\nNo rash moves, okay, Rize-chan?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "その言葉、そっくりそのままお前に返すよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sending those exact words right back\\nat you.",
+          "status": "machine_translated"
         }
       }
     },
@@ -271,326 +271,326 @@
         "0": {
           "speaker": "ココア",
           "original": "……はっ！？\\nもしかして……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Gasp!?\\nCould it be...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "チノちゃん、\\n甘兎で食べた甘味の代金が払えなくて、\\nバイトしてお金を返してるとか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What if Chino-chan couldn't pay her tab\\nfor sweets at Ama Usa, so she's working\\nit off part-time?!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "あのな……\\nどれだけ暴飲暴食したらそうなるんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come on...\\nHow much would she have to binge-eat\\nfor that to happen?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "ともかく中を観察してみよう。\\nいいか、見つからないように慎重に覗くんだぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Anyway, let's check inside.\\nRemember, peek carefully so we don't\\nget spotted.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "チノちゃんはどこに……\\nあれ？　客席にいない？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Where's Chino-chan...\\nHuh? She's not in the seating area?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "いた！\\nあっちだ、カウンターの中だ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There she is!\\nOver there, behind the counter.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "材料は、手早く混ぜる……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mix the ingredients quickly...",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "千夜",
           "original": "そうでしてよ、チノさん！\\nですが、決して乱暴にしてはいけません。\\n荒いとスポンジがふっくらとしないのですわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Precisely so, Miss Chino!\\nHowever, you must never be rough with it.\\nHandle it harshly and it won't rise fluffy.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "はい。\\nだいぶ、コツがつかめてきた気がします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes.\\nI think I'm starting to get the hang of it.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "千夜",
           "original": "まだまだでしてよ！\\n確かに、ここ数日の成長は素晴らしいですが\\n油断は禁物ですわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not nearly yet, my dear!\\nYour progress these past few days has been\\nsplendid, but never let your guard down.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "は、はい。\\nそうですね、\\n慣れてきた時の油断こそが危険です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yes.\\nYou're right--getting careless once you're\\ncomfortable is the biggest danger.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "これは……\\nチノ、ケーキの作り方を習いに来ていたのか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This is...\\nChino's been coming here to learn how\\nto bake a cake.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "ココア",
           "original": "そ、そんな……。\\n私じゃなくて……千夜ちゃんに……！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No way...\\nNot from me... but from Chiya-chan...!",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "これでいいですか？\\n千夜お姉ちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is this good, Chiya-onee-chan?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "千夜",
           "original": "ええ。\\n上手にできたわね、チノちゃん。\\nはい、褒めてあげる。なでなで。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, you did wonderfully, Chino-chan.\\nHere, you deserve some praise. Pat, pat.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "あ、ありがとうございます。\\nでも、お姉ちゃんの教え方が上手なおかげですよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-Thank you.\\nIt's all thanks to how well you teach me,\\nOnee-chan.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "千夜",
           "original": "あら、そんな。\\n嬉しいわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my, you flatter me.\\nThat makes me so happy.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "私……このまま、千夜お姉ちゃんと\\nずっと一緒にいたいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I want to stay with you forever like this,\\nChiya-onee-chan.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "千夜",
           "original": "私もよ。\\nやっぱりチノちゃん、\\nうちの子になっちゃったらどうかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Me too. Honestly, Chino-chan, why don't\\nyou just come live with us?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "はい、ぜひ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I'd love to...",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "ココア",
           "original": "うわあああああん！\\nチノちゃんを取られちゃう～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Waaaaah!\\nShe's going to steal Chino-chan away!",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "うわっ！？　いきなりなんだ！\\nケーキ作りを習ってるだけじゃないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa!? What's gotten into you?!\\nShe's just learning how to bake a cake.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "だって！\\nあんなに楽しそうにしてるんだよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "But!\\nThey look like they're having so much fun!",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "リゼ",
           "original": "楽しそう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Having fun?",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "焼く時は、オーブンの温度も大事ですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oven temperature is important when\\nbaking too, right?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "千夜",
           "original": "そうですよ、温度管理はしっかりと！\\nでなければすべてが\\n台無しになってしまいましてよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed--mind the temperature carefully!\\nOtherwise, all your hard work will go\\nstraight to ruin, you know!",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "リゼ",
           "original": "どこがだ？\\n２人ともすごく真剣じゃないか。\\nよく見てみろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Where do you see \"fun\"?\\nThey\\'re both dead serious. Look closely.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "ココア",
           "original": "よく見てるよ～！\\nほら、今だって仲良さそうに話してるよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I am looking closely!\\nSee, they're chatting away so happily\\nright now!",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "リゼ",
           "original": "……ココア、お前、\\n心配のしすぎで疲れてるんだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Cocoa, you've worried yourself\\ninto exhaustion, haven't you.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "しかし、なんでまたケーキなんて作ってるんだ？\\n甘味処の甘兎で洋菓子？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, why on earth is she baking a cake?\\nWestern pastries at Ama Usa, a Japanese\\nsweets shop?",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "シャロ",
           "original": "あの……もしかして、リゼ先輩？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um... could that be you, Rize-senpai?",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "リゼ",
           "original": "うわっ！？\\nだ、誰だ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa!?\\nWh-Who's there?!",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "ココア",
           "original": "あ、シャロちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, Sharo-chan.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "シャロ",
           "original": "や、やっぱり、リゼ先輩！\\n先輩が千夜の家を覗きなんて、\\nそんな、どういうことですか……！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-It really is you, Rize-senpai!\\nWhy are you peeping into Chiya's house?!\\nWh-What's going on here...?!",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "リゼ",
           "original": "待て！　誤解だ！\\nこれは諜報活動だ！\\nれっきとした理由があるんだよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait! You've got the wrong idea!\\nThis is an intelligence mission!\\nI have a perfectly good reason for it!",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "シャロ",
           "original": "へっ？\\n理由……ですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?\\nA... reason?",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "シャロ",
           "original": "ああ、もしかして、リゼ先輩たちも\\n味見役として呼ばれたんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, wait--were you two invited here to\\nbe taste testers too, Rize-senpai?",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "ココア",
           "original": "え？　味見役？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Taste testers?",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "シャロ",
           "original": "え？　違うの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait, you weren't?",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "リゼ",
           "original": "シャロ。\\nちょっと話を聞かせてもらおうか。\\n正直に言った方が身のためだぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo.\\nLet's have a little chat.\\nIt'll go easier on you if you come clean.",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "シャロ",
           "original": "はいっ！\\nリゼ先輩の尋問でしたら喜んでっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, ma'am!\\nIf Rize-senpai's interrogating me,\\nI'll gladly talk!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "リゼ",
           "original": "喜ぶのか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're happy about it?!",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "シャロ",
           "original": "――というわけで、チノちゃんが\\nクリスマスケーキを作る練習をしていて、\\n私が味見をしているんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "--So anyway, Chino-chan's been practicing\\nmaking a Christmas cake, and I've been\\ndoing the taste-testing.",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "リゼ",
           "original": "なるほどなぁ。\\nそういうわけだったのか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see.\\nSo that's what it was all about.",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "シャロ",
           "original": "おかげで食費が浮くのは助かるんですが……\\nケーキはカロリーが高いから\\nちょっと体重が心配で……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Saving on food bills is a huge help, but...\\nCake is so high in calories that I'm a\\nlittle worried about my weight...",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "シャロ",
           "original": "って、それはいいとして、\\nなので、今日はリゼ先輩たちも\\n呼ばれたと思ったんですけど、違うんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Anyway, never mind that. I figured you\\ntwo were invited today as well,\\nRize-senpai. Were you not?",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "リゼ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "シャロ",
           "original": "先輩？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Senpai?",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "リゼ",
           "original": "なあ、シャロ。\\n私たちのことは内緒にしてもらえないか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Sharo.\\nCould you keep quiet about seeing us here?",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "シャロ",
           "original": "あ、はい。\\nそれは構いませんけど……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, sure.\\nI don't mind, but...",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "ココア",
           "original": "うん、そうだね。\\nチノちゃん、きっと、私たちのために\\n内緒で頑張ってるんだもん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that's right.\\nChino-chan's working hard in secret for\\nour sake, after all.",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "ココア",
           "original": "やっぱり、リゼちゃんの言うとおりだったね。\\n見守ることも姉として重要なんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You were right after all, Rize-chan.\\nWatching over her quietly is an important\\npart of being a big sister.",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "シャロ",
           "original": "え？　なんの話？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What are you talking about?",
+          "status": "machine_translated"
         },
         "53": {
           "speaker": "ココア（Ｍ）",
           "original": "（チノちゃん、ファイトだよ！\\n　クリスマスパーティー、楽しみにしてるからね）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(You can do it, Chino-chan!\\nI'm really looking forward to the\\nChristmas party!)",
+          "status": "machine_translated"
         }
       }
     }

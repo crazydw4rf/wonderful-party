@@ -6,272 +6,272 @@
         "0": {
           "speaker": "タカヒロ",
           "original": "よっと。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There we go.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "ありがとうございます。\\n朝からすみません、ココアさんを運んでもらって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nI'm sorry to make you carry Cocoa-san\\nfirst thing in the morning.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "タカヒロ",
           "original": "まさか床で寝ているとはな。\\nココア君、よっぽど疲れていたのか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Never thought I'd find her asleep on\\nthe floor. Cocoa-kun must've been\\npretty worn out.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "そうですね。\\n運ばれている間も目を覚ましませんでしたから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. She didn't even wake up while\\nyou were carrying her.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "タカヒロ",
           "original": "それじゃ、チノ、あとは頼んだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well then, I'll leave the rest to you,\\nChino.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "すー……すー……。\\nすー……すー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Zzz... zzz...\\nZzz... zzz...",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "もう……。\\n人の気も知らずに、幸せそうに寝てますね。\\n本当にびっくりしたんですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good grief...\\nSleeping so peacefully without a care.\\nYou really gave me a fright, you know.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "（んっ……もう朝ですか……？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Mm... Is it morning already...?)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "（昨日は、楽しいパーティーでした……。\\n　みんなをおもてなしできて本当によかった）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Yesterday's party was so much fun...\\nI'm really glad I could play host\\nfor everyone.)",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "（……あれ？　何か、置いてある？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Huh? Is something sitting there?)",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "（あっ！　靴下がぱんぱんに！\\n　もしかして、サンタさんが\\n　クリスマスプレゼントを？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Oh! My stocking is stuffed full!\\nCould it be that Santa left me\\na Christmas present?)",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "（これは……私が欲しかったパズルと、\\n　かわいいオルゴール！\\n　こんな素敵なプレゼントが２つも……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(This is... the puzzle I wanted, and\\nan adorable music box!\\nTwo wonderful presents like this...)",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "（ありがとうございます、サンタさん。\\n　大事にします）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Thank you very much, Santa.\\nI'll treasure them.)",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "ひゃっ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Eek!?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "何かが足下に？\\nもしかして、ティッピーですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Something's down by my feet?\\nTippy, is that you?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "ん～……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mm~...",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "こ、ココアさん！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "C-Cocoa-san!?",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "むにゃ……あと２０分……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mumble... twenty more minutes...",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "チノ",
           "original": "どうしてココアさんが\\n私の部屋で寝てるんですか！？\\nしかも、サンタ風の服を着て……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why are you sleeping in my room,\\nCocoa-san!?\\nAnd wearing a Santa outfit, too...",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "……サンタ風の服？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...A Santa outfit?",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "これは、もしかして、\\nサプライズを仕掛けようとして\\nそのまま寝てしまったんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait... did you try to pull off\\na surprise and just fall asleep\\nright on the spot?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "確かに、ココアさんも昨日は大忙しで\\n疲れていましたし……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I suppose you were rushing around all\\nday yesterday and must've been\\nexhausted...",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "チノ",
           "original": "（でも、こんなところで寝ていたら\\n　風邪を引いてしまいます。\\n　お父さんを呼んで、運んでもらいましょう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, she'll catch a cold sleeping\\nin a place like this.\\nI'd better call Father to move her.)",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "すー……すー……。\\nすー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Zzz... zzz...\\nZzz...",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "本当に、とんだサンタさんです。\\n私に見つかってしまうなんて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Honestly, what a hopeless Santa,\\nletting me catch you like that.",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "でも、素敵なプレゼントを\\nありがとうございました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, thank you very much for\\nsuch wonderful presents.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "............",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "チノ",
           "original": "ありがとう、お姉ちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you, Onee-chan.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "ココア",
           "original": "はっ！！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gasp!!",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "チノ",
           "original": "えっ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "チノ＆ココア",
           "original": "あう！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ow!?",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "チノ",
           "original": "むう……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mmph...",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "ココア",
           "original": "ごめんね、チノちゃん。\\nぶつかったところ、痛くない？　大丈夫？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry, Chino-chan!\\nDoes your head hurt where we bumped?\\nAre you okay?",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "チノ",
           "original": "……一瞬、星が見えました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...I saw stars for a moment.",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "ココア",
           "original": "頭にたんこぶ、できてないよね？\\nほら、いたいのいたいの飛んでけ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No bump forming, right?\\nThere, there--pain, pain, fly away~!",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "チノ",
           "original": "む、むむむ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mm, mmmph...",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "ココア",
           "original": "あ、そうだ、なでなですれば\\nきっと痛くなくなるよ！\\nなでなで、なでなで～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I know! A nice headpat will make\\nthe pain go right away!\\nPat, pat, pat, pat~.",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "チノ",
           "original": "も、もういいです。\\n痛みは和らいできましたし。\\nところで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-That's enough already.\\nThe pain is fading now.\\nMore importantly...",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "チノ",
           "original": "どうして、あんな小さなささやき声で\\n起きるんですか？\\n父が運んでいる時も目を覚まさなかったのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How did you wake up to a tiny whisper\\nlike that? You didn't even stir when\\nFather carried you here.",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "ココア",
           "original": "ん～？　なんでかな？\\nなんだか、チノちゃんのお姉ちゃん愛に\\n溢れた声が聞こえた気がしてね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm~? I wonder why?\\nI just thought I heard a voice brimming\\nwith love for your Onee-chan~.",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "チノ",
           "original": "き、気のせいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-You're imagining things.",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "ココア",
           "original": "気のせいじゃないと思うな～。\\nねえ、なんて言ったの？　もう１回言って？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I don't think I imagined it~.\\nCome on, what'd you say? Say it again!",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "チノ",
           "original": "言いません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I will not.",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "ココア",
           "original": "えー？　なんでー？\\nお願い、ねっ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, why not~?\\nPretty please?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "チノ",
           "original": "言いません。\\nというか、何も言ってませんからね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I won't.\\nBesides, I never said a thing!",
+          "status": "machine_translated"
         }
       }
     }

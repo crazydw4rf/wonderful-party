@@ -6,134 +6,134 @@
         "0": {
           "speaker": "ココア",
           "original": "失礼しまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse uuuus~!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "お邪魔します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Pardon the intrusion.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "青山",
           "original": "はい、いらっしゃいませ。\\nお待ちしていました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, welcome.\\nI've been expecting you.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "おお～！\\nあ、温か～い！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa~!\\nAh, it's so waaarm!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "ホント、生き返るわねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I really feel like I'm coming back to life.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "青山",
           "original": "さあ、そんな入り口ではなく奥までどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come now, don't stay by the doorway.\\nPlease come further inside.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "では……お邪魔します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well then... excuse me.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "青山",
           "original": "こんばんは。\\nようこそ、みなさん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good evening.\\nWelcome, everyone.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "あ、青山さん！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A-Aoyama-san!?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "それにティッピーも！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And Tippy too!",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "シャロ",
           "original": "なんでこんな所に……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why are you in a place like this...?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "千夜",
           "original": "あらまあ、青山さんだったのね。\\nどうりで聞いたことがある声だと思ったわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my, it was Aoyama-san all along.\\nNo wonder that voice sounded familiar.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "いや、ちょっと待ってくれ！\\n青山さんがここにいるなんて、\\n何がどうなって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, hold on a minute!\\nWhy is Aoyama-san here?\\nWhat on earth is going on...?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "そ、そうだ！\\nさっき、もう１人、老人の声もしたんだ。\\n青山さんと話していた人はどこだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-That's right! I heard an old man's voice\\nearlier too. Where's the person who was\\ntalking with Aoyama-san?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "（それは、もしかしてティッピーでしょうか。\\n　でもティッピーが私やお父さん以外と\\n　お話しするなんて……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Could that have been Tippy?\\nNo, Tippy would never talk in front of\\nanyone besides Dad and me...)",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "千夜",
           "original": "もしかして、ティッピーなんじゃないかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Could it have been Tippy, perhaps?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "！！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "!!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "シャロ",
           "original": "何言ってるのよ、千夜。\\nティッピーの声はチノちゃんの腹話術で――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What are you saying, Chiya?\\nTippy's voice is just Chino-chan's\\nventriloquism--",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ティッピー",
           "original": "わしはティッピーではない！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I am NOT Tippy!",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "（ええっ！？\\n　しゃ、しゃべった！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wh-What!?\\nH-He spoke!?)",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "ココア",
           "original": "……あれ？\\n今のって、チノちゃんの腹話術？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Huh? Was that your ventriloquism,\\nChino-chan?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "えっと、それは、その……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, well, that was...",
+          "status": "machine_translated"
         }
       }
     },
@@ -141,24 +141,24 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "えっと、それは、その……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Um, well, that was...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "あ、青山さんの腹話術です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-It's Aoyama-san's ventriloquism.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "はい、私の腹話術です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, it's my ventriloquism.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "（な、なんと言えば！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wh-What do I even say!?)",
+          "status": "machine_translated"
         }
       }
     },
@@ -167,8 +167,8 @@
         "0": {
           "speaker": "チノ",
           "original": "あ、青山さんの腹話術です。\\n私は何もしていません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-It's Aoyama-san's ventriloquism.\\nI didn't do a thing.",
+          "status": "machine_translated"
         }
       }
     },
@@ -177,20 +177,20 @@
         "0": {
           "speaker": "ココア",
           "original": "えええっ！？　そうなの？\\n青山さんも腹話術ができるんだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaat!? Really?\\nAoyama-san can do ventriloquism too!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "（とっさにごまかしてしまいましたが、\\n　青山さんから否定されたら、どうすれば……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I made up an excuse on the spot, but what\\nif Aoyama-san denies it...?)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "しかも、上手いね。\\nちゃんとティッピーが喋ってるみたいに\\n聞こえるよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And she's so good at it!\\nIt really sounded like Tippy was talking.",
+          "status": "machine_translated"
         }
       }
     },
@@ -199,14 +199,14 @@
         "0": {
           "speaker": "チノ",
           "original": "はい、私の腹話術です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, it's my ventriloquism.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "（とっさにそういうことにしましたが……\\n　どうしよう、ここから先、\\n　ティッピーをフォローしきれるでしょうか）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I went with that on the spot, but...\\nOh no, will I be able to keep covering\\nfor Tippy from here on?)",
+          "status": "machine_translated"
         }
       }
     },
@@ -215,8 +215,8 @@
         "0": {
           "speaker": "ココア",
           "original": "そうだよねぇ。\\nティッピーが勝手にしゃべるわけないし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right? There's no way Tippy could\\njust start talking on his own.",
+          "status": "machine_translated"
         }
       }
     },
@@ -225,14 +225,14 @@
         "0": {
           "speaker": "チノ",
           "original": "（な、なんと言えば！？\\n　おじいちゃん、どういうつもりなんですか！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wh-What do I even say!?\\nGrandpa, what are you thinking!?)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "あれ？　違ったの？\\nいつもみたいに腹話術をしてるんだよね？\\nティッピーがしゃべるわけないし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? It wasn't? You're doing your usual\\nventriloquism, right? There's no way\\nTippy could talk on his own.",
+          "status": "machine_translated"
         }
       }
     },
@@ -241,296 +241,296 @@
         "0": {
           "speaker": "ティッピー",
           "original": "小娘が、何度も同じことを言わせるでない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Young lady, don't make me repeat myself.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ティッピー",
           "original": "わしはティッピーではないし、\\nこうして話しているのはわし自身で\\n腹話術でもないわい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I am not Tippy, and it is I myself who is\\nspeaking--not some ventriloquism!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "え……？\\nえええええええええ～！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh...?\\nWHAAAAAAT~?!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "本当にうさぎがしゃべってるのか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The rabbit is actually talking!?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "まあまあ。\\nティッピーがしゃべるなんて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my.\\nTippy can talk after all.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ティッピー",
           "original": "こーら！\\n何度言えばわかるんじゃ！\\nわしはティッピーではない！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey now! How many times must I tell you?!\\nI am NOT Tippy!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "で、では……貴方は一体、誰なんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-Then... who on earth are you?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ティッピー",
           "original": "ふふん。\\nわしはサンタクロースじゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Heh heh.\\nI am Santa Claus.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "サ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sa...?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "みんな",
           "original": "サンタクロース！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "SANTA CLAUS!?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ティッピー",
           "original": "そうじゃ。\\nもう間違えるでないぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed.\\nDon't mistake me again, now.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "（お、おじいちゃん？\\n　いきなり何を言い出して……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(G-Grandpa?\\nWhat did you just say out of nowhere...?)",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "青山",
           "original": "あの～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um~?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "シャロ",
           "original": "は、はいっ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yes!?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "青山",
           "original": "すみません、私の方には\\n何も触れてくれないのでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me, is nobody going to mention\\nanything about me?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "シャロ",
           "original": "なんか寂しそう！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why do you look so lonely!?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "青山",
           "original": "だって、みなさん、\\nサンタさんにばかり夢中で……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, everyone is\\nso focused on Santa...",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "あ、ごめんなさいっ！\\n確かに、放っておかれたら寂しいよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I'm sorry!\\nIt really would feel lonely being left out.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ココア",
           "original": "じゃあ、改めて質問でーす！\\n青山さんはどうしてティッピー、じゃなくて\\nサンタさんと一緒にここにいるんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay, fresh question! Aoyama-san, why are\\nyou here with Tippy--I mean, Santa?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "青山",
           "original": "実はですね――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The truth is--",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "青山",
           "original": "私、サンタさんの助手なんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I am Santa's assistant.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "シャロ",
           "original": "はあっ！？\\nでも、どう見ても青山さんじゃない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huuuh!?\\nYou're clearly just Aoyama-san, though!",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "そうだよ！\\nそれに、サンタさんの助手だったら、\\n服もサンタさんの服のはずだよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah! Besides, if you're Santa's assistant,\\nwouldn't you be wearing a Santa outfit?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "シャロ",
           "original": "そういう問題！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "THAT'S your objection!?",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "千夜",
           "original": "でも、サンタさんの服を着ていないと\\n一般の人と見分けがつかないわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "True, if you don't wear a Santa outfit,\\nno one can tell you apart from normal folk.",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "ココア",
           "original": "ほら！\\nやっぱりそうだよね～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "See!\\nI knew it~!",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "シャロ",
           "original": "何であんたが勝ち誇ってるのよっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why are YOU acting so smug about it!?",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "青山",
           "original": "みなさんがそう考えるのも\\n無理ないと思うのですが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's completely understandable that you\\nwould all think so, however--",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "青山",
           "original": "実は私、サンタさんの助手としては\\nまだまだ半人前なので、\\n衣装を着る資格がないんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm still only a rookie as Santa's\\nassistant, so I haven't earned the right\\nto wear the uniform yet.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "ココア",
           "original": "なんだ、そういう事情だったんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, so that's why!",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "チノ",
           "original": "それで納得しちゃうんですか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're actually buying that!?",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "ココア",
           "original": "早くサンタさんの服が着られるように、\\n頑張ってくださいね、青山さん――\\nじゃなかった、助手さん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Keep at it so you can wear a Santa outfit\\nsoon, Aoyama-san--oops, Miss Assistant!",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "青山",
           "original": "ありがとうございます。\\nよりいっそう精進しますね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nI shall devote myself even more diligently.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "シャロ",
           "original": "つ、つ、ついていけない……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I-I can't keep up with this...",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "千夜",
           "original": "……あら？\\n私……何だか、力が抜けてきたかも……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh?\\nI... somehow feel my strength giving out...",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "シャロ",
           "original": "千夜！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya!?",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "リゼ",
           "original": "身体が冷えてるじゃないか！\\n千夜、もっと暖炉の側に！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're freezing cold!\\nChiya, get closer to the fireplace!",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "千夜",
           "original": "ごめんなさい、助かったと思ったら\\n何だか気が抜けちゃって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry, once I realized we were safe,\\nall the tension just left me...",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "シャロ",
           "original": "いくら暖炉があるっていっても、\\n着てるのはパジャマだけだし、\\nこのままじゃ風邪ひいちゃいそう……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even with a fireplace, we're only wearing\\npajamas. We're gonna catch a cold at\\nthis rate...",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "ココア",
           "original": "じゃあ、ここは雪山で遭難した時の定番で！\\nみんなで抱きしめ合おう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then let's do the snowy-mountain survival\\nclassic! Everybody huddle up and hug!",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "リゼ",
           "original": "それは逆効果だと言われてるぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "They say that actually has the opposite\\neffect, you know?",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "ココア",
           "original": "そ、そうなの！？\\nチノちゃんをぎゅーって抱きしめて\\n温めてあげるつもりだったのに～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "R-Really!? And I was gonna hug Chino-chan\\nreal tight to warm her up too~!",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "チノ",
           "original": "サンタさん、助手さん。\\n申し訳ないのですが、上に羽織る\\n毛布みたいなものを貸していただけませんか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Santa, Miss Assistant. I'm sorry to ask,\\nbut could you lend us some blankets or\\nsomething to wrap around ourselves?",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "ココア",
           "original": "スルーされた！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Completely ignored!?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "ティッピー",
           "original": "うむ、確かにその服ではつらかろう。\\nでは助手よ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmph, indeed, those clothes must be rough.\\nVery well, Assistant.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "青山",
           "original": "はい、わかりました。\\nそれでは……いかせてもらいます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, understood.\\nHere I go, then...",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "青山",
           "original": "うさぎうさぎ、ぴょん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bunny, bunny, hop!",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "千夜",
           "original": "きゃっ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Kyaa!?",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "ココア",
           "original": "な、何！？\\n何が起こったの～！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wh-What!?\\nWhat just happened~?!",
+          "status": "machine_translated"
         }
       }
     }

@@ -6,164 +6,164 @@
         "0": {
           "speaker": "青山",
           "original": "では、ここにしましょうか。\\nベンチに座って、ゆっくりお話をしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Shall we talk here?\\nLet's sit on the bench and take our time.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "すみません、気を遣っていただいて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry for making you go out of your\\nway like this.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "青山",
           "original": "いいえ。\\n私に相談してくれるなんて、嬉しいです。\\n力になれるといいのですが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not at all.\\nI'm delighted you came to me for advice.\\nI do hope I can be of help.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "あの……実は、今度のクリスマスに\\nラビットハウスでココアさんたちと\\nパーティーを開くんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um... Actually, this Christmas we're\\nholding a party at Rabbit House with\\nCocoa-san and everyone.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "青山",
           "original": "まあ、それは素敵ですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my, how wonderful.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "その準備を私がやることになっているのですが、\\nどんなパーティーにしたらいいか決まらなくて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm supposed to be preparing for it,\\nbut I can't decide what kind of party\\nto throw.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "それで、みんなに聞いてみたんです。\\nですが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So I asked everyone for their thoughts.\\nHowever...",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "私が知っているクリスマスパーティーの\\nイメージと、みんなのものは違うようで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "My idea of a Christmas party seems very\\ndifferent from everyone else's...",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "私は、心静かに過ごすものだと思っていましたが、\\nみんなは、盛り上がるものだというんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I always thought it was a quiet, peaceful\\noccasion, while everyone else says it\\nshould be lively and exciting.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "青山",
           "original": "チノさんは、みなさんの答えに\\n納得していないのですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Are you unconvinced by their answers,\\nChino-san?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "いえ、そうではなく、\\n今まで私が経験してきたことと違っていたので\\n戸惑っているというか――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, it's not that... It's just so\\ndifferent from everything I've known,\\nso I'm feeling a bit lost--",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "何が正しいのか、\\nわからなくなってしまったんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I don't know what the right way to do it\\nis anymore.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "青山",
           "original": "ん～。\\nチノさんとしては、みなさんが楽しめる\\nクリスマスパーティーをしたいのですよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm~\\nWhat you want is a Christmas party that\\neveryone can enjoy, isn't that right?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "はい、もちろんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, of course.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "青山",
           "original": "でしたら、そんなに\\n難しく考えなくてもいいんですよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case, you really don't need to\\noverthink it so much.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "……やっぱり、私は\\n難しく考えすぎなんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Am I really overthinking things after\\nall?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "青山",
           "original": "ええ、少しだけ。\\nもちろん、その真面目さは\\nチノさんの素晴らしいところです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, just a little.\\nOf course, that earnestness of yours is\\na wonderful quality, Chino-san.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "青山",
           "original": "これは、私個人の考えですが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This is just my personal belief, but--",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "青山",
           "original": "心静かに過ごすものであっても、\\n盛り上がって賑やかに過ごすものであっても、\\nパーティーに必要なものは同じ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whether a party is quiet and peaceful or\\nlively and festive, what it truly needs\\nis the exact same thing.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "青山",
           "original": "そう、特別なパーティーにしなくても、\\nおもてなしの心があれば充分です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes--you don't need a grand, special\\nparty. A heartfelt spirit of hospitality\\nis more than enough.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "おもてなしの心、ですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A spirit of hospitality?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "青山",
           "original": "ええ、どんな形でも、\\nおもてなしの心を持って準備すれば\\n必ず相手に伝わります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. Whatever form it takes, if you\\nprepare with genuine hospitality in your\\nheart, your feelings will reach everyone.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "青山",
           "original": "『みんなが楽しめる\\n　クリスマスパーティーをしたい』\\nその気持ちを込めて準備すれば、きっと大丈夫。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "'I want to throw a Christmas party that\\neveryone will enjoy.' Put that feeling\\ninto your plans, and it'll be wonderful.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "青山",
           "original": "だから、どんな形のパーティーでも\\nいいと思いますよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So truly, any kind of party you choose\\nwill be just fine.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "（おもてなしの心。\\n　それは考えたことがありませんでした）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(A spirit of hospitality.\\nI had never thought of it like that.)",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "チノ",
           "original": "（何か、とっても大きなヒントを\\n　もらえた気がします……！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I feel like she just gave me a huge\\nhint...!)",
+          "status": "machine_translated"
         }
       }
     }

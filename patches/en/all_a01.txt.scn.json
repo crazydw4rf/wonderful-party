@@ -12,104 +12,104 @@
         "1": {
           "speaker": "チノ",
           "original": "ココアさん、お客さんですよ。\\nちゃんと仕事をしてください。",
-          "translation": "Cocoa-san, customer is here.\nPlease work properly.",
+          "translation": "Cocoa-san, we have a customer.\\nPlease work properly.",
           "status": "proofread"
         },
         "2": {
           "speaker": "ココア",
           "original": "わっ、ごめんっ！\\nすぐにお冷や持ってくね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa, sorry!\\nI'll bring over some water right away!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ココアさん、何か考えてたみたいですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It looked like Cocoa-san had\\nsomething on her mind.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "ああ。\\n今度は何を企んでるんだろうな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah.\\nI wonder what she's scheming this time.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "注文聞いてきたよ。\\nモカを１つ、お願いしまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Got the order!\\nOne mocha, please!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "はい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right away.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "……ふう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Sigh.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "どうした、ココア。\\nさっきから憂うつそうにして。\\nため息をつくと幸せが逃げていくって言うぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What's wrong, Cocoa? You've been\\ngloomy for a while now. You know they\\nsay sighing lets your happiness escape.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "そうなの！？\\n逃げちゃだめー！　戻ってきて、私の幸せー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really!?\\nDon't run away! Come back, my happiness!",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "おいおい、落ち着け。\\nものの例えで本当に逃げるわけじゃない。\\nそれより、何か心配事でもあるのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, calm down. It's just a figure of\\nspeech, it won't actually run away.\\nAnyway, is something bothering you?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア",
           "original": "うん……。\\nほら、クリスマスパーティーは\\nみんなでアイディアを出そうって話になったよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah...\\nRemember how we agreed everyone would\\ncome up with Christmas party ideas?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "ココア",
           "original": "でね、それぞれ考えたアイディアを\\nどうやってまとめたらいいのかな～って。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, I was wondering how we're going\\nto put everyone's ideas together.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "バイトも学校もあるし\\n試験勉強もしなくちゃいけないから、\\n話し合う時間、ないんじゃないかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We all have work, school, and exams to\\nstudy for, so won't it be hard to find\\ntime to talk it over?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "確かに、話し合わないで\\nそれぞれのアイディアを全部採用したら、\\n大変なことになりそうです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "True. If we just went ahead and used\\neveryone's ideas without talking first,\\nit would probably turn into chaos.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "でしょ？\\nでも、みんながせっかく考えてくれるんだし、\\n全員が納得する形にしたいよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right?\\nEveryone's putting thought into this, so\\nI want a plan we're all happy with.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "だったら、お泊まり会を継続させてみたらどうだ？\\nそこでパーティーの準備や内容の相談をすればいい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then why not keep our sleepovers going?\\nWe can talk over party plans and\\npreparations while we're at it.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "あ、そっかぁ！\\nさっすがリゼちゃん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, that's it!\\nYou're a genius, Rize-chan!",
+          "status": "machine_translated"
         }
       }
     },
@@ -118,32 +118,32 @@
         "0": {
           "speaker": "ココア",
           "original": "じゃあ、前に話したように\\nリゼちゃんの家でやっちゃう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then should we have it at your place,\\nRize-chan, like we talked about before?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "そうしたいところなんだが……\\nしばらくは親父の知り合いが来たりして\\n人の出入りがあるから、難しそうなんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'd love to, really...\\nBut my dad's acquaintances will be in\\nand out for a while, so it's tough.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "あれ、そうなんだ。\\n残念……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, really?\\nThat's too bad...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "では、やっぱりまた\\nうちでやるのがいいでしょうか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then I suppose it would be best\\nto hold it at our place again.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "あ、でも、リゼちゃんがだめでも\\nシャロちゃんか千夜ちゃんの家で\\nやるのはどうかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, but even if Rize-chan can't host,\\nwhat about having it at Sharo-chan's\\nor Chiya-chan's house?",
+          "status": "machine_translated"
         }
       }
     },
@@ -152,32 +152,32 @@
         "0": {
           "speaker": "ココア",
           "original": "私、交換日記みたいなものを回したら\\nいいのかなぁとか考えてたよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I was actually thinking we could pass\\naround something like a shared diary.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "交換日記は効率が悪いのでは……。\\nせめてメールに……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wouldn't a shared diary be terribly\\ninefficient? At least use email...",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "場所はまたここかな？\\nチノ、どうだろう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Same place as before, I guess?\\nWhat do you think, Chino?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "あ、はい。\\n一応、父に確認しますが、大丈夫だと思います。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, yes.\\nI'll check with my father just in case,\\nbut I'm sure it will be fine.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "あ、でも、今度のお泊まり会は、\\nラビットハウスじゃなくて\\n他の誰かの家でやってもいいかも。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, but instead of Rabbit House,\\nmaybe we could hold our next sleepover\\nat someone else's place.",
+          "status": "machine_translated"
         }
       }
     },
@@ -186,8 +186,8 @@
         "0": {
           "speaker": "チノ",
           "original": "それは……\\n大勢で押しかけて、\\nご迷惑にならないでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well...\\nWouldn't all of us barging in like that\\nbe a bother to them?",
+          "status": "machine_translated"
         }
       }
     },
@@ -195,8 +195,8 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "それは……\\n大勢で押しかけて、\\nご迷惑にならないでしょうか？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Well...\\nWouldn't all of us barging in like that\\nbe a bother to them?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
@@ -206,13 +206,13 @@
         },
         "*sel_0102": {
           "original": "きっと大丈夫だよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sure it'll be fine!",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "じゃあ、いっそのことキャンプしよう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then let's just go camping instead!",
+          "status": "machine_translated"
         }
       }
     },
@@ -221,8 +221,8 @@
         "0": {
           "speaker": "ココア",
           "original": "うーん、そっかぁ。\\n急にお泊まり会なんて言ったら困っちゃうかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, I guess so.\\nDropping a sleepover on them out of the\\nblue might put them on the spot, huh?",
+          "status": "machine_translated"
         }
       }
     },
@@ -231,38 +231,38 @@
         "0": {
           "speaker": "リゼ",
           "original": "色々と準備があるしな。\\nチノがいいって言ってるし、\\n今回はここにしておくのが無難だろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's a lot to prepare, after all.\\nSince Chino says it's okay, sticking\\nwith here is the safest bet this time.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "はい、それがいいと思います。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I think that's for the best.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "でも、機会があったら\\n千夜ちゃんやシャロちゃんの家に\\nお泊まりしたいな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, if we ever get the chance,\\nI'd love to sleep over at Chiya-chan's\\nor Sharo-chan's place sometime.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "千夜の家かぁ。\\n家主権限で延々と怪談話をされそうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya's place, huh?\\nShe'd probably pull host's privilege\\nand tell ghost stories all night.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "はうう……！\\n千夜ちゃんの家にお泊まりする時は\\n覚悟が必要だね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hauuu...!\\nI'll need to brace myself before\\nsleeping over at Chiya-chan's place.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "それでは、やっぱりうちですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then our place it is, after all.",
+          "status": "machine_translated"
         }
       }
     },
@@ -271,32 +271,32 @@
         "0": {
           "speaker": "ココア",
           "original": "きっと大丈夫だよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sure it'll be fine!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "何を根拠に言い切っているんですか。\\n人に迷惑をかけるようなことをしてはだめです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What makes you so sure?\\nWe mustn't go around imposing on\\nother people like that.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "確かに、これからの時期は\\nバタバタすることも多いしな。\\nいきなりお泊まり会なんて難しいだろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "True, this time of year gets pretty\\nhectic for everyone. Asking to host a\\nsleepover out of the blue is tough.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "はーい……。\\nじゃあ、やっぱりやるならここかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay...\\nSo we're holding it here after all?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "はい、そうしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, let's do that.",
+          "status": "machine_translated"
         }
       }
     },
@@ -305,32 +305,32 @@
         "0": {
           "speaker": "ココア",
           "original": "じゃあ、いっそのことキャンプしよう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then let's just go camping instead!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "キャンプ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Camping!?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "なんだその斜め上の発想は！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Where on earth did THAT idea come from!?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "え？　キャンプだってお泊まりでしょ？\\nみんなで集まって一緒に過ごすんだから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Camping's a sleepover too, right?\\nWe'd all be getting together and\\nspending the night!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "夕飯にバーベキューして、\\n夜はたき火を囲んで語り合って……\\nうん、絶対に楽しいよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We'll have a barbecue for dinner, sit\\naround a campfire talking at night...\\nYeah, it'll be so much fun!",
+          "status": "machine_translated"
         }
       }
     },
@@ -339,44 +339,44 @@
         "0": {
           "speaker": "リゼ",
           "original": "……確かに楽しそうだ。\\nうん、悪くない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...That actually does sound fun.\\nYeah, not bad at all.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "みんなで星を観察するのもいいですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Stargazing together sounds lovely, too.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "でしょ？\\nいいよね、キャンプ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right?\\nCamping is awesome!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ですが、この季節ではちょっと。\\nそれにキャンプにも準備が必要で、\\n準備のために話し合う必要が出てくるわけで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's a bit cold for it this season,\\nthough. Plus we'd have to plan the camp,\\nand then meet to plan the planning...",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "はっ！　これって堂々巡り！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gasp! We're going in circles!?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "やっぱり、お泊まり会は\\nここでやるのが無難ですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Having the sleepover here really is\\nthe safest choice after all.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "そうだな、そうするか。\\nキャンプはまた夏休みにでも企画しよう。\\n今はまずクリスマスだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, let's do that. We can plan a\\ncamping trip over summer break instead.\\nRight now, Christmas comes first.",
+          "status": "machine_translated"
         }
       }
     },
@@ -385,44 +385,44 @@
         "0": {
           "speaker": "ココア",
           "original": "それじゃ、みんなに\\nお泊まり会をしようって声をかけないとね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright then, we'd better invite\\neveryone to the sleepover!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "千夜ちゃんには私が言っておくよ。\\nリゼちゃんは、シャロちゃんに声かけて？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll tell Chiya-chan.\\nRize-chan, can you ask Sharo-chan?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "ああ、わかった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure, got it.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "みんなでお泊まり会しながら\\nクリスマスパーティーのことを話し合う……。\\nうん、とっても楽しそう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Planning our Christmas party during a\\nsleepover with everyone...\\nYeah, that sounds like so much fun!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "脱線して、本来の目的を忘れないでくださいね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please don't get sidetracked and forget\\nthe actual purpose of it, okay?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "大丈夫だよ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry, I won't!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "……あのはしゃぎよう、不安です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Seeing her this excited makes me\\nnervous.",
+          "status": "machine_translated"
         }
       }
     }

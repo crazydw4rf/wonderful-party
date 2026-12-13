@@ -6,188 +6,188 @@
         "0": {
           "speaker": "ココア",
           "original": "さてと！\\nこの街は広いし、みんなで\\n手分けして配った方がいいよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All right! This town's pretty big, so we\\nshould split up to deliver them, right?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "ええ、その方が効率がいいわね。\\nそういえば、移動方法はどうするの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, that would be much more efficient.\\nBy the way, how are we getting around?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "あ、そうだよ！\\nサンタさん、トナカイはどこにいるの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, good point!\\nSanta, where are the reindeer?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ティッピー",
           "original": "む？　トナカイか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? Reindeer?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "私、トナカイにソリを\\n曳かせたことなんてないんだが、できるかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I've never actually driven a reindeer\\nsleigh before... Can I even pull it off?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "千夜",
           "original": "きっと、トナカイにソリを曳かせるための\\n便利な魔法があるんじゃないかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Surely there's some handy magic for\\ngetting reindeer to pull a sleigh, right?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "トナカイも操るなんて……！\\nやっぱりサンタさんはすごいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even commanding reindeer...!\\nSanta really is amazing.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ティッピー",
           "original": "いや、その……トナカイは使わんのじゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Er, well... We won't be using reindeer.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "ええっ！？\\nトナカイ、いないんですか？\\nでは、どうやってプレゼントを……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wh-What?! There are no reindeer?\\nThen how are we supposed to deliver\\nthe presents...?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ティッピー",
           "original": "徒歩で配ってもらう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You'll be delivering them on foot.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "シャロ",
           "original": "徒歩なの！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "On foot?!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ティッピー",
           "original": "安心せい。\\nさっきも言ったが、その服には\\nどんなに働いても疲れない魔法がかかっておる。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rest easy. As I said earlier, those outfits\\nare enchanted so you'll never grow tired,\\nno matter how hard you work.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "シャロ",
           "original": "それってつまり、\\n私たちに街中を走り回れってこと？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So basically, you want us to run all over\\ntown on our own two feet?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ティッピー",
           "original": "そういうことじゃな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Precisely.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "シャロ",
           "original": "はあ……。\\nなんだか行き当たりばったりね。\\nツッコむのも疲れてきた。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sigh... This all feels so improvised.\\nI'm getting too tired to even point out\\nhow absurd it is.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "リゼ",
           "original": "なるほど！\\nこれは長距離行軍訓練なんだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aha! So this is a long-distance forced\\nmarch drill!",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "シャロ",
           "original": "リゼ先輩が目を輝かせてる！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-senpai's eyes are sparkling?!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "千夜",
           "original": "でも、たくさんのプレゼントを持って\\n歩くとなると、ちょっと自信が……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, walking around carrying so many\\npresents... I'm not sure I can manage...",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "チノ",
           "original": "私も心配になってきました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm starting to feel worried too.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "大丈夫だよ！\\n持てなかったら自転車を使えばいいんだよ。\\n荷物も乗せられるしね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It'll be fine! If we can't carry them all,\\nwe can just use bikes! They've got room\\nfor cargo, too.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "トナカイのソリの代わりに自転車ですか……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bicycles instead of a reindeer sleigh...",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "というか、肝心のプレゼントはどこだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait a second. More importantly, where\\nare the presents themselves?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ティッピー",
           "original": "プレゼントは、お前たちに渡したスマホから\\n取り出せるようになっておる。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You can pull the presents right out of the\\nsmartphones I gave you.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ティッピー",
           "original": "所定の場所で、アプリの\\nプレゼントボタンを押せば、\\nその子の欲しがる物が出てくる仕組みじゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Once you're at the designated spot, just\\ntap the Present button in the app, and\\nwhat that child wants will pop right out.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "そ、そうなんですか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "R-Really?!",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "千夜",
           "original": "すごいのねぇ、魔法。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "My, magic really is something.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "青山",
           "original": "今の形を確立するには、\\nクラウド技術とネットワークによる\\n技術革新が必要不可欠でしたね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Establishing our current system required\\nbreakthroughs in cloud technology and\\nnetworking.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "リゼ",
           "original": "充分に発達した科学技術は\\n魔法と見分けがつかない、と言われているが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "They say any sufficiently advanced\\ntechnology is indistinguishable from\\nmagic--",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "リゼ",
           "original": "科学と魔法を組み合わせるなんて\\nどこにも真似ができないし、\\nやはりサンタはすごいな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "--but blending science and magic like this\\nis something no one else could copy.\\nSanta really is incredible.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "トナカイで運んでいたのが\\nスマホで代用されているとは。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "To think smartphones have replaced\\nhauling gifts by reindeer.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "ティッピー",
           "original": "そう、昔はトナカイにプレゼントを積んで\\n運んでいたから、結構大変だったんじゃ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. Back in the day, loading presents\\nonto reindeer to deliver them was quite\\nthe ordeal...",
+          "status": "machine_translated"
         }
       }
     },
@@ -195,24 +195,24 @@
       "select_prompt": {
         "speaker": "サンタ",
         "original": "そう、昔はトナカイにプレゼントを積んで\\n運んでいたから、結構大変だったんじゃ……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Indeed. Back in the day, loading presents\\nonto reindeer to deliver them was quite\\nthe ordeal...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "いいなぁ、トナカイ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Reindeer sound so cool, though.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "便利になったんだねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Things sure got convenient.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "もうメールで送っちゃうのはどう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why not just send them by email?",
+          "status": "machine_translated"
         }
       }
     },
@@ -221,8 +221,8 @@
         "0": {
           "speaker": "ココア",
           "original": "いいなぁ、トナカイ。\\n私もやってみたかったなぁ。\\n大変かもしれないけど楽しそうだし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Reindeer sound so cool, though. I wanted\\nto try riding with them! It might be tough,\\nbut it sounds fun.",
+          "status": "machine_translated"
         }
       }
     },
@@ -231,26 +231,26 @@
         "0": {
           "speaker": "ティッピー",
           "original": "確かに苦労が多かったが、\\nその分、やり遂げた時の嬉しさも\\n並々ならんものじゃったわい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It was hard work, to be sure, yet the joy\\nof seeing it through was all the sweeter\\nfor it.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "あの、もうトナカイを使うことはないんですか？\\nやっぱりサンタさんは、\\nトナカイのソリに乗っているイメージが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, do you never use reindeer anymore?\\nI always picture Santa riding in a\\nreindeer sleigh...",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ティッピー",
           "original": "ああ、安心せい。\\n今でもトナカイを導入している地域もあるぞ？\\nイメージを守るのも大切じゃからな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, don't worry. Some regions still deploy\\nreindeer even today. Keeping up the image\\nis important, after all.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "本当ですか！\\nよかった……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really?!\\nWhat a relief...",
+          "status": "machine_translated"
         }
       }
     },
@@ -259,8 +259,8 @@
         "0": {
           "speaker": "ココア",
           "original": "便利になったんだねぇ。\\n科学万能って感じだね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Things sure got convenient.\\nLooks like science can really do anything!",
+          "status": "machine_translated"
         }
       }
     },
@@ -269,20 +269,20 @@
         "0": {
           "speaker": "ティッピー",
           "original": "伝統を受け継ぎつつも、\\n少しずつハイテクを取り入れて\\n効率よくしていかんとな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We must honor tradition, of course, while\\nadopting high-tech solutions bit by bit\\nfor better efficiency.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "企業努力は、サンタさんであっても一緒なのね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even Santa has to keep up with corporate\\nefforts, it seems.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "サンタが企業努力って表現……どうなのかしら？\\n現実的すぎない？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Calling it 'corporate efforts' for Santa...\\nIsn't that way too realistic?",
+          "status": "machine_translated"
         }
       }
     },
@@ -291,68 +291,68 @@
         "0": {
           "speaker": "ココア",
           "original": "ここまで便利にできるんだったら、\\nもうメールで送っちゃうのはどう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If things are that convenient already, why\\nnot just send the presents by email?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ティッピー",
           "original": "それはいかん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Out of the question!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ティッピー",
           "original": "確かに、メールでプレゼントを届けられたら\\n簡単かもしれん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Certainly, delivering presents by email\\nmight be simple enough.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ティッピー",
           "original": "しかし、それこそ、サンタの存在を\\n危うくしてしまう危険をはらんでおる。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "However, that carries the grave risk of\\nthreatening Santa's very existence.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "え？　どういうこと？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What do you mean?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ティッピー",
           "original": "ココアよ。\\nお前も、見知らぬアドレスから送られてきた\\nメールを開封しようとは思わんじゃろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Listen here, Cocoa. You wouldn't open an\\nemail from an unfamiliar address either,\\nnow would you?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "はっ！　確かに！\\n迷惑メールだと思っちゃうよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gasp! You're right!\\nI'd totally think it was spam!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ティッピー",
           "original": "それでプレゼントを受け取ってもらえず、\\nあまつさえサンタの存在を否定されては\\n大ごとではないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If children refused their presents because\\nof that--and stopped believing in Santa to\\nboot--it would be a disaster.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "それに……\\nメールでは、プレゼントをもらった\\n気持ちになれません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Besides... getting an email wouldn't really\\nfeel like receiving a present.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "プレゼントで膨らんだ靴下を見た時の感激は、\\nこれからもなくならないでほしいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I never want the thrill of seeing a\\nstocking stuffed with presents to\\ndisappear.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ティッピー",
           "original": "うむうむ。\\nその通りじゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mhm, indeed.\\nWell said.",
+          "status": "machine_translated"
         }
       }
     },
@@ -361,122 +361,122 @@
         "0": {
           "speaker": "ティッピー",
           "original": "おお、そうじゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, right.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ティッピー",
           "original": "プレゼントを配っている最中に\\n何か困ったことがあったら、\\nスマホで連絡をするといいぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If you run into any trouble while\\ndelivering presents, use your smartphones\\nto get in touch.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "あっ！\\nホントだ、アドレス帳に\\nサンタさんとみんなが登録されてる！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh! You're right! Santa and everyone else\\nare already saved in the contacts list!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "千夜",
           "original": "この番号で、それぞれのスマホに通じるのね。\\nこれなら手分けして配っていても安心だわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We can reach each other's phones with\\nthese numbers. That's reassuring since\\nwe'll be splitting up.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "青山",
           "original": "地図アプリもありますので、活用してくださいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's a map app installed as well, so\\nplease make good use of it.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "おお、これは便利だな。\\nそれじゃ、この地図を参考にしながら\\nみんなの分担を決めよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh, handy! Let's use this map to decide\\nhow to divide up our routes.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "とりあえず、街を５つのブロックにわけて……\\n配る件数は体力とフットワークに合わせて\\n分担する方針でいいか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "First, we'll split the town into five\\nsectors... Let's assign quotas based on\\nstamina and agility. Sound good?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "シャロ",
           "original": "はい、リゼ先輩にお任せします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes! We'll leave it to you, Rize-senpai.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "よーし、じゃあノルマを最初に決めておこう。\\nそれが終わったら私に報告してくれ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All right, let's set everyone's quotas\\nfirst. Once you finish yours, report back\\nto me.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "誰かの作業に遅れが出ている場合は、\\nみんなでフォローだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If anyone falls behind schedule, we'll all\\npitch in to cover for them.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "千夜",
           "original": "ええ、わかったわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, understood.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "何か、今の段階で質問や疑問はあるか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Does anyone have any questions or\\nconcerns before we head out?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "千夜",
           "original": "んー、こんな夜中に出歩くことがないから\\n道を間違えないか心配ね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, I never walk around this late at\\nnight, so I'm a little worried I might\\nmake a wrong turn.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "そこは、地図をたびたびチェックしながら\\nやっていくしかないな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We'll just have to keep checking the map\\nas we go.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "シャロ",
           "original": "私は、知らない人の家に入ることが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "For me, entering strangers' houses is...",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "リゼ",
           "original": "それは私も同じだが、\\n任務として割り切るつもりだ。\\nシャロもその気概で頼む。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I feel the same way, but I'm going to treat\\nit strictly as a mission. Keep that mindset\\nup too, Sharo.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "私は……\\nええと、不安はありますが、頑張ります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm... Um, I am a little nervous, but I'll\\ndo my best.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア（Ｍ）",
           "original": "（チノちゃん、本当に大丈夫かな？\\n　時間が止まっているとはいえ、夜に１人で……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Will Chino-chan really be okay? Even with\\ntime stopped, going out alone at night...)",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ココア（Ｍ）",
           "original": "（でも、チノちゃん、サンタさんに会えて\\n　本当に嬉しそうだったし、\\n　プレゼント配りだってやりたいよね）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, Chino-chan looked so happy to meet\\nSanta, and she really wants to help\\ndeliver presents too.)",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "ねえ、チノちゃん――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Chino-chan--",
+          "status": "machine_translated"
         }
       }
     },
@@ -484,24 +484,24 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "ねえ、チノちゃん――",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Hey, Chino-chan--",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0201": {
           "original": "不安だったら、お姉ちゃんと一緒に回る？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Want to team up with Onee-chan?",
+          "status": "machine_translated"
         },
         "*sel_0202": {
           "original": "競争しよっか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wanna make it a competition?",
+          "status": "machine_translated"
         },
         "*sel_0203": {
           "original": "お互い、頑張ろうね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's both do our best!",
+          "status": "machine_translated"
         }
       }
     },
@@ -510,62 +510,62 @@
         "0": {
           "speaker": "ココア",
           "original": "不安だったら、お姉ちゃんと一緒に回る？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If you're nervous, want to team up with\\nOnee-chan?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "いいえ、大丈夫です。\\nサンタさんのお手伝い、立派にやり遂げます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I'll be fine. I'm going to fulfill my\\nduties as Santa's helper properly.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "そっか。\\nじゃあ、お互いに頑張ろうね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see. Then let's both do our best!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "シャロ",
           "original": "そんなこと言って、実は\\nココアの方が不安だったんじゃないの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Talk all you want, Cocoa, aren't you the\\none who's actually nervous?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "そんなことないよ！\\nただ、姉として、チノちゃんが\\nこんな夜中に街中を駆け巡るのが心配なの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No way! As her big sister, I'm just\\nworried about Chino-chan running all over\\ntown in the middle of the night!",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "大丈夫だ。\\n危険そうなところは私が担当する。\\nもしもの時には銃もあるしな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry. I'll handle any areas that\\nlook dangerous. I've got my gun if\\nanything happens, too.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "千夜",
           "original": "リゼちゃん、頼もしいわねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "My, how dependable you are, Rize-chan.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "シャロ",
           "original": "無理はしないでくださいね、先輩。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please don't push yourself too hard,\\nSenpai.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "まあ、時間も止まっているし、危険はないさ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, time is stopped anyway, so there's\\nno real danger.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ティッピー",
           "original": "うむ、そうじゃな。\\nわしもお前たちを危険な目にあわせるつもりはない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. I have no intention of putting any\\nof you in harm's way.",
+          "status": "machine_translated"
         }
       }
     },
@@ -574,20 +574,20 @@
         "0": {
           "speaker": "ココア",
           "original": "競争しよっか？\\nどっちがプレゼントを多く配れるか勝負だよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wanna make it a competition? Let's see\\nwho can deliver the most presents!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "へえ、それは面白そうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Heh, now that sounds interesting.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "千夜",
           "original": "となると、１番少ない人が罰ゲームかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case, does whoever delivers the\\nfewest have to do a penalty game?",
+          "status": "machine_translated"
         }
       }
     },
@@ -596,32 +596,32 @@
         "0": {
           "speaker": "チノ",
           "original": "この街は私の方が詳しいはずですから、\\nココアさんは不利ですよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I know this town better than you do, so\\nyou'll be at a disadvantage, Cocoa-san.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "チノちゃん、強気だねぇ。\\nでも、お姉ちゃんの持つお姉ちゃんパワーに\\n妹が勝てるかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh, feisty, Chino-chan! Still, think a\\nlittle sister can beat Onee-chan's\\nOnee-chan Power?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "その根拠のない自信と謎のパワーはなんなの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Where do that baseless confidence and\\nmysterious power even come from?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "青山",
           "original": "あの、やる気があるのは嬉しいのですが、\\n急いで配って間違えたりすると大変ですので\\n競争はちょっと……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, I'm happy to see such enthusiasm, but\\nrushing could lead to delivery mistakes,\\nso maybe no competition...",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "あ、そっか！\\nはーい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, right!\\nYes, ma'am, got it!",
+          "status": "machine_translated"
         }
       }
     },
@@ -630,38 +630,38 @@
         "0": {
           "speaker": "ココア",
           "original": "お互い、頑張ろうね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's both do our best!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "は、はい、頑張ります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yes, I'll do my best.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア（Ｍ）",
           "original": "（チノちゃん、やっぱり緊張してる。\\n　ここはお姉ちゃんとして、さり気なく\\n　緊張をほぐしてあげなくちゃ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Chino-chan really is nervous. As her big\\nsister, I need to subtly help her relax!)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "あれ～？\\nチノちゃん、もしかして緊張してる？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh~?\\nChino-chan, could you be nervous?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "そ、そんなことはありません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No, not at all.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "うん、そうだよね。\\nだって憧れのサンタさんになれたんだもん。\\n嬉しいって気持ちの方が強いよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, of course! You get to be the Santa\\nyou've always admired, after all. You're\\nway more excited than nervous, right?",
+          "status": "machine_translated"
         }
       }
     },
@@ -670,8 +670,8 @@
         "0": {
           "speaker": "チノ",
           "original": "……はい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Yes!",
+          "status": "machine_translated"
         }
       }
     },
@@ -680,32 +680,32 @@
         "0": {
           "speaker": "リゼ",
           "original": "よーし、それじゃ、始めよう。\\nこれはみんなでやるって決めたことなんだ。\\n助け合って、必ず成し遂げよう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All right, let's get started! We decided\\nto do this together. Let's help each other\\nout and see this through!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア＆チノ＆千夜＆シャロ",
           "original": "おーっ！！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah!!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "では、作戦開始だ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then let's begin the operation!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ティッピー",
           "original": "頼んだぞ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm counting on you!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "青山",
           "original": "みなさん、お気を付けて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please take care out there, everyone.",
+          "status": "machine_translated"
         }
       }
     }

@@ -95,6 +95,55 @@ def main():
         help="Output machine-readable JSON for AI agents",
     )
 
+    # motion-ocr
+    motion_ocr_parser = subparsers.add_parser(
+        "motion-ocr",
+        help="Run RapidOCR on motion sprites to detect Japanese text and pixel bounding boxes (requires --extra ocr)",
+    )
+    motion_ocr_parser.add_argument(
+        "lang",
+        nargs="?",
+        choices=list(SUPPORTED_LANGUAGES.keys()),
+        default=None,
+        help="Target language (required with --populate-manifest)",
+    )
+    motion_ocr_parser.add_argument(
+        "--priority",
+        choices=["high", "medium", "low"],
+        default=None,
+        help="Filter by priority tier",
+    )
+    motion_ocr_parser.add_argument(
+        "--psb",
+        default=None,
+        help="Filter by PSB name (e.g. dialog.psb.m)",
+    )
+    motion_ocr_parser.add_argument(
+        "--sprite",
+        default=None,
+        help="Filter by sprite icon ID (e.g. 0004)",
+    )
+    motion_ocr_parser.add_argument(
+        "--image",
+        default=None,
+        help="Run OCR on a single PNG image path instead of template directories",
+    )
+    motion_ocr_parser.add_argument(
+        "--save",
+        action="store_true",
+        help="Write ocr.json into workspace/motion_templates/<priority>/<psb>/<src_key>/",
+    )
+    motion_ocr_parser.add_argument(
+        "--populate-manifest",
+        action="store_true",
+        help="Fill empty 'original' fields in patches/{lang}/motion/manifest.json for untranslated sprites",
+    )
+    motion_ocr_parser.add_argument(
+        "--json",
+        action="store_true",
+        help="Output machine-readable JSON",
+    )
+
     # list
     list_parser = subparsers.add_parser(
         "list",
@@ -171,6 +220,20 @@ def main():
             todo_only=args.todo,
             as_json=args.json,
             sync=args.sync,
+        )
+
+    elif args.command == "motion-ocr":
+        from .motion_ocr import run_motion_ocr
+
+        run_motion_ocr(
+            lang=args.lang,
+            priority=args.priority,
+            psb=args.psb,
+            sprite=args.sprite,
+            image_path=args.image,
+            save=args.save,
+            populate_manifest=args.populate_manifest,
+            as_json=args.json,
         )
 
     elif args.command in ("list", "status"):

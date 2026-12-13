@@ -6,188 +6,188 @@
         "0": {
           "speaker": "チノ",
           "original": "おはようございます、ココアさん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good morning, Cocoa-san.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "あっ！　おはよう、チノちゃん！\\nさあ、朝食ができてるから座って？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh! Morning, Chino-chan!\\nBreakfast is all ready, so grab a seat!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "チノ",
           "original": "えっ？\\nココアさんが作ってくれたんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?\\nYou made breakfast, Cocoa-san?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ありがとうございます。\\nすみません、昨日も夕飯を作ってもらったのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nI'm sorry, especially since you made\\ndinner yesterday too.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "いいのいいの。\\n勝手にやったんだから気にしないで？\\nはい、まずは焼き立てのパンだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't mention it! I did it because I\\nwanted to, so don't worry.\\nFirst up, freshly baked bread!",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "ええっ！？\\n朝からパンを焼いてくれたんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wha--!?\\nYou baked bread from scratch this morning?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "うん。\\nチノちゃん、なんだか元気なかったから――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yup!\\nYou've seemed kinda down lately, so--",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "おいしいパンで、悩みを少しでも\\n軽くできたらって思って。\\nてへへ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I thought some yummy bread might help\\nease your worries a little.\\nTehehe...",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "ココアさん……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san...",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "それと、こっちはオムレツだよ。\\n形は失敗しちゃったけど、味は大丈夫だから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And over here is an omelette!\\nThe shape didn't quite turn out right,\\nbut the taste should be fine!",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "あの、形も何も、ケチャップがかかりすぎていて\\n何が何だかわからないんですが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, forget the shape--there's so much\\nketchup on it, I can't even tell what\\nit's supposed to be.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア",
           "original": "えっ！？\\nこれ、チノちゃんの顔を描いたんだよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?\\nI drew your face on it, Chino-chan!",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "これが私ですか！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's supposed to be me!?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "最初は、ティッピーの絵にしようと\\n思ったんだけど、この方がチノちゃんも\\n喜んでくれるかなって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "At first I was gonna draw Tippy, but I\\nfigured this would make you even happier!",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "（これは、どう見てもケチャップのかけすぎで\\n　ケチャップの味しかしなさそうですが……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(No matter how you look at it, there's so\\nmuch ketchup it'll only taste like\\nketchup...)",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "（でも、ねぼすけのココアさんが\\n　わざわざ早起きして作ってくれたんですね）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, sleepyhead Cocoa-san went out of\\nher way to wake up early and make this\\nfor me.)",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "ココア",
           "original": "さあ、チノちゃん。\\n冷めないうちにめしあがれ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come on, Chino-chan!\\nDig in before it gets cold!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "はい、いただきます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you for the meal.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ココア",
           "original": "じー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "*stare*...",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "う……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Urk...",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "ココア",
           "original": "じー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "*stare*...",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "（た、食べづらい……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I-It's hard to eat like this...)",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "チノ",
           "original": "ココアさんは食べないんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aren't you going to eat, Cocoa-san?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "食べるけど、まずは味の感想が聞きたいな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I will, I just want to hear what you think\\nof it first~",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "そ、そうですか。\\nじゃあ、パンから……あむっ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I see.\\nThen I'll start with the bread... *nom*...",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "ココア",
           "original": "どうかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How is it?",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "チノ",
           "original": "とても香りがよくて、ふかふかでおいしいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's so fragrant, fluffy, and delicious!",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "ココア",
           "original": "よかったぁ！\\nじゃあ、次はオムレツも食べてみて？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yay, what a relief!\\nNow try the omelette next!",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "チノ",
           "original": "中がとろとろです……！\\nこれ、チーズが入っているんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's all melty inside...!\\nDid you put cheese in this?",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "ココア",
           "original": "うん、冷蔵庫にあったから一工夫してみたんだ。\\nチノちゃんがおいしいものを食べて\\n元気になってくれたら、私も嬉しいな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, I found some in the fridge and got\\ncreative! If eating something tasty cheers\\nyou up, Chino-chan, that makes me happy!",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "チノ",
           "original": "ココアさん……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san...",
+          "status": "machine_translated"
         }
       }
     },
@@ -195,24 +195,24 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "ココアさん……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Cocoa-san...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "はい、確かに元気が出そうです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I feel my energy coming back.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "早起きさせて、すみません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry you had to wake up early.",
+          "status": "machine_translated"
         }
       }
     },
@@ -221,8 +221,8 @@
         "0": {
           "speaker": "チノ",
           "original": "はい、確かに元気が出そうです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I feel my energy coming back.",
+          "status": "machine_translated"
         }
       }
     },
@@ -231,14 +231,14 @@
         "0": {
           "speaker": "ココア",
           "original": "でしょ？\\n朝食はしっかり食べないと、\\n１日保たないって言うしね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right?\\nThey say you can't get through the day\\nwithout a proper breakfast!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "栄養つけて、悩みも吹き飛ばして、\\n今日も頑張ろうね、チノちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Fuel up, blow those worries away, and\\nlet's do our best today, Chino-chan!",
+          "status": "machine_translated"
         }
       }
     },
@@ -247,8 +247,8 @@
         "0": {
           "speaker": "チノ",
           "original": "ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         }
       }
     },
@@ -257,14 +257,14 @@
         "0": {
           "speaker": "ココア",
           "original": "やだな～、そんなに真面目にお礼なんて\\n言わなくていいよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aw, come on~ You don't need to thank me\\nso seriously!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "これは姉として当然のことをしてるだけだからね。\\nだから、じゃんじゃん頼ってもらっていいんだよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm just doing what any big sister would!\\nSo go ahead and lean on me all you want!",
+          "status": "machine_translated"
         }
       }
     },
@@ -273,26 +273,26 @@
         "0": {
           "speaker": "チノ",
           "original": "早起きさせて、すみません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry you had to wake up early.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "えっ？\\nどうして謝るの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?\\nWhy are you apologizing?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "チノ",
           "original": "その、わざわざパンを焼くために\\nココアさんに早起きをさせてしまったので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, you went out of your way to get up\\nearly just to bake bread for me...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "う、ううん、気にしないで！\\n今日は、その、ほら、\\nたまたま早く目が覚めちゃっただけだから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No, don't worry about it!\\nToday I, um, you know... I just happened\\nto wake up early by pure chance!",
+          "status": "machine_translated"
         }
       }
     },
@@ -301,44 +301,44 @@
         "0": {
           "speaker": "チノ",
           "original": "ココアさん……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "（ココアさんの気遣いに応えるためにも、\\n　パーティーは絶対、成功させなくちゃ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(To live up to Cocoa-san's kindness,\\nI have to make this party a success.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "チノ",
           "original": "（だからこそ、ココアさんには相談できません。\\n　……ごめんなさい）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That's exactly why I can't ask Cocoa-san\\nfor advice. ...I'm sorry.)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ココアさんも早く食べないと遅刻しますよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You'd better eat too, Cocoa-san, or\\nyou'll be late for school.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "あっ、いっけない！\\nいだきまーす！\\nあむあむあむ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, shoot!\\nThanks for the meal!\\n*munch, munch, munch*...",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "そんなに急いで食べたら、喉に詰まりますよ。\\n牛乳を用意しますね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If you eat that fast, you'll choke.\\nI'll pour you a glass of milk.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "うん！\\nありがとう、チノちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mm!\\nThanks, Chino-chan!",
+          "status": "machine_translated"
         }
       }
     }

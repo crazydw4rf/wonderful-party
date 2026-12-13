@@ -6,182 +6,182 @@
         "0": {
           "speaker": "チノ",
           "original": "（洗い物はこれでいいですね。\\n　あとはコーヒーカップを拭いてしまえば\\n　片付けは終わりで……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That takes care of the washing up.\\nOnce I dry the coffee cups, closing\\nchores will be all done...)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "タカヒロ",
           "original": "チノ、お疲れ様。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good work today, Chino.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "タカヒロ",
           "original": "そろそろ夕飯の時間だから上がりなさい。\\n残りはやっておくよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's almost time for dinner, so clock out.\\nI'll take care of the rest.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "はい、よろしくお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "……あ、そうだ。\\nお父さん、おじいちゃん、\\n相談したいことがあります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh, right.\\nDad, Grandpa, there's something I'd like\\nto ask your advice on.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ティッピー",
           "original": "ん？　なんじゃ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm? What is it?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "タカヒロ",
           "original": "どうしたんだい？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What's on your mind?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "実は、ココアさんやリゼさんたちと\\nここでクリスマスパーティーをすることに\\nなったのですが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, Cocoa-san, Rize-san, and everyone\\nare going to have a Christmas party\\nhere...",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "タカヒロ",
           "original": "ああ、聞いているよ。\\nチノが準備するんだろう？\\n店のことは気にしないで、存分に楽しみなさい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, I heard about that. You're in charge\\nof setting it up, right? Don't worry about\\nthe shop--just enjoy yourselves.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "はい、ありがとうございます。\\n実はその準備のことで相談が……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you.\\nActually, my question is about preparing\\nfor it...",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "タカヒロ",
           "original": "準備のこと？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "About preparing for it?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "その、どんなパーティーをすればいいか\\n迷っているんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, I'm not sure what kind of party\\nI should put together.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "今日、マヤさんとメグさんに\\n聞いてみたのですが、２人とも、みんなで\\nわいわいするものだと言っていました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I asked Maya and Megu today, and they\\nboth said it's just about everyone\\nhaving a lively time together.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "私は、今まで家族としか\\nクリスマスパーティーをしたことが\\nなかったので、よくわからないのですが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I've only ever spent Christmas with\\nfamily before, so I don't really know,\\nbut--",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "本当に、それだけでいいんでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is that really all it takes?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "タカヒロ",
           "original": "……なるほど。\\n確かに、お友達の言うとおり、\\nかしこまる必要はないと思う。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...I see.\\nYour friends are right, Chino.\\nThere's no need to be so formal about it.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "タカヒロ",
           "original": "みんなで集まり、会話を楽しみ、\\n食事を楽しむだけで充分だ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Simply gathering together, enjoying good\\nconversation, and sharing a meal is more\\nthan enough.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "タカヒロ",
           "original": "もちろんパーティーには\\n他にも色々な楽しみ方がある。\\nチノなりに、みんなとの心躍る時間を作ればいい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Of course, there are plenty of other ways\\nto enjoy a party. Just create a joyful\\ntime with everyone in your own way.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "チノ",
           "original": "私なりの……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In my own way...",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "タカヒロ",
           "original": "もし、思い描くパーティーに\\n必要なものがあるのなら、\\n用意するから遠慮なく言いなさい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If there's anything you need for the party\\nyou have in mind, don't hesitate to ask.\\nI'll get it for you.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "はい、ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you very much.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "ココア",
           "original": "チノちゃん。\\n夕飯の準備できたけど、お片付け、終わった？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan!\\nDinner's ready--are you done cleaning up?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "チノ",
           "original": "あ、はい。\\nあとは父がやってくれるそうなので、\\n今、行きます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, yes.\\nDad said he'll handle the rest,\\nso I'll be right there.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "おじさん、ありがとうございます。\\nバーのお仕事、頑張ってください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you, Mr. Kafuu!\\nHave a great shift at the bar!",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "タカヒロ",
           "original": "ああ。\\nそれじゃ、２人ともお疲れ様。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure.\\nGood work today, you two.",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "お疲れ様です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good work today.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "ココア",
           "original": "ティッピーもお仕事頑張ってね～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good luck at work too, Tippy~!",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "タカヒロ",
           "original": "ふっ……。\\nココア君が来てくれたおかげで、\\nこの家もすっかり賑やかになったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Heh...\\nEver since Cocoa came to stay, this house\\nhas gotten so much livelier.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "タカヒロ",
           "original": "チノも笑顔が多くなったし、\\n今年は楽しいクリスマスになりそうだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino smiles a lot more now, too.\\nLooks like this Christmas is going to be\\na fun one.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "ティッピー",
           "original": "わしゃ、静かな方が好きだったんじゃがの。\\nしかしまあ、今の喧噪も悪くないな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmph. I used to prefer peace and quiet,\\nmyself. Still, all this liveliness\\nisn't half bad either.",
+          "status": "machine_translated"
         }
       }
     }

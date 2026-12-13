@@ -6,164 +6,164 @@
         "0": {
           "speaker": "チノ",
           "original": "おはようございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good morning.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ティッピー",
           "original": "おはよう、チノ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Morning, Chino.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "タカヒロ",
           "original": "おはよう。\\n今、朝食の支度をしているから\\n少し待ってなさい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Morning.\\nI'm getting breakfast ready right now,\\nso hang on a moment.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "……あの、お父さん。\\n聞きたいことがあるんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Um, Father.\\nThere's something I wanted to ask you.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "タカヒロ",
           "original": "ん？　なんだい？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? What is it?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "今年のクリスマスは、\\n私がお店の飾り付けをやってもいいでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Would it be alright if I handled\\nthe Christmas decorations for the shop\\nthis year?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "タカヒロ",
           "original": "ああ、問題ないよ。\\nチノに考えがあるなら任せる。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure, no problem at all.\\nIf you've got an idea in mind,\\nI'll leave it to you.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "タカヒロ",
           "original": "なんだ、ずいぶんと嬉しそうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well now, you certainly look happy.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "そ、そんなことは……あるかもです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-That's not... well, maybe a little.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "タカヒロ",
           "original": "ああ、そうだ。\\nこっちもチノに言っておくことがあったんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, right.\\nThere was something I meant to tell\\nyou too, Chino.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "え？　なんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What is it?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "タカヒロ",
           "original": "今年のクリスマス限定メニューなんだが、\\n何を作るか、ココア君たちが決めてくれたよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "About this year's Christmas special--\\nCocoa-kun and the others went ahead\\nand decided what to make.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "……あっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Ah!",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "（し、しまった！\\n　ケーキ作りに夢中になっていたせいで、\\n　限定メニューのことをすっかり忘れてました！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(O-Oh no!\\nI was so caught up in making the cake\\nI forgot all about the limited menu!)",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "（うちはいつも、クリスマスに\\n　限定のメニューを出してるのに……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Even though we always put out\\na special Christmas menu every year...)",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "す、すみません。\\nすっかり忘れてしまって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I'm so sorry.\\nIt completely slipped my mind...",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "タカヒロ",
           "original": "気にしなくていい。\\nココア君も、自分で考えてみたいって\\n乗り気だったしな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry about it.\\nCocoa-kun was really eager to come up\\nwith something herself anyway.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "タカヒロ",
           "original": "メニューの内容は、\\nあとでココア君に聞くといい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ask Cocoa-kun about the details\\nlater, alright?",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "あ、はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, yes, I will.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "（ココアさんはパンを焼くのが得意だし、\\n　もしかして限定のパンでしょうか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Cocoa-san is great at baking bread,\\nso maybe she picked a special\\nChristmas loaf?)",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "チノ",
           "original": "（ココアさんのパンはどれもおいしいから、\\n　限定メニューとして出しても\\n　大丈夫そうですが――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Her bread is always delicious,\\nso it'd probably work fine as\\na limited-time item, but--)",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "（このままじゃ、うちがパン屋さんと\\n　誤解されそうですね）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(At this rate, people are going to\\nmistake our cafe for a bakery.)",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "あれ？\\nその肝心のココアさんは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Speaking of which,\\nwhere is Cocoa-san...?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "ティッピー",
           "original": "まだ起きてこんわい。\\nそろそろ起こしに行った方がよさそうじゃな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still hasn't gotten up, that girl.\\nBetter go wake her before too long.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "チノ",
           "original": "わかりました。\\nちょっと行ってきますね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Understood.\\nI'll go check on her right now.",
+          "status": "machine_translated"
         }
       }
     }

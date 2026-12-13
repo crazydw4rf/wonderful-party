@@ -6,164 +6,164 @@
         "0": {
           "speaker": "青山",
           "original": "こんにちは。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good afternoon.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "あ、青山さん！\\nいらっしゃいませ、お好きな席へどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, Aoyama-san!\\nWelcome! Please take any seat you like.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "青山",
           "original": "はい、ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "（青山さん……！\\n　まさか、昨日の今日で来てくれるなんて）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Aoyama-san...!\\nI can't believe she showed up the very\\nnext day!)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "ココアさん、\\n青山さんのオーダーは私が聞いてきます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san,\\nI'll go take Aoyama-san's order.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "うん、よろしくね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure, go right ahead!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "いらっしゃいませ。\\nご注文をお伺いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome.\\nMay I take your order?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "青山",
           "original": "そうですね。\\nでは、今日はブルーマウンテンをお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see.\\nToday I'll have a Blue Mountain, please.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Certainly, right away.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "じー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "*stare*...",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "青山",
           "original": "どうかしました？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is something the matter?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "あの、実は……\\n青山さんにお聞きしたいことがあるんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, actually...\\nThere's something I'd like to ask you,\\nAoyama-san.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "青山",
           "original": "あら、私にですか？\\n一体なんでしょう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, ask me?\\nWhatever could it be?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "（あっ！\\n　そうだ、ここで青山さんに相談したら\\n　ココアさんたちにも聞かれてしまいます）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Oh!\\nWait, if I talk to Aoyama-san here,\\nCocoa-san and Rize-san will overhear!)",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "えっと……その……ここではちょっと……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Er... well... Not right here, um...",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "青山",
           "original": "ああ、なるほど。\\nでは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, I understand.\\nIn that case...",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "青山",
           "original": "すみません、ココアさん、リゼさん。\\nチノさんに取材したいことがあるので、\\n少しお借りしてもよろしいでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me, Cocoa-san, Rize-san.\\nI have something I'd like to interview\\nChino-san about. May I borrow her briefly?",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "ええっ！？\\nも、もしかして次回作の主人公やヒロインに\\nチノちゃんを！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaat!?\\nA-Are you making Chino-chan the star or\\nheroine of your next novel?!",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "青山",
           "original": "ええ、そんなところです。\\nモデルとして使わせて頂けたらと。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, something like that.\\nI'd love to use her as a model.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "リゼ",
           "original": "これは、もしかして……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait, could this be...",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "よし。\\nチノ、店は私が見ておくから大丈夫だ。\\n安心して行ってこい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright.\\nI'll keep an eye on the shop, Chino.\\nGo on, don't worry about things here.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "はい、よろしくお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you very much.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "青山",
           "original": "すみません、すぐに戻りますので。\\nそれでは行きましょうか、チノさん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse us--we'll be right back.\\nShall we go, Chino-san?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "ど、ど、どうしようリゼちゃん！\\nこれでチノちゃんが有名人になっちゃったら、\\nここにファンが押し寄せてくるよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wh-Wh-What do we do, Rize-chan!?\\nIf Chino-chan becomes famous, fans are\\ngonna swarm the cafe!",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "ココア",
           "original": "私が、行きすぎたファンから守らなくちゃ！\\nリゼちゃんも、ＳＰとして\\nチノちゃんをガードしないと！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I have to protect her from overzealous\\nfans! You need to guard Chino-chan like\\na Secret Service bodyguard too, Rize-chan!",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "リゼ",
           "original": "気が早すぎだろ。\\nそれに私はＳＰじゃなくてただの店員だ。\\nほら、仕事に戻るぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Way to jump the gun.\\nAnd I'm not a bodyguard, I'm just a\\nwaitress. Come on, back to work.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "ココア",
           "original": "はーい……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay...",
+          "status": "machine_translated"
         }
       }
     }

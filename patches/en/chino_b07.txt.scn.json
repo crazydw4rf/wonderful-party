@@ -6,110 +6,110 @@
         "0": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "うーん、さすがに疲れたなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whew, okay, I'm wiped out.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "なかなか成功しないねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's really not working out, huh...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "これで、試作１５回目も失敗ですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That makes attempt number fifteen a\\nfailure too.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "マヤ",
           "original": "で、でもさ、これは結構ふくらんだし、\\n上からクリーム塗ったら、\\nそれっぽくなるんじゃね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "B-But hey, this one rose pretty well!\\nIf we cover it in cream, it'll look the\\npart, right?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "メグ",
           "original": "見た目がおいしそうに見えても、\\n食べたら生焼けだってバレちゃうよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even if it looks tasty, everyone will\\ntell it's underbaked the second they\\ntake a bite.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "マヤ",
           "original": "そっかぁ。\\nまあ、そうだよなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, right...\\nYeah, fair point.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "材料、なくなってしまいましたね。\\nこれではもう試作できません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We're out of ingredients too.\\nWe can't make any more test batches.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "メグ",
           "original": "何がいけなかったのかなぁ？\\n色々アレンジして、おいしい物に\\nなるはずだったのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wonder what went wrong? We customized\\nit so much, it was supposed to turn out\\ndelicious.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "（やっぱり、そのアレンジが\\n　失敗する原因だったのかもしれません）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That improvising might have been the\\nwhole reason we kept failing...)",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "（私もおいしくしたいと気がはやって\\n　つい色々と入れてしまいましたし……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I got carried away wanting to make it\\ntaste good and added all kinds of extra\\nthings too...)",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "メグ",
           "original": "やっぱり、ケーキは難しいんだね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Baking cakes really is hard.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "マヤ",
           "original": "クリスマスまであと何日だっけ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How many days left till Christmas?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "（そう、クリスマスまで時間が……\\n　このままでは、ケーキがない\\n　クリスマスパーティーになってしまいます）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Right, Christmas is almost here...\\nAt this rate, we'll have a Christmas\\nparty with no cake.)",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "（こんなに試作を重ねても失敗するなんて。\\n　でも、ここで買ってきたケーキを出したら\\n　おもてなしの心がみんなに届きません……！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Even after so many tries, we still\\nfailed. But a store-bought cake won't\\nconvey my heart of hospitality...!)",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "マヤ",
           "original": "な、なあ、チノ、元気出せって！\\n次は成功するからさ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "H-Hey, cheer up, Chino!\\nWe'll nail it next time for sure!",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "メグ",
           "original": "ごめんね……。\\nお手伝いしてるのに\\n足を引っ張っちゃったみたい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry... I came to help, and I feel\\nlike I just held you back.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "マヤ",
           "original": "私、もっと色々な本見て研究するよ。\\nそれでチノの力になる！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm gonna read way more books and study\\nup! I'll definitely help you pull it off!",
+          "status": "machine_translated"
         }
       }
     },
@@ -117,24 +117,24 @@
       "select_prompt": {
         "speaker": "マヤ",
         "original": "私、もっと色々な本見て研究するよ。\\nそれでチノの力になる！",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "I'm gonna read way more books and study\\nup! I'll definitely help you pull it off!",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you both.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "まだ時間はあります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We still have time.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "私には才能がないんですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I guess I have no talent for this.",
+          "status": "machine_translated"
         }
       }
     },
@@ -143,26 +143,26 @@
         "0": {
           "speaker": "チノ",
           "original": "ありがとうございます。\\nお２人には、ここまでつき合ってもらって\\n感謝しています。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you both. I'm truly grateful you\\nstuck with me this far.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "チノ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino...",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "チノちゃん？\\nここまでって……もしかして……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan? 'This far'...\\nWait, you don't mean...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "いえ、大丈夫です。\\n諦めたわけではありません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I'm fine.\\nI haven't given up.",
+          "status": "machine_translated"
         }
       }
     },
@@ -171,14 +171,14 @@
         "0": {
           "speaker": "マヤ",
           "original": "ああ、そうだよな！\\n今日が初めてなんだし、まだまだこれからだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that's right! Today was just our\\nfirst try--we're only getting started!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "メグ",
           "original": "うん！　もっと頑張ろう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah! Let's keep trying our best.",
+          "status": "machine_translated"
         }
       }
     },
@@ -187,8 +187,8 @@
         "0": {
           "speaker": "チノ",
           "original": "まだ時間はあります。\\nクリスマスまでに何とかしてみせます。\\n諦めたら、それで終わってしまいますし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We still have time. I'll pull it off by\\nChristmas somehow. If I give up now,\\nit's all over.",
+          "status": "machine_translated"
         }
       }
     },
@@ -197,14 +197,14 @@
         "0": {
           "speaker": "メグ",
           "original": "そうだよね、チノちゃん。\\nぎりぎりまで頑張ってみよう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're right, Chino-chan.\\nLet's give it our all right up to the\\nwire!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "ああ、その意気だぜ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that's the spirit!",
+          "status": "machine_translated"
         }
       }
     },
@@ -213,32 +213,32 @@
         "0": {
           "speaker": "チノ",
           "original": "私には才能がないんですね。\\nきっと、私の取り柄なんて、\\nコーヒーを淹れることだけなんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I guess I have no talent for this.\\nBrewing coffee is probably my only\\nredeeming quality.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "メグ",
           "original": "そ、そんなことないよ！\\nチノちゃん、他にもいっぱいできることがあるよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-That's not true!\\nThere are tons of other things you're\\ngood at, Chino-chan!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "そうだよ！\\n失敗は成功のもとっていうじゃん。\\nだから大丈夫だって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah! You know what they say--failure is\\nthe stepping stone to success! So don't\\nworry!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "メグ",
           "original": "うん！\\nこれだけ失敗したんだから、\\n次はもう成功しか残ってないよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right! After failing this many times,\\nthe only thing left is success!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "……はい。\\nすみません、気をつかわせてしまって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Yes.\\nI'm sorry for making you worry.",
+          "status": "machine_translated"
         }
       }
     },
@@ -247,170 +247,170 @@
         "0": {
           "speaker": "チノ",
           "original": "（でも、どうしたらいいのでしょう？\\n　どうすれば、上手く作れるように\\n　なるのでしょうか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, what should I do? How can I get\\ngood enough to bake it properly?)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "あのさ、チノ。\\n思ったんだけど――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Chino.\\nI just had a thought--",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "本だけだとやっぱ難しいし、誰かお菓子作りが\\n上手い人に習ってみたらどうかな？\\nたとえばココアとか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Books alone are tough, so why not learn\\nfrom someone good at making sweets?\\nLike Cocoa, maybe?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "いえ、ココアさんはパンしか作れないので。\\nそれに……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, Cocoa-san can only bake bread.\\nBesides...",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "（ここでココアさんに手伝ってもらうと、\\n　秘密にした意味がなくなってしまいます）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(If I ask Cocoa-san for help now, there's\\nno point in having kept it a secret.)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "メグ",
           "original": "チノちゃん？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "いえ、とにかく、なるべくココアさんには\\n頼らずに頑張りたいんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nothing. Anyway, I want to try my best\\nwithout relying on Cocoa-san if I can.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "メグ",
           "original": "ん～、でも、他に\\nお菓子作りが上手そうな人って……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, then who else is good at making\\nsweets...?",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "マヤ",
           "original": "あっ！\\n千夜なら色々教えてくれるんじゃね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh! Couldn't Chiya teach you a ton of\\nstuff?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "千夜さんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya-san?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "マヤ",
           "original": "だってさ、甘兎庵のお菓子って\\n千夜も作ってるんでしょ？\\nあれ、すっごくおいしいじゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I mean, Chiya helps make the sweets at\\nAma Usa An, right? And those are crazy\\ngood!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "メグ",
           "original": "うん、そうだね。\\n和菓子を作るのが得意な千夜さんだったら\\n頼れるかも。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, good idea! Chiya-san is great at\\nmaking Japanese sweets, so maybe we can\\ncount on her.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "ですが、和菓子とケーキでは\\n作り方も違うのでは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, aren't Japanese sweets and cakes\\nmade completely differently...?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "マヤ",
           "original": "まあ、どっちもお菓子なんだから大丈夫じゃね？\\nこういうのは、当たって砕けろの精神だよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, sweets are sweets, right?\\nThat's what the 'go for broke' spirit\\nis all about!",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "メグ",
           "original": "砕けちゃ元も子もないよ～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If we go broke, that defeats the whole\\npoint~",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "（千夜さん……。\\n　確かに、和菓子だって繊細に作るものだし\\n　ケーキ作りに通じるのかもしれません）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Chiya-san... Japanese sweets are\\ndelicate to make too, so maybe the\\nskills carry over to cake-making.)",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "（マヤさんの言うとおり、\\n　ここは当たって砕けろの精神で\\n　聞いてみるべきかも……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Maya-san is right. Maybe I should just\\ngo for broke and ask her...)",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "わかりました。\\n明日、千夜さんに相談してみます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Understood.\\nI'll go ask Chiya-san tomorrow.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "メグ",
           "original": "うん、それがいいと思うよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, I think that's a great idea.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "メグ",
           "original": "力になれなくて本当にごめんね。\\nダイニングキッチンも占領しちゃったし、\\nココアちゃんたちにも謝らなくちゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry we couldn't help more. We\\nhogged the kitchen too, so we should say\\nsorry to Cocoa-chan and the others.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "いえ、いいんです。\\nお２人とも、今日は\\n本当にありがとうございました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, please don't worry about it.\\nThank you both so much for everything\\ntoday.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "マヤ",
           "original": "ううん、私も楽しかったし\\nこっちこそ、ありがとうって感じだよ。\\n明日は千夜と頑張れ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nah, I had a blast, so thank YOU!\\nGood luck with Chiya tomorrow!",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "メグ",
           "original": "何かあったら、また手伝うからね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If you ever need anything else, we'll\\nhelp again, okay?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "はい、ありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, thank you very much.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "それで……\\nとりあえず、この失敗作の群れを\\nどうするかですが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Now then...\\nWhat should we do with this mountain of\\nfailed cakes?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "マヤ",
           "original": "あー、どうしよっか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ahh, good question.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "メグ",
           "original": "生焼けなのは、\\nもう一度焼けば食べられるかなぁ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Do you think the underbaked ones would\\nbe edible if we bake them again?",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "マヤ",
           "original": "まあ、道具とか片付けてから考えるか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, let's clean up the kitchen first\\nand figure it out after!",
+          "status": "machine_translated"
         }
       }
     }

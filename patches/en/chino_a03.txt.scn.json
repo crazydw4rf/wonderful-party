@@ -6,32 +6,32 @@
         "0": {
           "speaker": "チノ",
           "original": "ふう……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Phew...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "（お風呂にゆっくりつかっていれば、\\n　クリスマスパーティーのいいアイディアが\\n　浮かぶと思ったけど……全然だめですね）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I thought a long soak in the bath might\\nspark a good idea for the Christmas\\nparty... No luck at all.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "チノ",
           "original": "（１人で考えるのには限界が……\\n　ココアさんの言うとおり、やっぱり\\n　誰かに相談した方がいいのでしょうか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(There's only so much I can think of\\nalone... Maybe Cocoa-san is right, and I\\nshould ask someone for advice?)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "（相談することで\\n　ヒントだけでももらえたら……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Even if talking it over only gives me a\\nsmall hint...)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "（……よし、決めた。\\n　明日、さっそく相談してみましょう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Alright, it's decided.\\nI'll ask someone for advice first thing\\ntomorrow.)",
+          "status": "machine_translated"
         }
       }
     }

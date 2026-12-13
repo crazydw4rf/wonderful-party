@@ -95,6 +95,7 @@ uv run python cli.py apply <lang>          # Overlay scenario patches onto stagi
 uv run python cli.py build <lang> [--repatch] # Compile scenario + motion patches and pack release/rePatch zips
 uv run python cli.py motion-export [--lang <lang>] # Export sprite PNGs, metadata, and HTML previews
 uv run python cli.py motion-status <lang> [--priority high|medium|low] [--psb <name>] [--todo] [--sync] [--json]
+uv run --extra ocr python cli.py motion-ocr [lang] [--psb <name>] [--priority high|medium|low] [--sprite <id>] [--image <path>] [--save] [--populate-manifest] [--json]
 uv run python cli.py progress              # Recalculate scenario translation stats and update badges
 uv run python cli.py list [lang]           # List per-scenario translation progress (interactive TUI/pager)
 ```

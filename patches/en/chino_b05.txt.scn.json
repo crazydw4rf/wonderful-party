@@ -6,164 +6,164 @@
         "0": {
           "speaker": "リゼ",
           "original": "ありがとうございました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "またのお越しをお待ちしてます！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please come again!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "お客さん、いなくなっちゃった。\\n今日は何だか寂しいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All the customers left.\\nIt feels kinda lonely today.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "まあ、今日はチノがいないし、\\nあまり忙しくなっても困るけどな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, Chino's out today, so it'd be\\ntrouble if we got too busy anyway.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "大丈夫！\\nそういう時は私に任せて？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry!\\nYou can leave it to me when that happens!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "……余計に不安だ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Now I'm even more worried.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "なんで！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why!?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "タカヒロ",
           "original": "やあ、お疲れ様。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, good work, you two.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "あれ、どうしたんですか？\\nまだバーの開店には早すぎですよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh, what's up?\\nIsn't it way too early to open the bar?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "タカヒロ",
           "original": "ああ、チノに部屋を追い出されてしまってね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, Chino kicked me out of the room.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "追い出された！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Kicked you out!?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "ティッピーまで！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even Tippy too!?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "タカヒロ",
           "original": "なんでも、今日はチノの許可が出るまで\\nダイニングキッチンに立ち入り禁止だそうだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Apparently the dining kitchen is\\noff-limits today until Chino says it's\\nokay to go in.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "えええええ～！？\\nチノちゃんが立てこもり！？\\nもしかして、反抗期！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaaaat!? Chino-chan barricaded herself\\nin!? Could it be... her rebellious phase!?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "いや、そんなわけないだろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, there's no way it's that.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "で、で、でも！\\nキッチン立ち入り禁止にされたら\\nご飯はどうするの～！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "B-B-But! If the kitchen is off-limits,\\nwhat are we gonna do about dinner~?!",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "リゼ",
           "original": "そっちの心配か！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "THAT'S what you're worried about?!",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "タカヒロ",
           "original": "確かに、大変なことになったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed, we've got a real crisis on our\\nhands.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "そのわりには、なんだか嬉しそうですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You look pretty happy for someone saying\\nthat, though.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "タカヒロ",
           "original": "ああ、まあね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Haha, well, yeah.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "タカヒロ",
           "original": "今まであまり自己主張をしてこなかったが、\\n最近は色々と言うようになった。\\nチノも、いつの間にか成長したんだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "She rarely asserted herself before, but\\nlately she's been speaking up a lot.\\nChino's grown up before I even knew it.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "わ、私、心配だからちょっと見てくる～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I'm worried, so I'm gonna go peek in!",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "やめとけ、ココア。\\nここはそっとしておいてやれ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cut it out, Cocoa.\\nJust leave her be for now.",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "ココア",
           "original": "で、でも～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "B-Buuut~!",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "タカヒロ",
           "original": "何も心配ないさ。\\n少し待っていてあげよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's nothing to worry about.\\nLet's just wait patiently for her.",
+          "status": "machine_translated"
         }
       }
     }

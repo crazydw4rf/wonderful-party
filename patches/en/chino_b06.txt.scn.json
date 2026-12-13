@@ -6,290 +6,290 @@
         "0": {
           "speaker": "チノ",
           "original": "準備はいいですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is everyone ready?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "メグ",
           "original": "うん、道具はこれで大丈夫だよ。\\n材料は全部そろった？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep, the tools are all set.\\nDo we have all the ingredients?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "えーっと、小麦粉に生クリームだろ？\\nイチゴとかフルーツもばっちりだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see... flour and heavy cream, check!\\nStrawberries and fruit, all set!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "マヤ",
           "original": "あとは、たまごに、グラニュー糖に牛乳とバター、\\nそれとバニラエッセンス！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Plus eggs, granulated sugar, milk, butter,\\nand vanilla extract!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "……この本を見る限り、問題なさそうですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Going by this book, it looks like\\nwe have everything we need.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "メグ",
           "original": "いよいよだね～。\\nなんだかどきどきしてきた。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here we go~\\nMy heart's starting to race.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "マヤ",
           "original": "図書館から借りてきた本もたっぷりあるし、\\nこの通りにすればケーキ作りなんて楽勝だよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We've got tons of books from the library.\\nFollow these and baking a cake will be\\na breeze!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "はい、みんなの力を合わせたら\\nきっと上手くやれます。\\nでは、さっそく始めましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes. If we all work together, I'm sure\\nwe can pull it off.\\nLet's get started right away.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "マヤ＆メグ",
           "original": "おーっ！！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah!!",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "といっても、いきなりフルーツケーキや\\nブッシュ・ド・ノエルは難しそうですし、\\n基本から行きましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That said, a fruit cake or Buche de Noel\\nseems hard right off the bat, so let's\\nstart with the basics.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "マヤ",
           "original": "ということは、基本のショートケーキだな！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Meaning a classic shortcake, right!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "メグ",
           "original": "そうだね、それから作ってみよっか。\\nえーと、作り方は……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, let's try making that first.\\nLet's see, the instructions say...",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "本には、まずはスポンジ作りから、とありますね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The book says to start by making the\\nsponge cake.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "マヤ",
           "original": "スポンジって土台だろ？\\n土台が完成したらできたも同然じゃね？\\nあとはそこにクリーム塗るだけだしさ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's the base, right? Once that's done,\\nwe're basically finished! All that's left\\nis spreading cream on it.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "メグ",
           "original": "うーん、そんな簡単にいくのかなぁ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, I wonder if it's really that easy...",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "とりあえず、練習のつもりで\\n１度作ってみましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's try making one as practice for now.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "まずは……型にクッキングシートをひきます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "First... line the cake pan with\\nparchment paper.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "マヤ",
           "original": "でー、次は……\\nそこに卵黄を入れるって書いてある。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And next... it says to add the egg yolks.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "マヤ",
           "original": "卵黄ってことは、黄身だけ入れるんだよな？\\nどうやって黄身と白身をわけるんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Egg yolks means just the yellow part,\\nright? How do we separate the yolks\\nfrom the whites?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "メグ",
           "original": "あっ！\\n私、テレビでたまごの殻に黄身だけ残して割る\\nやり方を見たことあるよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh! I saw a trick on TV where you crack\\nthe egg and keep just the yolk inside\\nthe shell!",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "マヤ",
           "original": "へー、そんな方法あるんだ。\\nどうやるんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa, there's a trick like that?\\nHow do you do it?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "メグ",
           "original": "まずは、たまごに少しひびを入れてね、\\n上と下に分けるようにして割るの。\\nそうすると下に中身が残るらしいの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "First you crack the egg slightly and\\nsplit it into a top and bottom half.\\nThe inside stays in the bottom shell.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "メグ",
           "original": "それから、黄身がこぼれないように傾けて、\\n白身だけを別の容器に落としていくんだって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then you tilt it carefully so the yolk\\ndoesn't spill, and let only the white\\ndrop into another bowl.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "マヤ",
           "original": "ん～？\\nなんかよくわかんないけど、まあ、やってみっか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm~? I don't totally get it, but hey,\\nlet's give it a shot!",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "メグ",
           "original": "え～っと……\\nきゃっ！？　黄身がこぼれちゃう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see...\\nKyaa!? The yolk's slipping out!",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "マヤ",
           "original": "おおっと！？\\nに、逃げるな！　あーっ、だめだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa there!?\\nH-Hey, don't run away! Aw, no good!",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "チノ",
           "original": "んっ……しょっ……と……\\nこんな感じでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hnn... there... we go...\\nLike this?",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "メグ",
           "original": "わあ、チノちゃん上手！\\nすごいね～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa, you're so good at it, Chino-chan!\\nAmazing~",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "マヤ",
           "original": "ごめん、チノ。\\n黄身まで器に落ちちゃったよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry, Chino.\\nMy yolk fell right into the bowl.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "チノ",
           "original": "では、黄身をスプーンですくいましょう。\\nそれで使えるはずです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's scoop the yolk out with a spoon.\\nWe should still be able to use it.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "マヤ",
           "original": "そっか、頭いいなチノ！\\nおっ！　簡単にすくえたよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, smart thinking, Chino!\\nWhoa! That scooped right out!",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "メグ",
           "original": "あっ……！！\\nねえ、これって最初から\\nスプーンですくっちゃだめかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait...!!\\nCouldn't we just scoop them out with a\\nspoon from the very start?",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "チノ",
           "original": "はっ……！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah...!",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "メグ",
           "original": "ごめんなさ～い。\\n私、余計なこと言っちゃったね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sooorry~\\nI shouldn't have said anything.",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "チノ",
           "original": "いえ、そんな。\\nアドバイスは助かりますから\\nどんどんお願いします、メグさん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, not at all.\\nYour advice is very helpful, so please\\nkeep it coming, Megu-san.",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "マヤ",
           "original": "ところでさ、\\nたまごって何個ぐらい割ればいいんだ？\\nこれで１０個目なんだけど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "By the way, how many eggs are we\\nsupposed to crack? This is my tenth one.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "メグ",
           "original": "ええっ！？\\nマヤちゃん、たまご割りすぎだよ～！\\n３つか４つで充分って書いてあるよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaat!? Maya-chan, that's way too many!\\nIt says three or four is plenty!",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "チノ",
           "original": "余ったたまごは、あとでオムレツにしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We can make omelets with the leftovers\\nlater.",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "マヤ",
           "original": "やったね！\\n私、チーズ入りがいいな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sweet!\\nI want cheese in mine~",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "メグ",
           "original": "えーっと、次は……\\n割ったたまごにグラニュー糖を入れて\\n湯せんにかけながら一緒に混ぜる、だって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see, next... add granulated sugar\\nto the cracked eggs and beat them over\\na hot water bath, it says.",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "マヤ",
           "original": "あ、それ、やってみたい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh, I wanna try that!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "チノ",
           "original": "では、それはマヤさんにお任せするとして\\nこちらは小麦粉を準備しましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then I'll leave that to you, Maya-san,\\nwhile we get the flour ready.",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "メグ",
           "original": "ねえ、チノちゃん。\\n本には、薄力粉を使うって書いてあるよ？\\n用意したこれって薄力粉？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Chino-chan. The book says to use\\ncake flour. Is this cake flour?",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "チノ",
           "original": "この小麦粉は、ココアさんが\\nパンを焼く時に使っている物ですが……\\nだめでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This is the flour Cocoa-san uses when\\nshe bakes bread... Won't it work?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "マヤ",
           "original": "いいんじゃね？\\nパンに似てるふかふかしたものを作るんだし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Should be fine, right? We're making\\nsomething fluffy like bread anyway.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "メグ",
           "original": "あれ？\\nこっちの別の粉には中力粉って書いてあるね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? This other bag here says\\n'medium flour' on it.",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "マヤ",
           "original": "おっ！\\nこっちに薄力粉って書いてあるものがあるぜ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh! There's one over here that says\\n'cake flour'!",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "チノ",
           "original": "ココアさんが使っている粉には\\n強力粉とありますね……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And the flour Cocoa-san uses says\\n'strong flour'...",
+          "status": "machine_translated"
         }
       }
     },
@@ -297,24 +297,24 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "ココアさんが使っている粉には\\n強力粉とありますね……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "And the flour Cocoa-san uses says\\n'strong flour'...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "ココアさんの粉を使いましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's use Cocoa-san's flour.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "間を取って、中力粉を使いましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's go in-between with medium flour.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "本の通り、薄力粉を使いましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's use cake flour like it says.",
+          "status": "machine_translated"
         }
       }
     },
@@ -323,8 +323,8 @@
         "0": {
           "speaker": "チノ",
           "original": "ココアさんの粉を使いましょう。\\nココアさん、パン作りだけは上手ですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's use Cocoa-san's flour. If there's\\none thing Cocoa-san is good at, it's\\nbaking bread.",
+          "status": "machine_translated"
         }
       }
     },
@@ -333,14 +333,14 @@
         "0": {
           "speaker": "メグ",
           "original": "うん、そうだね。\\nココアちゃんのパンはとってもおいしいから、\\nこれを使ったらおいしいケーキができそう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, good point. Cocoa-chan's bread is\\nso delicious, so using this should make\\na yummy cake too.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "まあ、ココアが使ってるもんなら\\n間違いはないだろうしな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, if Cocoa uses it, you can't go\\nwrong with it.",
+          "status": "machine_translated"
         }
       }
     },
@@ -349,20 +349,20 @@
         "0": {
           "speaker": "チノ",
           "original": "間を取って、中力粉を使いましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's split the difference and use\\nmedium flour.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "なるほど～。\\n何事も、やりすぎはよくないもんな。\\n強すぎても薄すぎてもだめってことか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh, I see~ Going too far either way is\\nnever good--not too strong and not too\\nlight, huh?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "そうだね、真ん中ぐらいがいいよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, right in the middle sounds best.",
+          "status": "machine_translated"
         }
       }
     },
@@ -371,8 +371,8 @@
         "0": {
           "speaker": "チノ",
           "original": "本の通り、薄力粉を使いましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's follow the book and use cake flour.",
+          "status": "machine_translated"
         }
       }
     },
@@ -381,14 +381,14 @@
         "0": {
           "speaker": "メグ",
           "original": "うん、基本に忠実に、だね。\\nレシピをきちんと守って、\\n正確な手順で作らなくちゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, stick to the basics! We have to\\nfollow the recipe and steps accurately.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "慣れるまでは本の通りにやった方がいいよな。\\n工夫はそのあとにしよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Better to go by the book till we get the\\nhang of it. We can improvise later.",
+          "status": "machine_translated"
         }
       }
     },
@@ -397,62 +397,62 @@
         "0": {
           "speaker": "マヤ",
           "original": "たまご、できたぜー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Eggs are all done!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "では、小麦粉をふるいにかけながら\\nたまごと混ぜ合わせましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Now let's sift the flour and mix it in\\nwith the eggs.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "小麦粉は……\\n本には、９０グラムって書いてあるね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "For the flour...\\nThe book says 90 grams.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "マヤ",
           "original": "ふるいなんて久しぶりだなぁ。\\n小さい時、砂遊びで使った時以来かも。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Man, it's been ages since I used a\\nsifter. Probably not since playing in\\nthe sandbox as a kid.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "とんとん……と。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Tap, tap... there.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "メグ",
           "original": "なんだかタンバリンを叩いているみたいだねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It kind of looks like you're playing a\\ntambourine.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "マヤ",
           "original": "楽しそう～！\\nねえ、私もやってみたい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That looks fun!\\nHey, let me try too!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "はい、どうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here you go.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "マヤ",
           "original": "とん、とん、とん！\\nあははっ！　雪を降らせてるみたいだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Tap, tap, tap!\\nAhaha! It's like making it snow!",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "マヤ",
           "original": "……あれ？　もう終わっちゃった。\\nなんか少なくね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Huh? Already done?\\nDoesn't that seem kinda skimpy?",
+          "status": "machine_translated"
         }
       }
     },
@@ -460,24 +460,24 @@
       "select_prompt": {
         "speaker": "マヤ",
         "original": "……あれ？　もう終わっちゃった。\\nなんか少なくね？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "...Huh? Already done?\\nDoesn't that seem kinda skimpy?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0201": {
           "original": "では、もう少しだけ追加しましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's add just a little more.",
+          "status": "machine_translated"
         },
         "*sel_0202": {
           "original": "本の通りにやりましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's follow the book.",
+          "status": "machine_translated"
         },
         "*sel_0203": {
           "original": "何か追加しましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's add something else.",
+          "status": "machine_translated"
         }
       }
     },
@@ -486,8 +486,8 @@
         "0": {
           "speaker": "チノ",
           "original": "では、もう少しだけ追加しましょう。\\n粉をふるう時、少しだけこぼしてしまったので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's add just a little more.\\nWe did spill a bit while sifting it.",
+          "status": "machine_translated"
         }
       }
     },
@@ -496,26 +496,26 @@
         "0": {
           "speaker": "メグ",
           "original": "ねえねえ、私もやってみたい。\\nいいかな～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, hey, I want to try too!\\nCan I?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "いいよ！\\nはい、交代！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure!\\nHere, your turn!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "ありがと～。\\nとんとん、とんとん、とんとん♪",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thanks~\\nTap-tap, tap-tap, tap-tap♪",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "マヤ",
           "original": "おお～。\\nこれは、でっかいスポンジができそうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh~\\nLooks like we're gonna get a huge sponge!",
+          "status": "machine_translated"
         }
       }
     },
@@ -524,8 +524,8 @@
         "0": {
           "speaker": "チノ",
           "original": "本の通りにやりましょう。\\n少ないように見えますが、\\nきっと、これでいいんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's follow the book. It may look like\\nnot much, but I'm sure it's the right\\namount.",
+          "status": "machine_translated"
         }
       }
     },
@@ -534,20 +534,20 @@
         "0": {
           "speaker": "メグ",
           "original": "そうだね。\\n分量はきちんとしないと。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're right.\\nWe need to keep the measurements exact.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "粉をいっぱい入れたら\\nでっかいスポンジになるだけなんじゃね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wouldn't adding a ton of flour just make\\na giant sponge cake, though?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "じゃあ、これが上手くいったら\\n次は大きいのを作ろっか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, if this one turns out well, let's\\nmake a big one next time.",
+          "status": "machine_translated"
         }
       }
     },
@@ -556,32 +556,32 @@
         "0": {
           "speaker": "チノ",
           "original": "何か追加しましょう。\\n物足りない気がしてきました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's add something else.\\nIt's starting to feel like it's missing\\nsomething.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "じゃあ、何を入れる？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay, what should we put in?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "物足りない時はスパイスじゃないかな？\\nコショウとか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "When something feels missing, maybe a\\nspice? Like pepper?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "コショウならあります。\\n入れてみましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We have pepper.\\nLet's put some in.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "マヤ",
           "original": "コショウといったら塩もじゃね？\\n隠し味になりそうだし、えい、入れちゃえ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Can't have pepper without salt, right?\\nCould be a secret ingredient--in it goes!",
+          "status": "machine_translated"
         }
       }
     },
@@ -590,56 +590,56 @@
         "0": {
           "speaker": "メグ",
           "original": "あとは、これを混ぜるだけで完成かな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Now we just mix this together and it's\\nready, right?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "あ、すみません。\\n牛乳を忘れていました。\\nこれを入れながら混ぜてください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, sorry. I forgot the milk.\\nPlease pour this in as you mix.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "ん～？　なんか粉が固くなって\\n混ぜにくくなってきたぞ？\\nこれ、１パック全部入れちゃおっか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm~? The flour's getting stiff and hard\\nto stir. Let's just dump the whole carton\\nin!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "ええっ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaat!?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "メグ",
           "original": "あっ、だったら余った卵白も入れちゃおうよ。\\nもったいないし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, then let's toss in the leftover egg\\nwhites too! Be a waste not to.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "い、いいんでしょうか？\\nいらないから取り除いたんじゃ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A-Are you sure? Didn't we separate them\\nbecause we didn't need them...?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "マヤ",
           "original": "混ぜて混ぜて混ぜて～！\\nおおー！　お好み焼きの種みたいになってきた！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Mix, mix, mix!\\nWhoa! It's starting to look like\\nokonomiyaki batter!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "メグ",
           "original": "最後は焼くだけだよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All that's left is to bake it, right?",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "は、はい。\\nではオーブンを１７０度にセットして――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yes.\\nLet's set the oven to 170 degrees and--",
+          "status": "machine_translated"
         }
       }
     },
@@ -647,24 +647,24 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "は、はい。\\nではオーブンを１７０度にセットして――",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Y-Yes.\\nLet's set the oven to 170 degrees and--",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0301": {
           "original": "じっくりこんがりと焼きましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bake it nice and golden brown.",
+          "status": "machine_translated"
         },
         "*sel_0302": {
           "original": "弱火でことこといきましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's simmer it low and slow.",
+          "status": "machine_translated"
         },
         "*sel_0303": {
           "original": "適度に調整しながら焼きましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Adjust the heat as we bake.",
+          "status": "machine_translated"
         }
       }
     },
@@ -673,8 +673,8 @@
         "0": {
           "speaker": "チノ",
           "original": "じっくりこんがりと焼きましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's bake it slowly until it's nice and\\ngolden brown.",
+          "status": "machine_translated"
         }
       }
     },
@@ -683,14 +683,14 @@
         "0": {
           "speaker": "メグ",
           "original": "うん。\\nあとは信じて待つしかないよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah. Now all we can do is believe in it\\nand wait.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "楽しみだな～。\\n上手く焼けるといいな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Can't wait!\\nHope it bakes up nice!",
+          "status": "machine_translated"
         }
       }
     },
@@ -699,20 +699,20 @@
         "0": {
           "speaker": "チノ",
           "original": "弱火でことこといきましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's simmer it low and slow.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "メグ",
           "original": "なんだか、お料理してるって感じだね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That really makes it sound like we're\\ncooking!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "まあ、お菓子作りだって料理だもんな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, baking sweets is still cooking,\\nright?",
+          "status": "machine_translated"
         }
       }
     },
@@ -721,8 +721,8 @@
         "0": {
           "speaker": "チノ",
           "original": "適度に調整しながら焼きましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's adjust the temperature carefully\\nas it bakes.",
+          "status": "machine_translated"
         }
       }
     },
@@ -731,20 +731,20 @@
         "0": {
           "speaker": "メグ",
           "original": "慎重だね、チノちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're so careful, Chino-chan.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "はい、初めてですし、\\nここはしっかりと見届けたいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes. It's our first time, so I want to\\nwatch over it closely to the end.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "そうだな、責任持って見守ろうぜ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "True that. Let's take responsibility and\\nkeep an eye on it!",
+          "status": "machine_translated"
         }
       }
     },
@@ -753,110 +753,110 @@
         "0": {
           "speaker": "チノ",
           "original": "そろそろ焼けたはずですね。\\nオーブンを開けてみましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It should be done baking by now.\\nLet's open the oven.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "マヤ",
           "original": "どうなったかなぁ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How'd it turn out?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "どきどきする～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm so nervous~!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "それでは、出します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Taking it out now.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "あ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh...",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "メグ",
           "original": "……ふくらんでないね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...It didn't rise.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "マヤ",
           "original": "あれ？　おっかしいなぁ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? That's weird!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "（ココアさんが作るパンみたいに、\\n　ふんわり焼けたスポンジを\\n　期待していたのに……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I was hoping for a fluffy sponge cake,\\njust like the bread Cocoa-san bakes...)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "マヤ",
           "original": "なんだか入道雲みたいな、\\nもこもこしたスポンジだなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's all bumpy and puffy, kind of like\\na thundercloud.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "メグ",
           "original": "生焼けな部分もあるみたいだね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Looks like parts of it are still raw,\\ntoo.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "……どうしてでしょうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Why did that happen?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "マヤ",
           "original": "じゃ、じゃあ、今度は違う本のを試してみよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-Well, let's try a recipe from a\\ndifferent book next!",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "メグ",
           "original": "うん、そうだね。\\n最初だし、失敗することもあるよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, good idea. It was our first try,\\nso mistakes happen.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "はい……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right...",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "マヤ",
           "original": "この本なんてどうかな？\\nイラスト付きで簡単そうじゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How about this book? It has pictures,\\nso it looks easy!",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "メグ",
           "original": "うん、それがいいかも。\\nチノちゃん、これを参考にやってみようよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that might be good. Let's use this\\none as our guide, Chino-chan.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "……そうですね。\\n１回の失敗で落ち込んでいる場合ではありません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...You're right.\\nI can't get discouraged over a single\\nfailure.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "マヤ",
           "original": "そうそう！\\n失敗を活かして、今度は成功させようぜ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's the spirit! Let's learn from that\\nflub and nail it this time!",
+          "status": "machine_translated"
         }
       }
     }

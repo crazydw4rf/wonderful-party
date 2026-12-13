@@ -4,20 +4,20 @@
     "language_name": "English",
     "dialogues": {
       "total": 17569,
-      "translated": 13232,
+      "translated": 16133,
       "proofread": 2,
-      "machine_translated": 13230,
-      "untranslated": 4337,
-      "percent_translated": 75.31,
+      "machine_translated": 16131,
+      "untranslated": 1436,
+      "percent_translated": 91.83,
       "percent_proofread": 0.01
     },
     "choices": {
       "total": 862,
-      "translated": 568
+      "translated": 633
     },
     "prompts": {
       "total": 131,
-      "translated": 65
+      "translated": 87
     },
     "titles": {
       "total": 1014,
@@ -27,14 +27,14 @@
       "all": {
         "total_dialogues": 1318,
         "proofread": 2,
-        "mtl": 0,
-        "untranslated": 1316
+        "mtl": 1316,
+        "untranslated": 0
       },
       "chino": {
         "total_dialogues": 1594,
         "proofread": 0,
-        "mtl": 9,
-        "untranslated": 1585
+        "mtl": 1594,
+        "untranslated": 0
       },
       "chiya": {
         "total_dialogues": 1491,

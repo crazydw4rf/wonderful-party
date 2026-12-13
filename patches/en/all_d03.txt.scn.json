@@ -6,62 +6,62 @@
         "0": {
           "speaker": "チノ",
           "original": "メグさん、失礼します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me, Megu.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "突然すみません。\\nこれもサンタさんの仕事ですから、\\n許してください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry for intruding like this.\\nIt's part of Santa's job, so please\\nforgive me.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "メグ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "メグさん。\\n私は今日、夢のような、\\nいえ、夢以上の体験をしているんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Megu... Tonight, I'm having an experience\\njust like a dream--no, even better than a\\ndream.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "この感動をお話できないのが、本当に残念です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's such a shame I can't tell you how\\nwonderful this feels.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "……そうだ、のんびりとしていられません。\\n今はサンタさんとして、お仕事をしなくては。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh, right, I shouldn't dawdle.\\nI have a job to do as Santa right now.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "はい、メグさん。\\nクリスマスプレゼントです。\\nサンタさんが用意してくれたんですよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here you go, Megu. Your Christmas present.\\nSanta prepared it just for you.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "サンタさんのことを信じてくれて、\\nありがとうございます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you for believing in Santa.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "これからも、ずっと信じ続けて……\\nいつか力を取り戻してくれることを\\n一緒にお祈りしてください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please keep believing forever... and pray\\nwith me that someday, Santa will regain\\nhis strength.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "では、いい夢を見てくださいね。\\nおやすみなさい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Now then, have sweet dreams.\\nGood night.",
+          "status": "machine_translated"
         }
       }
     }

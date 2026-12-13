@@ -6,410 +6,410 @@
         "0": {
           "speaker": "リゼ",
           "original": "いらっしゃいませ。\\n４名様ですね、奥のお席にどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome!\\nParty of four? Right this way to the back.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "メグ",
           "original": "チノちゃん、\\n限定パンケーキ２つ、注文入ったよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan, we've got an order\\nfor two limited pancakes.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "マヤ",
           "original": "え～っと、こっちは\\nエスプレッソとキリマンジャロとアメリカン。\\nあと限定パンケーキも３つ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ummm, over here it's an espresso,\\na Kilimanjaro, and an Americano.\\nPlus three limited pancakes!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "はい、すぐに用意します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right, coming right up.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "限定パンケーキ、すごい大人気だね。\\n朝からずーっとで、もう一生分のパンケーキを\\n焼いた気がするよ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The limited pancakes are a huge hit!\\nWe've been at it since morning--I feel\\nlike I've made a lifetime's worth...",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "材料は足りますか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Do we have enough ingredients?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "うん、材料はまだ大丈夫……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, ingredients are still holding out...",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "ありがとうございました。\\nまたのお越しをお待ちしています。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nWe hope to see you again soon.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "お待たせしました。\\n２名様、こちらのお席へどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you for waiting.\\nParty of two? Right this way, please.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "マヤ",
           "original": "さっすがリゼ、\\nこの時間になってもきびきび働くなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Way to go, Rize!\\nEven at this hour, she's still moving\\nso sharp and snappy.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "メグ",
           "original": "私たちも頑張らなきゃ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We have to keep up too!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "チノ、オーダーだ。\\n限定パンケーキ４つ、頼んだぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino, new order.\\nFour limited pancakes, please.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, understood.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "えっと、あといくつ\\n作らなきゃいけないんだっけ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Umm, how many more do we need\\nto make again?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "９つです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nine.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "９つ！　急いで焼かなきゃ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nine! Gotta cook faster!",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "マヤ",
           "original": "チノー！　追加オーダー！\\n限定パンケーキ２つ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chinooo! Add-on order!\\nTwo more limited pancakes!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, understood.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "メグ",
           "original": "あの、チノちゃん……\\nコーヒーの方はどうなってるかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, Chino-chan...\\nHow's that coffee order coming along?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "あ、すみません！\\nすぐに作ります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I'm sorry!\\nI'll brew it right away.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "ココア",
           "original": "チノちゃん、そのあいだは\\n私がパンケーキ作ってるから、任せといて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Leave the pancakes to me while you\\ndo that, Chino-chan!",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "はい、すぐに手伝いに戻りますので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I'll be right back to help.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "……えーっと、それで、\\n追加オーダー込みでいくつ焼くんだっけ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Ummm, so with that add-on order,\\nhow many am I making now?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "リゼ",
           "original": "１１個だ――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Eleven--",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "って、おい、チノ！\\nコーヒーカップにたまごを入れるんじゃない！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait, hey, Chino!\\nDon't crack an egg into a coffee cup!",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "はっ！？\\nすみません、パンケーキの種を\\n作っている気になってました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gasp!?\\nI'm so sorry, I thought I was making\\npancake batter.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "ココア",
           "original": "大人気なのは嬉しいけど、\\nこれはさすがに大変だねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm glad they're popular and all,\\nbut this really is brutal...",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "リゼ",
           "original": "マヤ。\\n手が空いたら、メグの洗い物の手伝いを\\nしてやってくれ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Maya. Once your hands are free,\\ngo help Megu out with the dishes.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "マヤ",
           "original": "了解～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Roger~!",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "メグ",
           "original": "ありがとう～。\\n１人じゃ終わらない量だったの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you~.\\nThere's way too much for one person.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "マヤ",
           "original": "リゼはすごいなぁ。\\nお店とお客さん全部を見ながら、\\nテキパキ指示を出してくれるし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize really is amazing.\\nShe keeps an eye on the whole shop and\\ncustomers while calling the shots.",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "メグ",
           "original": "うん、ホントだね。\\n私なんか忙しくて目が回りそうなのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, seriously.\\nI'm so busy my head's spinning.",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "チノ",
           "original": "でも、マヤさんとメグさんが来てくれなかったら\\nパンクしていたと思います。\\n本当に助かります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, if Maya-san and Megu-san hadn't\\ncome, we would've been overwhelmed.\\nYou're both a huge help.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "リゼ",
           "original": "お帰り――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome home--",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "リゼ",
           "original": "違う、そうじゃなかった！\\nい、いらっしゃいませー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, wait, that's not it!\\nW-Welcome to Rabbit House!",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "ココア",
           "original": "リゼちゃんが間違えた！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-chan messed up!?",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "チノ",
           "original": "流石のリゼさんも、\\n限界が近づいているのかもしれません。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even Rize-san might be approaching\\nher limit...",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "ココア",
           "original": "えーっ！？\\n指揮官のリゼちゃんが倒れたら、\\n私たち、どうなっちゃうの！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaat!?\\nIf Commander Rize-chan goes down,\\nwhat's gonna happen to us!?",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "マヤ",
           "original": "全滅じゃね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Total wipeout?",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "チノ",
           "original": "全滅しては困ります！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We cannot afford a total wipeout!",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "リゼ",
           "original": "いらっしゃいませ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcooome!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "シャロ",
           "original": "リゼ先輩！\\nお仕事、お疲れ様です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-senpai!\\nGood work today.",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "ココア",
           "original": "シャロちゃん？　バイトはどうしたの？\\n確か、今日はギリギリまでバイトじゃなかった？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo-chan? What about your shift?\\nWeren't you working right up till\\nthe party today?",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "シャロ",
           "original": "予定よりも早く終わったのよ。\\nだから早めに顔を出そうと思ったんだけど……\\nすごいわね、この混雑っぷり。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We wrapped up earlier than expected,\\nso I figured I'd drop by early...\\nWhoa, look at this crowd.",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "ココア",
           "original": "うん、限定パンケーキが\\n街で話題になってるみたいなんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, our limited pancakes have become\\nthe talk of the town.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "チノ",
           "original": "おかげで、パンケーキを作るスピードが\\n注文に追いつかないんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Because of that, we can't cook pancakes\\nfast enough to keep up with the orders.",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "リゼ",
           "original": "すまない、全て私の指揮官としての技量が\\n足りなかったせいで……くうっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Forgive me... This is all because I fell\\nshort as a commander... Guh!",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "シャロ",
           "original": "そんな……！\\nリゼ先輩のせいじゃないです！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No...!\\nIt's not your fault at all, Rize-senpai!",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "シャロ",
           "original": "……わかりました！\\n私、リゼ先輩のために一肌脱ぎますっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...I've made up my mind!\\nI'll roll up my sleeves and pitch in\\nfor your sake, Rize-senpai!",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "ココア",
           "original": "はっ！？\\nシャロちゃんが覚醒した！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gasp!?\\nSharo-chan has awakened!?",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "シャロ",
           "original": "洗い物は私が！\\nメグちゃんはチノちゃんの手伝い！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll take the dishes!\\nMegu-chan, go help Chino-chan!",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "メグ",
           "original": "は、はい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yes, ma'am!",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "シャロ",
           "original": "マヤちゃんは、あらかじめ\\n外のお客さんのオーダーを聞いてリストに！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Maya-chan, head outside, take everyone's\\norders in advance, and make a list!",
+          "status": "machine_translated"
         },
         "53": {
           "speaker": "マヤ",
           "original": "ラジャー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Roger!",
+          "status": "machine_translated"
         },
         "54": {
           "speaker": "ココア",
           "original": "私は～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What about me~?",
+          "status": "machine_translated"
         },
         "55": {
           "speaker": "シャロ",
           "original": "ココアはひたすらパンケーキを焼く！\\nオッケー！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa, you do nothing but cook pancakes!\\nGot it!?",
+          "status": "machine_translated"
         },
         "56": {
           "speaker": "ココア",
           "original": "オッケーでーす！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Got iiit!",
+          "status": "machine_translated"
         },
         "57": {
           "speaker": "リゼ",
           "original": "ありがとうございました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.",
+          "status": "machine_translated"
         },
         "58": {
           "speaker": "リゼ",
           "original": "やれやれ、一時はどうなるかと思ったけど、\\nシャロが来てくれたおかげで楽になったよ。\\nありがとう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Phew, I wasn't sure we'd pull through\\nfor a second, but you really saved us,\\nSharo. Thank you.",
+          "status": "machine_translated"
         },
         "59": {
           "speaker": "シャロ",
           "original": "い、いえ、そんな。\\nお役に立てて光栄です、先輩。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No, not at all.\\nI'm honored to be of service, Senpai.",
+          "status": "machine_translated"
         },
         "60": {
           "speaker": "チノ",
           "original": "でも、すみません。\\nパーティーのお客さんとして来てもらったのに\\n働かせてしまいました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, I'm sorry. We invited you as a\\nguest for the party, and ended up\\nputting you to work.",
+          "status": "machine_translated"
         },
         "61": {
           "speaker": "シャロ",
           "original": "気にしなくていいのよ。\\n私が好きでやってることだし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry about it.\\nI'm only doing this because I want to.",
+          "status": "machine_translated"
         },
         "62": {
           "speaker": "シャロ",
           "original": "それに……あんなに頑張ったのに\\nパーティーができなかったら嫌でしょ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Besides... you'd hate it if we couldn't\\nhave the party after working so hard,\\nright?",
+          "status": "machine_translated"
         },
         "63": {
           "speaker": "チノ",
           "original": "はい……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes...",
+          "status": "machine_translated"
         },
         "64": {
           "speaker": "シャロ",
           "original": "だから、もっと気合いを入れる！\\n特にココア！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So let's put even more spirit into it!\\nEspecially you, Cocoa!",
+          "status": "machine_translated"
         },
         "65": {
           "speaker": "ココア",
           "original": "わ、私！？\\n頑張ってるつもりだよー！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "M-Me!?\\nI thought I was trying my hardest~!",
+          "status": "machine_translated"
         },
         "66": {
           "speaker": "メグ",
           "original": "ココアちゃん、洗い物がひと段落したし\\n私もパンケーキ焼くの手伝うね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-chan, the dishes calmed down,\\nso I'll help you cook pancakes too.",
+          "status": "machine_translated"
         },
         "67": {
           "speaker": "ココア",
           "original": "メグちゃん、ありがと～！\\nよし、残り時間もじゃんじゃん焼いちゃうよ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thanks, Megu-chan~!\\nAlright, let's keep cranking 'em out\\nuntil closing time~!",
+          "status": "machine_translated"
         }
       }
     }

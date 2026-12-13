@@ -6,326 +6,326 @@
         "0": {
           "speaker": "ココア",
           "original": "いらっしゃいませ！\\nこちらのお席へどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome!\\nRight this way to your table.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "はい、それでは少々お待ちください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Certainly! Please wait just a moment.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "チノちゃん、オーダーだよ。\\nエスプレッソとキリマンジャロ、お願いしまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan, we have an order!\\nOne espresso and one Kilimanjaro, please!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "あれ、チノちゃん？\\nチノちゃ～ん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh, Chino-chan?\\nChino-chaaan!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "チノ",
           "original": "はっ！？\\nな、なんですか？\\nココアさん、サボってないで働いてください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah!? W-What is it?\\nCocoa-san, please stop slacking off\\nand get back to work.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "サボってないよ！？\\nちゃんとオーダー取ってきたよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm not slacking off!?\\nI was taking an order, honest!",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "どうしたんだ、チノ。\\n疲れたのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What's wrong, Chino?\\nAre you tired?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "いえ、大丈夫です。\\nココアさん、オーダーですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I'm fine.\\nCocoa-san, did you have an order?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ココア",
           "original": "うん！\\nエスプレッソとキリマンジャロ、お願いしまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep! One espresso and one Kilimanjaro,\\nplease!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right, understood.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "（またやってしまいました。\\n　昨日から、おもてなしの心のことが\\n　頭から離れなくて……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I did it again.\\nEver since yesterday, I can't get the\\nspirit of hospitality out of my head...)",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "（みんなをおもてなしするには、\\n　どうすればいいんでしょうか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(How should I go about giving everyone\\nproper hospitality...?)",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "はあ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sigh...",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "......",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "チノ？\\nさっきから何をやって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino?\\nWhat have you been doing over there...?",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "はっ！？\\nこ、これは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah!?\\nTh-This is...",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "リゼ",
           "original": "またか！\\nなんで大量のココアを作るんだ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Again?!\\nWhy did you make a mountain of cocoa?!",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "私は１人だよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's only one of me!?",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "いや、そっちじゃない！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, not you!",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "チノ",
           "original": "い、いつの間に……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wh-When did I even...?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "大丈夫だよ、チノちゃん。\\nこれは私が全部、飲んであげるから。\\nいざっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry, Chino-chan!\\nI'll drink every last cup for you.\\nHere I go!",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "こ、ココアさん！\\nお客さんの前で堂々と飲むのは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "C-Cocoa-san!\\nPlease don't just drink it openly in\\nfront of the customers...",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "うーん、昨日、青山さんと話したことで\\n解決したのかと思ったが……\\nもしや別の問題が発生したのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, I thought talking to Aoyama-san\\nyesterday sorted things out...\\nDid a new problem come up?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "すみません、リゼさん。\\nまたやってしまいました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry, Rize-san.\\nI slipped up again.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "リゼ",
           "original": "いや、そんなに謝らなくていいよ。\\nわざとやってるわけじゃないんだしな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, you don't need to apologize so much.\\nIt's not like you did it on purpose.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "チノ",
           "original": "……はい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Yes.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "リゼ",
           "original": "うん、それでいい。\\nチノがこんなに悩んでるんだ、\\nよっぽど大切なことなんだろう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, that's better. If it's got you this\\nworried, it must be something really\\nimportant, right?",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "だけど、仕事をしている時は集中だ。\\nぼーっとしているとケガをするかもしれない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, stay focused while you're working.\\nIf you zone out, you could get hurt.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "チノ",
           "original": "はい、すみま――いえ、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I'm sor-- No, understood.",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "ココア",
           "original": "２人とも、私がミスした時と反応が違うよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, you two react totally differently\\nwhen I make a mistake!?",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "リゼ",
           "original": "悩むことは間違ってない。\\n人間、悩みを乗り越えてこそ成長する。\\nだから大いに悩むことが大切なんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's nothing wrong with worrying.\\nOvercoming worries is how people grow,\\nso it's fine to think it through.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "ココア",
           "original": "そう、若いうちはいっぱい悩んでいいんだよ。\\n私が全部受け止めてあげるから！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right! Worry all you want while you're\\nyoung! I'll listen to all of it for you!",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "チノ",
           "original": "ココアさんはいくつなんですか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Just how old are you, Cocoa-san?",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "リゼ",
           "original": "なんだか千夜みたいだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You sound kind of like Chiya.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "ココア",
           "original": "ほらほら、言ってごらん？\\nお姉ちゃんがなーんでも解決するよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come on, tell me all about it!\\nOnee-chan will solve anything for you!",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "チノ",
           "original": "……ココアさんには内緒です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...It's a secret from you, Cocoa-san.",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "ココア",
           "original": "え～っ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaat!?",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "チノ",
           "original": "（頑固だと思われるかもしれませんが、\\n　もう少し悩んでみたいんです。\\n　自分で納得するまで……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(They might think I'm being stubborn,\\nbut I want to think on it a bit longer.\\nUntil I find an answer I'm happy with...)",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "女性客Ｂ",
           "original": "すみませ～ん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me~",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "ココア",
           "original": "あ、はーい！\\nただいま参りまーす！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, yes!\\nComing right over!",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "リゼ",
           "original": "ああ、そうだ。\\n今は店も落ち着いているし、気分転換もかねて\\n散歩に行ってきたらどうだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, right. The shop's quiet right now.\\nWhy don't you take a walk to clear\\nyour head?",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "チノ",
           "original": "え？　いいんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Are you sure?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "リゼ",
           "original": "ココアもいるし、問題ないよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa's here too, so we'll be fine.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "チノ",
           "original": "（確かに、少し気分転換が必要そうです。\\n　それじゃ……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I really could use a change of pace.\\nWell then...)",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "チノ",
           "original": "ありがとうございます。\\nお言葉に甘えて、お店のことはお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much. I'll take you up\\non that and leave the shop to you.",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "リゼ",
           "original": "ああ、任せておけ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, leave it to me.",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "チノ",
           "original": "では、失礼します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll be back shortly, then.",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "ココア",
           "original": "オーダー取ってきたよー。\\nって、あれ？　チノちゃん、どこに行ったの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Got the order!\\nWait, huh? Where'd Chino-chan go?",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "リゼ",
           "original": "休憩だよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "On a break.",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "ココア",
           "original": "そっかぁ。\\nじゃあ、私も休憩に行こっかな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I see.\\nMaybe I'll go take a break too~",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "リゼ",
           "original": "お前は仕事だ。\\nほら、この大量のミルクココアを\\n全部飲んであげるんだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're staying on shift. Come on, didn't\\nyou promise to drink every last cup of\\nthis milk cocoa?",
+          "status": "machine_translated"
         },
         "53": {
           "speaker": "ココア",
           "original": "はううっ！？\\nそ、そうだった……！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hauuu!?\\nTh-That's right...!",
+          "status": "machine_translated"
         }
       }
     }

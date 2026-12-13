@@ -6,362 +6,362 @@
         "0": {
           "speaker": "ココア",
           "original": "さてと！\\nお風呂にも入ったし、\\nいよいよトランプ大会の始まりだね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright!\\nWe've all had our baths, so it's finally\\ntime for our card game tournament!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "そうじゃないでしょ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's NOT why we're here!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "チノ",
           "original": "ココアさん……。\\n今日はクリスマスパーティーの\\n内容を決めるためのお泊まり会ですよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san...\\nTonight's sleepover is for deciding the\\ndetails of our Christmas party, remember?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "わ、わかってるよ？\\nでも、またお泊まり会ができるって思うと\\nつい嬉しくなっちゃって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I know!\\nI just got so happy about having another\\nsleepover together, I couldn't help it.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "トランプはやるべきことを全てやったあとにな。\\nそれじゃ、さっそく話し合いをしよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cards can wait until we finish what we\\ncame here to do. Now let's get started.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "あの、リゼさん。\\nあらかじめ議題をまとめてみたのですが、\\nお役に立ちますか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, Rize-san.\\nI put together an agenda in advance.\\nWould this be helpful?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "おおっ！\\nチノちゃん、えらいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh!\\nGood job, Chino-chan!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "ありがとう、助かるよ。\\n漫然と話していると話が脱線するからな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thanks, that's a huge help.\\nIf we talk aimlessly, we'll definitely\\nget sidetracked.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "はい、特にココアさんが、\\nさっきのように遊ぼうと言い出して\\n会議を迷走させると思ったので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, especially since I figured\\nCocoa-san would suggest playing games\\nand derail the meeting like just now.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "いやぁ、それほどでも。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aw, shucks, it's nothing.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "シャロ",
           "original": "褒めてないわよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That wasn't a compliment.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "千夜",
           "original": "チノちゃん、ココアちゃんのことを\\nフォローしてあげてるのね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How sweet, Chino-chan. You're always\\nlooking out for Cocoa-chan.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "べ、別に、フォローなんてつもりは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I wasn't looking out for her or\\nanything...",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "じゃあ、せっかくだし\\nチノが議長として話を進めてくれるか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, since you made it, how about\\nchairing the meeting for us, Chino?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "チノ",
           "original": "あ、はい。\\nわかりました。\\nまず、パーティーの会場ですが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, yes. Understood.\\nFirst, regarding the party venue--",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "――では、みんなの意見を取り入れた\\n最後の案で進めることに決定します。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "--Then it's decided we'll go with the\\nfinal plan incorporating everyone's\\nideas.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "ココア",
           "original": "異議なーし！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No objections!",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "リゼ",
           "original": "うん、チノもなかなかやるな。\\nみんなの案のいいところを\\nきっちりまとめられてるじゃないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nice work, Chino. You really know what\\nyou're doing! You pulled the best parts\\nof everyone's ideas together cleanly.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "チノ",
           "original": "いえ、そんな。\\nどのアイディアもとてもよかったので、\\n使わないのはもったいないと思っただけで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not at all...\\nEveryone's ideas were just so good, it\\nfelt like a waste not to use them...",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "チノ",
           "original": "ええと……予算に関しては、\\nとりあえず前もってお金を集めて、\\nそこから使っていく、という形にしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um... for the budget, let's pool our\\nmoney in advance and draw from that\\nas we need it.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "チノ",
           "original": "お金の管理は、リゼさんにお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-san, could you handle the funds?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "任せてくれ。\\nみんなの大切なお金だ、\\n１円たりとも無駄にしないさ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Leave it to me.\\nIt's everyone's hard-earned money.\\nI won't waste a single cent.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "ねえねえ、計算だったら私もできるよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, hey, I can do the math too, you know!",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "ココアさんには、他の重要なお仕事を\\nお願いしたいと思っているので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I have another very important job I'd\\nlike to ask of you, Cocoa-san.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "ココア",
           "original": "重要なお仕事？\\nうん、わかった。\\nお姉ちゃんに任せなさい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A very important job?\\nGot it! Leave it to your big sister!",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "シャロ",
           "original": "チノちゃん、\\nココアの操縦が上手くなったわねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan, you've gotten really good\\nat handling Cocoa, haven't you?",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "千夜",
           "original": "うふふふ。\\nホント、仲良しさんよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ufufufu.\\nYou two really are so close.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "シャロ",
           "original": "……仲良しってくくりでいいのかしらね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Is 'close' really the right word\\nfor that?",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "チノ",
           "original": "では、次の件ですが――\\nお料理の分担は、さっき千夜さんが言った感じで\\n進めましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Moving on to the next item--\\nLet's divide up the cooking duties just\\nlike Chiya-san suggested earlier.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "千夜",
           "original": "ええ、わかったわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, sounds good.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "チノ",
           "original": "それで、次は――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And next--",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "ココア",
           "original": "うんうん。\\nこうしてパーティーの内容が\\n決まっていくのも楽しいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, yeah!\\nWatching our party plans come together\\nlike this is fun in itself!",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "千夜",
           "original": "チノちゃんのおかげよ。\\n年下とは思えないくらいにしっかりしているもの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's all thanks to Chino-chan.\\nShe's so dependable, it's hard to\\nbelieve she's younger than us.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "チノ",
           "original": "それは……\\nココアさんに鍛えられましたから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well...\\nCocoa-san trained me well.",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "ココア",
           "original": "そんな～、鍛えたなんて～。\\nまあ、私が教えることなんて\\nほとんどなかったんだけどね～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aw, come on, I didn't train you!\\nWell, there was barely anything left\\nfor me to teach you anyway.",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "シャロ",
           "original": "だから、褒めてないわよ。\\nまったく、これじゃ\\nどっちが姉だかわからないわね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Again, that wasn't a compliment.\\nHonestly, it's hard to tell which one\\nof you is the older sister.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "ココア",
           "original": "お姉ちゃんは私だよ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'M the big sister here!",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "シャロ",
           "original": "歳のことだけを言ってるんじゃないわ。\\nチノちゃんを見習って、少しは姉らしくしなさい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm not just talking about age.\\nTake a cue from Chino-chan and act a\\nbit more like an older sister.",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "ココア",
           "original": "なんでー！？\\n私、こんなに立派なお姉ちゃんなのに！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaat!?\\nBut I'm such a great big sister!",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "千夜",
           "original": "ええ、チノちゃんはココアちゃんの背中を見て\\nちゃんと成長しているわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. Chino-chan watches your back\\nand learns so much from you, Cocoa-chan.",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "ココア",
           "original": "うん、だよね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, right?!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "リゼ",
           "original": "反面教師として、だけどな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "As a cautionary example, though.",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "ココア",
           "original": "うーん……。\\n飾り付けは、それぞれのイメージがあって\\nなかなか話がまとまらないねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm...\\nWe all have different visions for the\\ndecorations, so it's hard to agree.",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "千夜",
           "original": "そうね、色々と意見が出たけれど……\\n誰のアイディアがいいかしら。\\nシャロちゃんはどう思う？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, we've heard so many ideas...\\nWhose should we go with, I wonder?\\nWhat do you think, Sharo-chan?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "シャロ",
           "original": "……えっ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Huh?",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "シャロ",
           "original": "あ、うーん……\\n私も、リゼ先輩と同じで……\\n小物をたくさん飾るのがいいかなって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, umm... I agree with Rize-senpai...\\nDecorating with lots of little ornaments\\nsounds nice...",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "リゼ",
           "original": "シャロ、大丈夫か？\\nかなり眠そうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Are you okay, Sharo?\\nYou look pretty sleepy.",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "シャロ",
           "original": "すみません……話し合いの最中に……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry... right in the middle of\\nour meeting...",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "千夜",
           "original": "無理しちゃだめよ。\\nバイトで疲れがたまっているんでしょう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't push yourself.\\nYou must be exhausted from all your\\npart-time shifts.",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "シャロ",
           "original": "大丈夫……。\\nちょっと……油断しただけだから……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm fine...\\nI just... let my guard down for a sec...",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "千夜",
           "original": "でも、明日もバイトがあるんでしょう？\\nシャロちゃんは先に休んでいて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You have work tomorrow too, don't you?\\nGo ahead and get some rest first,\\nSharo-chan.",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "シャロ",
           "original": "だめよ……。\\nクリスマスパーティー……みんなで準備するって\\n決めたんだから……頑張……る……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No...\\nWe promised to plan the Christmas party\\ntogether... so I'll... do my best...",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "シャロ",
           "original": "くー……すー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Zzz... mmm...",
+          "status": "machine_translated"
         },
         "53": {
           "speaker": "ココア",
           "original": "シャロちゃん、寝ちゃった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo-chan fell asleep.",
+          "status": "machine_translated"
         },
         "54": {
           "speaker": "リゼ",
           "original": "お疲れ様、シャロ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You worked hard, Sharo.",
+          "status": "machine_translated"
         },
         "55": {
           "speaker": "千夜",
           "original": "はい、この毛布を掛けてあげて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here, put this blanket over her.",
+          "status": "machine_translated"
         },
         "56": {
           "speaker": "ココア",
           "original": "あれ？\\nねえ、チノちゃんも寝ちゃってるよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?\\nHey, Chino-chan fell asleep too!",
+          "status": "machine_translated"
         },
         "57": {
           "speaker": "チノ",
           "original": "すー……すー……すー……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Zzz... zzz... zzz...",
+          "status": "machine_translated"
         },
         "58": {
           "speaker": "千夜",
           "original": "チノちゃんも、今日のお泊まり会のために\\n色々頑張ってくれたんだものね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan worked really hard getting\\neverything ready for tonight's\\nsleepover, too.",
+          "status": "machine_translated"
         },
         "59": {
           "speaker": "ココア（Ｍ）",
           "original": "（チノちゃん……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Chino-chan...)",
+          "status": "machine_translated"
         }
       }
     },
@@ -369,24 +369,24 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（チノちゃん……）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Chino-chan...)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "実は、私も眠かったんだよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Actually, I was getting sleepy too.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "このまま寝かせてあげようよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's just let them sleep.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "コーヒー、淹れようか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Should I brew some coffee?",
+          "status": "machine_translated"
         }
       }
     },
@@ -395,8 +395,8 @@
         "0": {
           "speaker": "ココア",
           "original": "実は、私も眠かったんだよね。\\nだから今日はもう寝ちゃおうよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Actually, I was getting sleepy too.\\nSo let's just call it a night!",
+          "status": "machine_translated"
         }
       }
     },
@@ -405,32 +405,32 @@
         "0": {
           "speaker": "千夜",
           "original": "あら、ココアちゃんもそうだったのね。\\n私もなの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, you too, Cocoa-chan?\\nI was just starting to feel it myself.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "議論に熱中してて気づかなかったが、\\n結構いい時間になってたんだな。\\n確かに、もう寝た方がよさそうだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I was so into the meeting I didn't\\nnotice how late it got. Yeah, we should\\ndefinitely turn in for the night.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "千夜",
           "original": "ココアちゃん、優しいのね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You really are so thoughtful,\\nCocoa-chan.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "えっ？　何？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "ううん、なんでもない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nothing at all.",
+          "status": "machine_translated"
         }
       }
     },
@@ -439,8 +439,8 @@
         "0": {
           "speaker": "ココア",
           "original": "このまま寝かせてあげようよ。\\n疲れてるところを起こすのも悪いし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's just let them sleep.\\nI'd feel bad waking them when they're\\nso tired.",
+          "status": "machine_translated"
         }
       }
     },
@@ -449,50 +449,50 @@
         "0": {
           "speaker": "千夜",
           "original": "ええ、そうね。\\n残りは飾り付けの件だけだから、\\n次の機会にしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, you're right.\\nAll that's left is decorations, so\\nlet's save that for next time.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ふふーん、チノちゃんの寝顔はいつもかわいいな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hehe, Chino-chan's sleeping face is\\nalways so cute!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "千夜",
           "original": "シャロちゃんも、\\nいつもと違う無邪気な顔しているわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo-chan looks so peaceful and\\ninnocent too -- quite different from\\nher usual self.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "そうなのか？\\n確かにちょっと笑っているような気が\\nしなくもないが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Does she?\\nWell, I guess she does look like she's\\nsmiling a little.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "リゼちゃんの寝顔はどうなのかな～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wonder what your sleeping face looks\\nlike, Rize-chan?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "わ、私か！？\\n普通だ、かわいくなんかない普通の寝顔だ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "M-Me!?\\nNormal! Just a totally normal, not-cute\\nsleeping face!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "え～、そうなのかな～？\\n見たいなぁ～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, is it really?\\nI wanna see!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "み、見ても楽しくなんかないぞ？\\nいや、私はココアよりもあとに寝るから\\n見せやしないがな！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-It's nothing fun to look at!\\nBesides, I'm staying awake longer than\\nyou, Cocoa, so you won't see it anyway!",
+          "status": "machine_translated"
         }
       }
     },
@@ -501,68 +501,68 @@
         "0": {
           "speaker": "ココア",
           "original": "コーヒー、淹れようか？\\n眠気覚ましになるし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Should I brew some coffee?\\nIt'll help wake us up!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "こ、ココアちゃん？\\n寝てる２人に飲ませるつもりじゃないわよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "C-Cocoa-chan?\\nYou aren't planning to make the two\\nsleeping ones drink it, are you?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "そんなことしないよ！？\\n私たちのためだよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wouldn't do that!\\nIt's for the rest of us!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "まさか、残ったメンバーで\\nトランプをしようとか思ってないよな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't tell me you're thinking of playing\\ncards with whoever's still awake?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "ぎくっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Gulp!",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "思ってたのか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You WERE thinking that!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "千夜",
           "original": "私、１回ぐらいだったら付き合ってもいいわよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wouldn't mind playing just one round\\nwith you.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "本当に！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really!?",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "悪いが、私は寝るぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry, I'm going to sleep.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "えー？\\nうーん、２人だけじゃつまんないし\\n私たちも寝よっか、千夜ちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww...\\nWell, it's no fun with just two people.\\nLet's turn in too, Chiya-chan.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "千夜",
           "original": "ええ、そうね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, let's.",
+          "status": "machine_translated"
         }
       }
     },
@@ -571,14 +571,14 @@
         "0": {
           "speaker": "千夜",
           "original": "それじゃ、布団を敷いて２人を寝かせましょ。\\n起こさないように注意しながらね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's lay out the futons and tuck those\\ntwo in. Careful not to wake them.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "はーい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okaaay!",
+          "status": "machine_translated"
         }
       }
     }
