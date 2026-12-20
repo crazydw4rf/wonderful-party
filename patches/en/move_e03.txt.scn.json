@@ -185,8 +185,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（……ううう、これ……わかんない！\\n　ど、どうしよう！？）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(...Uuuu. I, I have no idea! Wh-What do I\\ndo?)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

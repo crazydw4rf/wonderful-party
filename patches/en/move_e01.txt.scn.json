@@ -55,8 +55,8 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "これくらいなら問題ありません。\\n気になるのなら、外でゆっくりしてきてください。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "This is nothing serious. If it’s bugging you,\\nthen please step outside and relax out there.",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

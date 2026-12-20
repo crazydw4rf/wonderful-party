@@ -241,8 +241,8 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "私もやれって言うのか！？\\nそんなことを……！",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "You want me to do that too? There’s no way!",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

@@ -71,8 +71,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（大変そう……。\\n　せっかく会ったんだし、\\n　ここは力になってあげたいよね）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(She seems stuck. Hopefully I can use this\\nchance meeting to help her out.)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

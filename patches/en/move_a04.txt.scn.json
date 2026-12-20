@@ -123,8 +123,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（ここでつまらない遊びを選んだら\\n　がっかりさせちゃう。\\n　しっかり考えないと！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(I’m sure they’ll be disappointed in me if I\\ndecide on something boring. Choose wisely!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

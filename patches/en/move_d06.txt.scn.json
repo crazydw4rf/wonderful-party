@@ -159,8 +159,8 @@
       "select_prompt": {
         "speaker": "千夜",
         "original": "そうねぇ、甘くてしっとりで、\\nほんわかで、ふんわりした感じかしら？\\n私のココアちゃんのイメージは、そんな感じなの。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Let’s see. It’ll be sweet and moist, warm and\\ngentle. That’s my impression of you, Cocoa-\\nchan.",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

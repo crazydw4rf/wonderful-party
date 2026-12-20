@@ -109,8 +109,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（そう言ってるけど\\n　チノちゃん、寂しそうだよ……）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(She might say that, but deep down she’s\\nhurt about this.)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

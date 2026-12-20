@@ -51,8 +51,8 @@
       "select_prompt": {
         "speaker": "青山",
         "original": "ええ、小説のヒントを探しているんです。\\nよかったらココアさんも取材させてくれませんか？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Indeed. I’m hoping they’ll be useful inspiration\\nfor my novels. If you don’t mind, I’d like to\\ninterview you as well, Cocoa-san. ",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

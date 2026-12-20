@@ -147,8 +147,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（えーっと、ウェイトレスにとって\\n　１番大事なことと言えば、やっぱり……）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Uh, the most important thing about being a\\nwaitress. It has to be...)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

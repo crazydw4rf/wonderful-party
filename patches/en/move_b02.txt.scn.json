@@ -91,8 +91,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（千夜ちゃん、手が冷たいんだ）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Chiya-chan’s hands are freezing.)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

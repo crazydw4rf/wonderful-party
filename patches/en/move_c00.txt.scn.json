@@ -15,33 +15,33 @@
       "choices": {
         "choice_0": {
           "original": "ラビットハウス",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rabbit House",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "甘兎庵",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ama Usa An",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "フルール・ド・ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Fleur de Lapin",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "自然公園",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nature Park",
+          "status": "machine_translated"
         },
         "choice_4": {
           "original": "川の見える街角",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Riverside Street Corner",
+          "status": "machine_translated"
         },
         "choice_5": {
           "original": "市場",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Market",
+          "status": "machine_translated"
         }
       }
     }

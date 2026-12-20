@@ -163,8 +163,8 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "一体、どんな髪型を考えてるんだ？\\n変なのはお断りだぞ？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "What are you thinking about now? I’m not\\ndoing anything weird, got it?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

@@ -115,8 +115,8 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "よーし、私の知る全てを教えてやる！\\n当然厳しく行くぞ！　覚悟はいいか！？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Alright, I’ll teach you everything I know! But I\\nwon’t go easy on you. Do you have what it\\ntakes?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

@@ -69,8 +69,8 @@
       "select_prompt": {
         "speaker": "青山",
         "original": "まあ、素晴らしい。\\n私もココアさんのように\\n毎日笑って過ごせたらどれだけ幸せか……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "My, how wonderful. If only I were more like\\nyou, able to spend every day with a smile on\\nmy face...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

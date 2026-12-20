@@ -151,8 +151,8 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "だから、妹じゃないです。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Again, I’m not your little sister.",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

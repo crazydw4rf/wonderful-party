@@ -131,8 +131,8 @@
       "select_prompt": {
         "speaker": "青山",
         "original": "食べたい……でも……食べない方が……。\\nああ、どうすれば……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "I want it... but... I’m sure to regret it later...\\nAaaa, what should I do!",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

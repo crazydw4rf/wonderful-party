@@ -93,8 +93,8 @@
       "select_prompt": {
         "speaker": "チノ",
         "original": "外で……ですか。\\n私は家の中で過ごすことが多いのですが、\\n例えば、どんな遊びをするんですか？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Outdoors, huh. I’m mostly familiar with indoor\\nactivities. What sort of thing do you have in\\nmind?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

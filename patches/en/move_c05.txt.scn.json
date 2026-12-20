@@ -111,8 +111,8 @@
       "select_prompt": {
         "speaker": "青山",
         "original": "ココアさん、助けてくださるんですか？\\nでもどうやって……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Cocoa-san, you’re willing to help me? But\\nhow?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

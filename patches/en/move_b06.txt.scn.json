@@ -175,8 +175,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（急いで探さないと！\\n　チノちゃん、きっと困ってる！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(I need to find her quick! Chino-chan is\\nprobably in trouble!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

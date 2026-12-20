@@ -171,8 +171,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（リゼちゃんがいなくなったら……？）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(If Rize-chan wasn’t around anymore?)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

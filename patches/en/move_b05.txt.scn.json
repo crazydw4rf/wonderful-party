@@ -117,8 +117,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "じゃあ、私は……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "As for me...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

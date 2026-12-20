@@ -169,8 +169,8 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "いや、だからな？\\n甘えたいんじゃなくてだな……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "For the millionth time, I didn’t say I wanted to\\ndepend on people...",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

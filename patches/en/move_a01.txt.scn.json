@@ -121,8 +121,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "そんなの気にしなくていいよ！",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Don’t you worry about such a thing!",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

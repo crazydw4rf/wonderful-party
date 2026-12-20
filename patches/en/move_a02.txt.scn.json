@@ -139,8 +139,8 @@
       "select_prompt": {
         "speaker": "千夜",
         "original": "ココアちゃんが一緒に読み直してくれたら、\\n何か新しい発見があるんじゃないかと思って。\\nとりあえず、どの本がいいかしら？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "I think if you reread them with me, I might\\nrealize something I hadn’t the first time\\naround. Which book are you interested in?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

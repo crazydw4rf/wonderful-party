@@ -55,8 +55,8 @@
       "select_prompt": {
         "speaker": "千夜",
         "original": "これで答えが合っているか、自信がなくて。\\nココアちゃん、見てくれる？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "But, I’m not very confident that I’ve been\\ngetting any right answers. Cocoa-chan, do\\nyou mind looking over this for me?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

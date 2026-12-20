@@ -123,8 +123,8 @@
       "select_prompt": {
         "speaker": "ココア",
         "original": "（友達として、困っている千夜ちゃんを\\n　このままにはできないよ。\\n　なんとかして助けてあげなくちゃ！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(There’s no way I can leave behind a friend in\\nneed! I must find a way to help her out!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

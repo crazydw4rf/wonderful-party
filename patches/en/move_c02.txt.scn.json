@@ -115,8 +115,8 @@
       "select_prompt": {
         "speaker": "千夜",
         "original": "あ、それで１つ思いついたわ。\\n『聖なる乙女と聖獣の涙』なんて、どうかしら？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Oh, I have one. How about『The Holy Maiden\\nand the Sacred Beast’s Tears』?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

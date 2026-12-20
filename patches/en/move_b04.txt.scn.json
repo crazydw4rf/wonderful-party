@@ -75,8 +75,8 @@
       "select_prompt": {
         "speaker": "青山",
         "original": "ですが、あっさり見つかってしまいましたね。\\n残念です。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "But alas, I was discovered almost\\nimmediately.",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

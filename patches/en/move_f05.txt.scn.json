@@ -99,8 +99,8 @@
       "select_prompt": {
         "speaker": "メグ",
         "original": "あうう……。\\nマヤちゃん、どこに行っちゃったの？\\nもう疲れて……足が棒みたいだよ……。",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Auuu~ Maya-chan, just where have you\\ngone? I’m getting tired, and my legs are\\nkilling me.",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {

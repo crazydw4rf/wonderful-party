@@ -193,8 +193,8 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "でも、制服にうさ耳をつけると\\nフルールとかぶるな。\\n他に何かあるのか？",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Maybe, but if we were to wear bunny ears,\\nwe’d be conflicting with Fleur. Do you have\\nsomething else in mind?",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
