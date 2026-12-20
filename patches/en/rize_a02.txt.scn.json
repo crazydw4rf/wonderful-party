@@ -82,7 +82,7 @@
         "1": {
           "speaker": "リゼ",
           "original": "（実家がパン屋なだけあって目も舌も肥えているし、\\n　みんなで作るにしても、どこかで買うにしても、\\n　間違いのない選択をしてくれるはずだ）",
-          "translation": "（(Her parents run a bakery, and she has good taste in food. Homemade or store bought, she'll choose the cake for us.)",
+          "translation": "(Her parents run a bakery, and she has good taste in food. Homemade or store bought, she'll choose the cake for us.)",
           "status": "machine_translated"
         }
       }
@@ -120,26 +120,26 @@
         "0": {
           "speaker": "リゼ",
           "original": "（千夜にはこれをお願いしよう。\\n　そう、料理の準備だ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I'll ask Chiya to handle this.\\nYeah, she can take charge of the food.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（料理の腕はもちろんだが、気遣いもできるから、\\n　みんなの好き嫌いを考慮して\\n　おいしい料理を作ってくれそうだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(She's a great cook and super thoughtful,\\nso she'll keep everyone's likes and\\ndislikes in mind and make great dishes.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "（……いや、しかし、パーティーの料理を\\n　１人だけに任せるのは大変だな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Wait, leaving all the party food\\nto just one person is way too much work.)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（なら、チノにも料理を担当してもらおう。\\n　それで決まりだな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(In that case, I'll have Chino help\\nwith the cooking too. That settles it.)",
+          "status": "machine_translated"
         }
       }
     },

@@ -149,32 +149,32 @@
         "0": {
           "speaker": "リゼ",
           "original": "私はシャロを信頼しているぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You know I trust you, Sharo.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "え？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "お前は、真面目で、働き者で、\\n責任感も強くて勉強もできる。\\nその上、溢れんばかりの気品も持っているんだぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're earnest, hardworking, responsible,\\nand smart. On top of all that, you've\\ngot an overflowing sense of grace, right?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "こんなに素晴らしい後輩のことを\\n信頼しないなんて、あり得ないよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "There's no way I wouldn't trust\\nsuch an amazing junior.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "しかし、改めて考えてみると\\n本当に頼もしい後輩だなぁ、シャロは。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, thinking it over again, you really\\nare a dependable junior, Sharo.",
+          "status": "machine_translated"
         }
       }
     },
@@ -183,32 +183,32 @@
         "0": {
           "speaker": "シャロ",
           "original": "あ、あの、先輩、それくらいで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "U-Um, Senpai, that's enough...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "だけど、無用な心配をさせてしまったみたいだし、\\n私がどれだけお前を信頼しているかをだな――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I made you worry for nothing, so let\\nme tell you just how much I trust you--",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "お、お気持ちはもうわかりましたから！\\nあまり褒められると、いたたまれないというか……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I get how you feel already!\\nGetting praised this much is kinda\\nembarrassing, you know...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "そうか？\\nまあ、シャロが納得してくれたのならいいんだが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is that so?\\nWell, as long as you're convinced,\\nthat's good enough for me.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "それじゃ、改めて聞くけど、\\nお泊まり会には来られそうか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then let me ask again--\\nwill you be able to make it to\\nthe sleepover?",
+          "status": "machine_translated"
         }
       }
     },
@@ -257,26 +257,26 @@
         "0": {
           "speaker": "リゼ",
           "original": "そうネガティブに考えるな。\\n本当に、ただ確認に来ただけなんだよ。\\n大事な用件は顔を合わせて話すのが１番だしな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't be so negative. I really just came\\nto check in. Important things are always\\nbest talked over face-to-face.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "それに、シャロの顔を見たかったって\\nいうのもあるんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Besides, I also kind of wanted\\nto see your face, Sharo.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "ええっ！？\\nなんで私の顔なんて……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Eeeh!?\\nWhy would you want to see my face...?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "うん？　特に理由はないなぁ。\\n今日１日、シャロのことを考えてたからかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm? No particular reason.\\nGuess I was just thinking about you\\nall day today.",
+          "status": "machine_translated"
         }
       }
     },
@@ -285,32 +285,32 @@
         "0": {
           "speaker": "シャロ",
           "original": "せ、先輩が１日中、私のことを！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "S-Senpai was thinking about me all day!?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "あ、ありがとうございますっ！\\n私も先輩に会えて嬉しいです！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Th-Thank you so much!\\nI'm really happy to see you too, Senpai!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "あははは、そんな風に改めて言われると照れるな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ahahaha, hearing you put it like that\\nis kinda embarrassing.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（よくわからないが、元気になったみたいだな。\\n　まあ、シャロが納得したのなら\\n　それでいいんだけど）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Not sure what happened, but she cheered\\nright up. Well, as long as Sharo's\\nhappy, I'll take it.)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "それで、お泊まり会はどうだ？\\n週末の予定は空いてるか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So, what about the sleepover?\\nAre you free this weekend?",
+          "status": "machine_translated"
         }
       }
     },

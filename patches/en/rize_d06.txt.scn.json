@@ -6,68 +6,68 @@
         "0": {
           "speaker": "リゼ",
           "original": "（……よし、熱は引いたな。\\n　明日からはいつも通りの生活ができそうだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Alright, my fever's gone.\\nLooks like I can get back to my normal\\nroutine tomorrow.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（だが、寝込んでいて\\n　数日を無駄にしてしまった）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, being stuck in bed cost me a\\nfew whole days.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "（みんなで行くはずだった飾り付けの買出しは、\\n　私が風邪をひいてる間にすんでしまったし）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Everyone even finished shopping for\\ndecorations while I was out with a\\ncold.)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（まあ、それは仕方ない。\\n　私が治るのを待っていたら\\n　準備が進まなかったし――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Well, it couldn't be helped.\\nIf they'd waited for me to recover,\\nthe prep wouldn't have moved forward--)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "（何より、改めてみんなのスケジュールを\\n　合わせるのは難しかっただろう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(And more importantly, it would've been\\nhard to line up everyone's schedules\\nall over again.)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "（私が我慢することで\\n　準備がスムーズに進んだんだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Me sitting this one out helped keep\\nthe preparations running smoothly.)",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（その分、クリスマスパーティーを\\n　全力で楽しめばいいさ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I'll just make up for it by enjoying\\nthe Christmas party to the fullest.)",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（そのためには、今日のうちに\\n　サンタの衣装を仕上げてしまわないとな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(To do that, I need to finish up the\\nSanta outfit before today is over.)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "（それから、プレゼントの入手も急がないと）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(And I need to hurry and buy all the\\npresents, too.)",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "（やれやれ、病み上がりだというのに\\n　やることが山積みだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Man, I'm barely over a cold and my\\nto-do list is already piled sky-high.)",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "（とはいえ、弱音なんて吐いてられない。\\n　クリスマス当日に向けて、\\n　改めて気合いを入れていくぞ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, no time to complain!\\nTime to get fired up again for\\nChristmas Day!)",
+          "status": "machine_translated"
         }
       }
     }

@@ -6,440 +6,440 @@
         "0": {
           "speaker": "リゼ",
           "original": "すまない、遅くなった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry I'm late.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "あ、リゼちゃん。\\n大丈夫だよ、そこまで大変じゃなかったし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, Rize-chan! Don't worry, it wasn't\\nthat busy anyway.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "そう言ってもらえると助かるよ。\\nけど、ずいぶん席が埋まってるな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Glad to hear it.\\nStill, a lot of seats are filled up.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "うん！\\nえへへ～、チラシ配りの効果は\\nまだまだ続いているみたいだね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep! Ehehe, looks like handing out\\nthose flyers is still paying off!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "ココアさんのアイディアも、\\nたまには役に立ちますね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even your ideas turn out useful\\nonce in a while, Cocoa-san.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "ココア",
           "original": "おお！？\\nチノちゃんに褒められた！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa!?\\nChino-chan just praised me!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "いや待て、今のは褒められたのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait a sec, was that actually praise?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "だって、役に立つって言ってくれたよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "She said I was useful, didn't she?",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "……まあ、お前がそれで納得してるなら\\n構わないけどな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Well, if you're happy with that,\\nthen I guess it's fine?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "ココアさん、オーダー上がりました。\\nブルーマウンテンを２つ、\\n２番テーブルのお客さんにお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san, order up.\\nTwo Blue Mountains for the customers\\nat Table 2, please.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ココア",
           "original": "はーい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Coming right up!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "……はあ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Sigh.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "あんな風に喜ばれてしまっては、\\nなんだか申し訳ない。\\n――そんな感じか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "'Seeing her so happy about it makes me\\nfeel kinda guilty.'\\n--Something like that?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "チノ",
           "original": "え、ええ、その……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-Well, um...",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "リゼ",
           "original": "だったら、皮肉なんかじゃなくて\\n素直に褒めてやればいいじゃないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then why not just praise her honestly\\ninstead of being sarcastic about it?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "それはそれで……\\n調子に乗られそうで嫌ですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If I do that...\\nshe'll probably let it go to her head,\\nand I don't want that.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "（なるほど、素直には言えないってことか。\\n　チノらしいな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Ah, so she just can't be honest about it.\\nClassic Chino.)",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "ん？　２人でなんの話してたの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? What were you two talking about?",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "チノ",
           "original": "別に、なんでもありません。\\nそれよりも、お客さんに何か言われてましたよね。\\n追加オーダーですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nothing at all. More importantly, the\\ncustomers said something to you, right?\\nWas it an extra order?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "あ、ううん、違うの。\\n今年も、クリスマスに特別なメニューを\\n出したりするんですかって聞かれて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, no, not that! They asked if we're\\ndoing a special Christmas menu again\\nthis year.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "ああ、毎年出してるから\\n探りを入れてきたわけか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, since we do one every year,\\nthey were trying to get a sneak peek.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "ココア",
           "original": "まだ決まってませんって答えたら、\\n楽しみにしてますよって言われちゃった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "When I told them we hadn't decided yet,\\nthey said they're looking forward to it!",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "ねえねえ、今年は何を作るの？\\n私、決めるのに協力するよ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, hey, what are we making this year?\\nI'll help you decide!",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "大丈夫です。\\nそれについては、私と父で決めました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No need.\\nFather and I already decided on it.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "ココア",
           "original": "えー、いつの間に！？\\n私、アイディア出したかった……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ehh, when did that happen!?\\nI wanted to pitch some ideas...",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "すみません。\\nクリスマスまでの仕入れ期間を考えると、\\n早めに決めなくてはならなかったので。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry. Considering the lead time for\\ningredients before Christmas, we had to\\ndecide early.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "ココア",
           "original": "そっかぁ、なら仕方ないね。\\nそれで、なんにしたの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, well, I guess that can't be helped.\\nSo, what did you pick?",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "チノ",
           "original": "見てもらった方が早いですね。\\n試作品を写真に撮っておいたので……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It'll be faster to just show you.\\nI took a photo of the prototype...",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "チノ",
           "original": "はい、これです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here it is.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "ココア",
           "original": "うわぁ～！\\nすっごくおいしそうなパンケーキ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa!\\nThose pancakes look super delicious!",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "リゼ",
           "original": "へえ。\\nこれはまた、豪華だな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa.\\nNow that's pretty fancy.",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "チノ",
           "original": "当日のフルーツの仕入れ次第で\\n盛り付けは変わると思いますが、\\nだいたいの見た目はこんな感じです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The presentation might change depending\\non what fruit we get that day, but it'll\\nlook roughly like this.",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "チノ",
           "original": "……あの、お２人とも、\\n気に入ってもらえましたか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Um, do you two like it?",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "ココア",
           "original": "もちろんだよ！\\nこれなら、お客さんにも絶対喜んでもらえるね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Of course! Our customers are definitely\\ngonna love this!",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "リゼ",
           "original": "ああ、間違いない。\\nきっと街でも評判になるぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, no doubt about it.\\nIt'll be the talk of the town.",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "ココア",
           "original": "ねえ、味見はした？\\nおじさんに頼んだら試食させてもらえるかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, did you taste-test it? If I ask\\nyour dad, think he'll let us try some?",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "リゼ",
           "original": "ココア、目が輝いてるぞ？\\n試食というか、ただ食べたいだけだろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa, your eyes are sparkling.\\nYou don't want a taste test, you just\\nwant to eat them.",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "ココア",
           "original": "そ、それは……\\nでも試食は大事なんだからね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-Well...\\nTasting the menu is important, you know!",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "ココア",
           "original": "お客さんに勧める時、\\n実際に食べたことがある方が\\n説得力のある説明ができるし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "When we recommend it to customers,\\nhaving actually tried it makes our\\ndescription way more convincing!",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "チノ",
           "original": "なるほど、一理ありますね。\\nあとで父に頼んでみます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see, you do have a point.\\nI'll ask Father about it later.",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "ココア",
           "original": "ホントに！？　やったぁ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really!? Woohoo!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "リゼ",
           "original": "やっぱり、自分が食べたいだけだろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep, she definitely just wants to eat it.",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "ココア",
           "original": "ねえねえ、当日は表に特製の看板出そうよ。\\n限定パンケーキ、おすすめです！　とか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, let's put a special sign out front\\non the day! Like 'Limited Christmas\\nPancakes -- Highly Recommended!'",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "チノ",
           "original": "そうですね、考えておきます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good idea. I'll keep that in mind.",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "リゼ",
           "original": "……うーん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Hmm.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "チノ",
           "original": "リゼさん？\\nどうかしましたか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-san?\\nIs something wrong?",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "リゼ",
           "original": "いや、少し心配になったんだ。\\nこうして限定メニューを考えたり、\\n他にも店のためにクリスマスの準備をしてるだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I just got a little worried. You're busy\\nplanning a limited menu and prepping the\\ncafe for Christmas, right?",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "リゼ",
           "original": "なのに、私たちのパーティーのために\\n夜は貸し切りにしてしまっていいのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Are you sure it's okay to book out the\\nshop at night just for our party?",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "チノ",
           "original": "大丈夫ですよ。\\nちゃんと父の許可はもらっていますから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's completely fine.\\nI already got Father's permission.",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "チノ",
           "original": "それに父自身も――\\nいつもなら、クリスマスは\\n家族で静かに過ごすだけでしたが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Besides, even Father himself--\\nNormally, we just spend Christmas\\nquietly as a family, but...",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "チノ",
           "original": "今年は、私たちがパーティーを開くと知って\\n楽しみにしているみたいです。\\nだから、遠慮せずに使ってください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This year, he seems excited knowing we're\\nthrowing a party here. So please, don't\\nhesitate to use the shop.",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "リゼ",
           "original": "そうか、ありがとう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see. Thank you.",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "チノ",
           "original": "いえ、そんな。\\n私だって……楽しみなんですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not at all.\\nI'm... looking forward to it too.",
+          "status": "machine_translated"
         },
         "53": {
           "speaker": "ココア",
           "original": "ち、チノちゃんが素直だ！？\\nそんな、お姉ちゃんには\\nあんなにツンツンなのに～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ch-Chino-chan is being so honest!?\\nNo way, even though she's always so\\ncold to her big sis!",
+          "status": "machine_translated"
         },
         "54": {
           "speaker": "チノ",
           "original": "ココアさんは姉じゃないです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You are not my sister, Cocoa-san.",
+          "status": "machine_translated"
         },
         "55": {
           "speaker": "ココア",
           "original": "……そうだ！\\nリゼちゃん、今度のお泊まり会で、\\n一緒にお風呂入ろう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...I've got it!\\nRize-chan, let's take a bath together\\nat the next sleepover!",
+          "status": "machine_translated"
         },
         "56": {
           "speaker": "リゼ",
           "original": "いきなりなんだ！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Where did that come from!?",
+          "status": "machine_translated"
         },
         "57": {
           "speaker": "ココア",
           "original": "そして私に、チノちゃんに\\nツンツンされないコツを教えて～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And teach me your secret so Chino-chan\\nwon't be so prickly with me!",
+          "status": "machine_translated"
         },
         "58": {
           "speaker": "リゼ",
           "original": "いや、そんなことを言われてもな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even if you ask me that...",
+          "status": "machine_translated"
         },
         "59": {
           "speaker": "ココア",
           "original": "あ、そういえば……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, come to think of it...",
+          "status": "machine_translated"
         },
         "60": {
           "speaker": "ココア",
           "original": "チノちゃんやシャロちゃんとは\\n一緒に入ったことあるけど、\\nリゼちゃんとはお風呂、入ったことないね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I've taken a bath with Chino-chan and\\nSharo-chan before, but never with you,\\nRize-chan.",
+          "status": "machine_translated"
         },
         "61": {
           "speaker": "リゼ",
           "original": "前に、一緒に温泉に入ったじゃないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We went to the hot springs together\\nbefore, didn't we?",
+          "status": "machine_translated"
         },
         "62": {
           "speaker": "ココア",
           "original": "あれは温泉プールだから、お風呂とは別だよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That was a hot spring pool, so it's\\ndifferent from a bath!",
+          "status": "machine_translated"
         },
         "63": {
           "speaker": "リゼ",
           "original": "でも、わざわざ一緒に入る必要はないだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, we don't really need to bathe\\ntogether, do we?",
+          "status": "machine_translated"
         },
         "64": {
           "speaker": "ココア",
           "original": "ううん、裸の付き合いって大事だよ！\\nリゼちゃんともっと仲良くなるには\\n必要なことだよ、裸の付き合い！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nope! Skinship is super important!\\nTo get even closer to you, Rize-chan,\\nwe need some naked bonding!",
+          "status": "machine_translated"
         },
         "65": {
           "speaker": "リゼ",
           "original": "も、もっと仲良く、か。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "G-Get even closer, huh...",
+          "status": "machine_translated"
         },
         "66": {
           "speaker": "チノ",
           "original": "ココアさん、声が大きいです。\\nお客さんがこっち見てます。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san, your voice is too loud.\\nThe customers are staring at us.",
+          "status": "machine_translated"
         },
         "67": {
           "speaker": "ココア",
           "original": "あ、ごめん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oops, sorry.",
+          "status": "machine_translated"
         },
         "68": {
           "speaker": "リゼ",
           "original": "やれやれ、仕方ないな。\\nじゃあ、今度、一緒に入ってやるよ。\\nだからもう大声を出すな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good grief, fine.\\nI'll take a bath with you next time,\\nso stop shouting already.",
+          "status": "machine_translated"
         },
         "69": {
           "speaker": "ココア",
           "original": "ホント！？\\nやったぁ、リゼちゃんと裸の付き合いだ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really!? Woohoo!\\nNaked bonding with Rize-chan!",
+          "status": "machine_translated"
         },
         "70": {
           "speaker": "チノ",
           "original": "だから、ココアさん！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san, what did I just say!",
+          "status": "machine_translated"
         },
         "71": {
           "speaker": "ココア",
           "original": "はうっ！\\nごめんなさい……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hwah!\\nI'm sorry...",
+          "status": "machine_translated"
         },
         "72": {
           "speaker": "リゼ",
           "original": "あははっ！\\nそんなにはしゃぐことじゃないだろ、まったく。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ahaha!\\nIt's nothing to get that worked up over,\\nsheesh.",
+          "status": "machine_translated"
         }
       }
     }

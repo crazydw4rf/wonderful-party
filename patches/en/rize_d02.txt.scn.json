@@ -6,128 +6,128 @@
         "0": {
           "speaker": "リゼ",
           "original": "ふわぁ～……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "*Yawn*...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（さすがに眠い。\\n　徹夜なんてするものじゃないなぁ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Man, I'm sleepy.\\nPulling an all-nighter really isn't\\na good idea.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "（だが、そのおかげでサンタの衣装制作も\\n　だいぶ進んだわけだし、よしとしておこう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Still, I made solid progress on the\\nSanta outfit thanks to it, so I'll\\ncall that a win.)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（しかし、まだ気は抜けない。\\n　時間は限られているし、リサーチも途中だからな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Can't let my guard down yet, though.\\nTime is limited, and my recon isn't\\nfinished yet.)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "（今日のバイトの前に、甘兎庵に寄って\\n　千夜の欲しい物を聞き出さないと）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Before my shift today, I need to stop\\nby Ama Usa An and find out what Chiya\\nwants.)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "（名目としては、クリスマスパーティーの\\n　打ち合わせだが……どう話を持っていこう？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(My cover story is a Christmas party\\nplanning meeting, but... how should I\\nsteer the conversation?)",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "シャロ",
           "original": "どうぞ～！\\nフルール・ド・ラパンで～す！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here you go!\\nWelcome to Fleur de Lapin!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（うん？　この声って……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Hm? That voice...)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "シャロ",
           "original": "チラシをどうぞ！\\nハーブティーのお店でーす！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Please take a flyer!\\nWe're a herbal tea cafe!",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "やっぱり、シャロじゃないか。\\nチラシ配りか、お疲れ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thought so--it's Sharo.\\nHanding out flyers? Good work.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "シャロ",
           "original": "リゼ先輩！？\\nお、お疲れ様です！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-senpai!?\\nG-Good afternoon!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "しかし、その格好じゃ寒いだろ。\\nコートか何か着たらどうだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aren't you freezing dressed like that?\\nWhy don't you put on a coat or\\nsomething?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "シャロ",
           "original": "いえ、大丈夫です。\\nコートを着てしまったら、\\nこの制服が見えなくなっちゃいますし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I'm fine.\\nIf I wore a coat, it would cover up\\nthe uniform.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "見えなくなると、何か問題があるのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Is it a problem if people can't see it?",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "シャロ",
           "original": "問題というか……\\nこの制服も、お店の看板みたいなものですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not a problem, exactly, it's just...\\nThis uniform is like the face of the\\nshop.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "シャロ",
           "original": "チラシを配るなら、ちゃんと見せなくちゃ\\n意味がないかなって思うんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I feel like there's no point handing\\nout flyers unless people can actually\\nsee it.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "なるほど。\\n真面目だな、シャロは。\\nそこまで考えているなんて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see.\\nYou're really dedicated, Sharo.\\nI didn't know you thought so far ahead.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "シャロ",
           "original": "そ、そんな……私は別に……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No, not really... I'm just...",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "リゼ",
           "original": "（シャロはいつでも全力で頑張ってるな。\\n　ぜひとも、プレゼントを贈って\\n　労ってやらなくては）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Sharo always gives everything her all.\\nI definitely want to reward her hard\\nwork with a present.)",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "リゼ",
           "original": "（そのためには、まず欲しい物を\\n　聞き出さないと……\\n　しかし、どうやって尋ねたものだろう？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(First, I need to find out what she\\nwants... How should I ask her, though?)",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "（まずは日常のことを聞くか？\\n　それともストレートに聞くか……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Should I start with everyday small talk?\\nOr just ask her straight out...?)",
+          "status": "machine_translated"
         }
       }
     },
@@ -135,24 +135,24 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "（まずは日常のことを聞くか？\\n　それともストレートに聞くか……）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Should I start with everyday small talk?\\nOr just ask her straight out...?)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "（日常のことから聞いていこう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Start with everyday small talk)",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "（ストレートに聞こう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Ask her straight out)",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "（別のことにかこつけて聞くか）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Use an excuse to ask her)",
+          "status": "machine_translated"
         }
       }
     },
@@ -161,86 +161,86 @@
         "0": {
           "speaker": "リゼ",
           "original": "（日常のことから聞いていこう。\\n　まずは会話を繋げていくことが重要だ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Let's start with everyday small talk.\\nKeeping the conversation flowing is key.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "と、ところでシャロ？\\n昨日の夕飯は何を食べたんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "S-So, Sharo?\\nWhat did you have for dinner last night?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "えっ！？\\n昨日の夕飯ですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?\\nWhat I had for dinner last night?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（妙な顔をされた！？　話の振りが雑だったか！\\n　そもそも、ここからどうやって欲しい物の話に\\n　持っていくつもりだったんだ、私は！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(She gave me a weird look! Was that too\\nabrupt!? Wait--how was I even planning\\nto pivot from this to what she wants!?)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "シャロ",
           "original": "あの、昨日はパンを……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, I had bread yesterday...",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "ああ、パンだったのか。\\nってことはメインはシチューか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, bread, huh?\\nSo the main dish was stew?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "シャロ",
           "original": "いえ……パンだけです……。\\nその、今、節約しているので……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No... just bread...\\nUm, I'm trying to save money right\\nnow...",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "節約を？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Saving money?",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "シャロ",
           "original": "あの、実は……ちょっと今、\\n買おうか迷っているものがあって……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, actually... there's something\\nI've been debating whether to buy...",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "シャロ",
           "original": "よく行くお店で、素敵なカップのセットを\\n見つけたんですけど、少し値が張るんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I found a lovely cup set at a shop I\\nvisit often, but it's a bit on the\\npricey side.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "へえ！\\nつまり、それが今、欲しいものなわけか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh!\\nSo that's what you really want right\\nnow, huh!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "シャロ",
           "original": "え、あ、はい。\\nそうなりますけど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Uh, y-yes.\\nI suppose so.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "ちなみに、その店というのは\\n前にココアたちと初めて会った店か？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "By the way, is that shop the one where\\nwe first met Cocoa and the others?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "シャロ",
           "original": "はい、そうです。\\nつい最近、そこに入荷したんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, that's right.\\nThey just got it in stock recently.",
+          "status": "machine_translated"
         }
       }
     },
@@ -249,20 +249,20 @@
         "0": {
           "speaker": "リゼ",
           "original": "（よし、あの店なら場所はわかる。\\n　店員に聞けば、シャロが買おうか\\n　悩んでいるカップも教えてもらえそうだ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Awesome, I know where that shop is.\\nIf I ask the clerk, they can probably\\nshow me the exact cup set Sharo wants!)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "あの、先輩？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, Senpai?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "おっと！\\n悪いな、仕事の邪魔をしてしまって。\\n私はそろそろ行くよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oops!\\nSorry for getting in the way of your\\nwork. I'd better get going.",
+          "status": "machine_translated"
         }
       }
     },
@@ -271,32 +271,32 @@
         "0": {
           "speaker": "リゼ",
           "original": "（ストレートに聞こう。\\n　遠回しとかそういうのは苦手だしな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I'll just ask her straight out.\\nI'm no good at beating around the bush\\nanyway.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "ところでシャロ、\\n最近、何か気になる物はあるか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey Sharo, is there anything you've\\nhad your eye on lately?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "え？　気になる物ですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Something I've had my eye on?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "シャロ",
           "original": "そうですね……。\\n最近、素敵なカップのセットを\\nよく行くお店で見つけたんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see...\\nRecently, I found a lovely cup set\\nat a shop I go to often.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "シャロ",
           "original": "だけど、ちょっと手を出しづらい値段なので\\nどうしようか悩んでいて……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's a little out of my budget, though,\\nso I'm still trying to decide what to\\ndo...",
+          "status": "machine_translated"
         }
       }
     },
@@ -305,14 +305,14 @@
         "0": {
           "speaker": "リゼ",
           "original": "ふむ、なるほど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, I see.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "でも先輩、どうしてこんなことを――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait, Senpai, why are you asking me--",
+          "status": "machine_translated"
         }
       }
     },
@@ -321,74 +321,74 @@
         "0": {
           "speaker": "リゼ",
           "original": "（別のことにかこつけて聞くか。\\n　ええと……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Maybe I can use an excuse to ask her.\\nLet's see...)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "なあ、シャロ。\\nちょっと心理テストをしてみないか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Sharo.\\nWant to try a quick personality test?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "へっ！？\\n心理テストですか？\\nええと、先輩ならいいですけど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?\\nA personality test?\\nUm, if it's with you, Senpai, sure.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "よし、じゃあ質問だ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Great, here's the question.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "今、シャロは好きな物を\\nなんでももらえる券を拾った。\\n何をもらいたいんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Suppose you picked up a voucher that\\nlets you get anything you want.\\nWhat would you pick?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "シャロ",
           "original": "はあ……。\\nええっと、これ、心理テストなんですよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh...\\nUm, this really is a personality test,\\nright?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "ああ、心理テストだ。\\nだけど、具体的な答えをもらった方が\\n診断しやすいな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, it's a personality test.\\nIt's easier to analyze if you give me\\na specific answer, though.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "シャロ",
           "original": "そうですか。\\nそれじゃ、今、欲しい物っていうと……\\nカップのセットですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see.\\nWell, if we're talking about something\\nI want right now... a cup set.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "シャロ",
           "original": "すごく素敵なカップのセットを\\nよく行くお店で見つけたんですけど、\\n値段がちょっと高めで……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I found a really lovely cup set at a\\nshop I go to often, but the price is\\na bit steep...",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "ふむふむ、なるほどな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Uh-huh, I see, I see.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "シャロ",
           "original": "……あの、ところで、\\nこれで何がわかるんですか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Um, by the way,\\nwhat does this tell you about me?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "えっ！？\\nい、いや、その……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?\\nN-No, well, uh...",
+          "status": "machine_translated"
         }
       }
     },
@@ -397,56 +397,56 @@
         "0": {
           "speaker": "シャロ",
           "original": "あ！？　も、も、も、もしかしてなんですけど、\\nクリスマスのプレゼントとか、\\nそういうことを考えてたり……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah!? C-C-C-Could it be that you're\\nthinking about a Christmas present or\\nsomething...?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "いやっ！？\\n違うぞ、断じて違うっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No!?\\nNot at all, definitely not!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "でも――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "But--",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "しかし、そのカップのセット、\\n私も見てみたいな！\\nどこの店で扱ってるんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, I'd love to see that cup set\\nmyself!\\nWhich shop sells it?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "シャロ",
           "original": "えっと、ココアやチノちゃんと\\n初めて会ったお店です。\\n先輩も一緒でしたよね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, it's the shop where I first met\\nCocoa and Chino-chan.\\nYou were there too, Senpai.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "ああ、あの店か！\\nわかった、今度見に行ってみるよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, that shop!\\nGot it, I'll go check it out sometime.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "シャロ",
           "original": "はあ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay...",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（なんだか、ものすごく\\n　怪しまれているような気がするが……\\n　ここは無理に押し通すしかない！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I feel like she's super suspicious of\\nme right now... but I have no choice\\nexcept to power through!)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "えっと、悪いな、仕事の邪魔をしてしまって。\\n私はそろそろ行くよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Er, sorry for getting in the way of\\nyour work. I'd better head out.",
+          "status": "machine_translated"
         }
       }
     },
@@ -455,20 +455,20 @@
         "0": {
           "speaker": "リゼ",
           "original": "そんな薄着をしてるんだ、\\n風邪をひかないように気をつけろよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're wearing something so thin, so\\nmake sure you don't catch a cold.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "あ、はい。\\n先輩も気をつけてくださいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, yes.\\nPlease take care too, Senpai.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "私は鍛えてるから大丈夫だよ。\\nじゃあ、またな！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I train hard, so I'll be fine.\\nSee you later!",
+          "status": "machine_translated"
         }
       }
     }

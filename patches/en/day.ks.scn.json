@@ -5,39 +5,39 @@
       "select_prompt": {
         "speaker": null,
         "original": "喫茶店イベント",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Cafe Event",
+        "status": "machine_translated"
       },
       "choices": {
         "choice_0": {
           "original": "Ａ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank A",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "Ｂ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank B",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "Ｃ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank C",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "Ｄ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank D",
+          "status": "machine_translated"
         },
         "*day_flyer_popularity_down": {
           "original": "Ｅ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank E",
+          "status": "machine_translated"
         },
         "*day_end_noflyer": {
           "original": "ゲームオーバー",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Game Over",
+          "status": "machine_translated"
         }
       }
     },
@@ -55,29 +55,29 @@
       "select_prompt": {
         "speaker": null,
         "original": "チラシ配りイベント\\nキャラ選択",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Flyer Handout Event\\nCharacter Select",
+        "status": "machine_translated"
       },
       "choices": {
         "choice_0": {
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     },
@@ -85,53 +85,53 @@
       "choices": {
         "choice_0": {
           "original": "学校制服",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "School Uniform",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "ラビットハウス",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rabbit House",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "甘兎庵",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ama Usa An",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Lapin",
+          "status": "machine_translated"
         },
         "choice_4": {
           "original": "軍服",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Military Uniform",
+          "status": "machine_translated"
         },
         "choice_5": {
           "original": "サンタ風",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Santa Style",
+          "status": "machine_translated"
         },
         "choice_6": {
           "original": "ハロウィン風",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Halloween Style",
+          "status": "machine_translated"
         },
         "choice_7": {
           "original": "怪盗ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Phantom Thief Lapin",
+          "status": "machine_translated"
         },
         "choice_8": {
           "original": "バニー",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bunny",
+          "status": "machine_translated"
         },
         "choice_9": {
           "original": "バレンタイン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Valentine",
+          "status": "machine_translated"
         }
       }
     }

@@ -6,320 +6,320 @@
         "0": {
           "speaker": "リゼ",
           "original": "（よし、シャロの欲しいものも聞き出せたぞ。\\n　これで残るは千夜だけだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Alright, I found out what Sharo wants\\ntoo. That leaves only Chiya.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（なるべく自然に話を持っていかないと。\\n　千夜はココアと違って鋭いからな。\\n　下手を打てば気づかれてしまう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I need to bring it up as naturally as\\npossible. Unlike Cocoa, Chiya is sharp.\\nOne slip-up and she'll catch on.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "千夜",
           "original": "いらっしゃいませ、リゼちゃん。\\n待ってたわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome, Rize-chan.\\nI've been waiting for you.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "ああ、急に悪かったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, sorry for dropping by on short\\nnotice.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "いいえ、構わないわ。\\nクリスマスパーティーの打ち合わせなのよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not at all, I don't mind.\\nIt's for the Christmas party meeting,\\nright?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "そうだ。\\n仕事中にすまない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right.\\nSorry to bother you while you're\\nworking.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "千夜",
           "original": "気にしないで。\\nこの時間は、まだそこまで混まないから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry about it.\\nIt doesn't get that busy around this\\nhour anyway.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "千夜",
           "original": "さあ、こちらの席にどうぞ。\\n今、温かいお茶を持ってくるわね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Go ahead and take a seat over here.\\nI'll bring out some hot tea.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "ありがとう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thanks.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "千夜",
           "original": "はい、お待たせ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here you go, sorry to keep you waiting.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "千夜",
           "original": "でも、わざわざうちまで来なくても、\\nメールか電話でよかったんじゃないかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, you didn't have to come all the\\nway here. Couldn't we have just talked\\nby phone or email?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "予算に関してだからな。\\nこういうのは細かい数字の話になるし、\\n直接会って話した方がいいんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's about the budget.\\nThere are a lot of detailed numbers,\\nso it's better to talk in person.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "ほら、予算表もまとめてきた。\\nこれを見ながら話すのが１番早いだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "See, I put together a budget sheet.\\nGoing over this together is the fastest\\nway, right?",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "千夜",
           "original": "ああ、なるほど。\\n確かに会って話すのが正解みたいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I see.\\nMeeting in person really was the right\\ncall.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "リゼ",
           "original": "じゃあ、さっそくだけど確認してみてくれ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well then, go ahead and take a look.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "千夜",
           "original": "ええと……そうねぇ……。みんな節約しようと\\n考えてるみたい。でも、あまり出し惜しむと\\nパーティーが寂しくなるから――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Let's see... hmm... It looks like\\neveryone's trying to save money. Still,\\nif we cut back too much, it'll feel--",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "千夜",
           "original": "うん、この予算表にある通りで\\n大丈夫じゃないかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, I think going with what's on this\\nbudget sheet will work just fine.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "リゼ",
           "original": "そうか、よかった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Great, glad to hear it.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "千夜",
           "original": "リゼちゃんも大変ね。\\nこうして、みんなの間を\\n取り持たなくちゃいけないんだから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You've got your hands full too,\\nRize-chan, having to coordinate between\\neveryone like this.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "リゼ",
           "original": "いや、千夜たちこそ大変だろう？\\n私なんて楽なものだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, you guys are the ones working hard.\\nMy part's easy compared to yours.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "千夜",
           "original": "そうでもないわよ？\\n私に限って言えば、チノちゃんと\\nおしゃべりする機会が増えて嬉しいくらい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wouldn't say that.\\nPersonally, I'm just happy to have more\\nchances to chat with Chino-chan.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "千夜",
           "original": "ところで、用事は終わっちゃったけど\\n少しくらいはゆっくりしていけるの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "By the way, now that we're done with\\nbusiness, do you have time to relax for\\na little while?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "リゼ",
           "original": "ああ、千夜が大丈夫なら、もう少しくらいはな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sure, if you don't mind, I can stay a\\nbit longer.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "千夜",
           "original": "じゃあ、甘味持ってくるわね。\\n煌めく三宝珠でいいかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then I'll bring out some sweets.\\nHow about the Glittering Gemstone\\nTrifecta?",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "……それ、なんだったっけ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...What was that one again?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "リゼ",
           "original": "と、まあ、そんなわけでさ。\\nまたチノが呆れてしまって、ココアが\\n機嫌を直そうと大騒ぎして大変だったよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And well, that's what happened.\\nChino got exasperated again, and Cocoa\\nmade a huge fuss trying to cheer her up.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "千夜",
           "original": "まあ、ココアちゃんったら。\\n本当に、ラビットハウスさんは\\n毎日が楽しそうねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my, classic Cocoa-chan.\\nEvery day at Rabbit House really does\\nsound so lively.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "リゼ",
           "original": "（……どうしよう。\\n　さっきからたわいもない話ばかりで、\\n　本題を切り出すタイミングがつかめない！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...What do I do?\\nWe've just been making small talk, and\\nI can't find an opening for the topic!)",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "千夜",
           "original": "これなら、クリスマスパーティーも\\nきっと盛り上がりそうねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "At this rate, the Christmas party is\\nsure to be a big hit too.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "あ、ああ、そうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yeah, totally.",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "千夜",
           "original": "うちもね、たまに仲のよさそうなお友達同士が\\nクリスマスのプレゼント交換のお話を\\nしていたりするの。微笑ましいわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We sometimes get close friends in here\\ntalking about Christmas gift exchanges.\\nIt's really heartwarming.",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "リゼ",
           "original": "そ、そうか、プレゼントか！\\n千夜も何か欲しい物があったりするのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "R-Right, presents!\\nIs there anything you want, Chiya?",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "千夜",
           "original": "え？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "リゼ",
           "original": "あ、いや、別に深い意味はないんだ！\\nただ興味があったというか、そんな感じでな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, uh, no deep meaning behind it!\\nI was just curious, you know?",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "千夜",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "千夜",
           "original": "うーん、そうねぇ。\\n欲しいもの……あると言えばあるけれど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, let's see.\\nSomething I want... I guess there is\\none thing.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "リゼ",
           "original": "そうか、あるのか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, there is?!",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "千夜",
           "original": "ええ、最近出たばかりの詩集よ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, a poetry collection that just came\\nout recently.",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "千夜",
           "original": "よく読んでいる作家さんの新作なんだけど、\\n今回は写真集も兼ねていて豪華なの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's a new release by an author I read\\na lot, and this time it doubles as a\\nphoto book, so it's really lavish.",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "リゼ",
           "original": "なるほど、詩集と写真集のセットか。\\nちなみにどんな内容なんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see, a poetry and photo book combo.\\nWhat's in it, by the way?",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "千夜",
           "original": "写真集はね、着物のよさをさらに引き出そう、\\nという内容なの。着こなしのすすめや、かんざしや\\n帯留めといった小物の使いこなしも載っているのよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The photos are all about bringing out\\nthe beauty of kimonos--styling tips and\\nhow to match hairpins and obi clasps.",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "リゼ",
           "original": "（よし、これだけ情報があれば\\n　タイトルを聞かなくても調べられそうだな。\\n　なんとか目的達成――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Nice, with this much info, I can look\\nit up without even asking the title.\\nMission accomplished--)",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "リゼ",
           "original": "ふわぁっ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "*Yawn*...",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "千夜",
           "original": "まあ、大きなあくび。\\nもしかして昨日、夜更かししたのかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "My, what a big yawn.\\nDid you stay up late last night?",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "リゼ",
           "original": "ま、まあ、そんなところだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-Well, something like that.",
+          "status": "machine_translated"
         },
         "45": {
           "speaker": "リゼ",
           "original": "（目的を達成して気が緩んだのか？\\n　いかん、こんなことでは\\n　千夜に勘づかれてしまう！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Did I let my guard down after reaching\\nmy goal? Bad move--Chiya's going to\\ncatch on if I'm not careful!)",
+          "status": "machine_translated"
         },
         "46": {
           "speaker": "千夜",
           "original": "じゃ、玉露を淹れてくるわね。\\n玉露って、実はコーヒーよりも目が覚めるのよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll brew you some gyokuro tea, then.\\nGyokuro actually wakes you up better\\nthan coffee, you know.",
+          "status": "machine_translated"
         },
         "47": {
           "speaker": "リゼ",
           "original": "へえ、そうなのか。\\nだったら、これからのために\\n買っていくのもいいかもしれないな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa, really?\\nIn that case, maybe I should buy some\\nfor the nights ahead.",
+          "status": "machine_translated"
         },
         "48": {
           "speaker": "千夜",
           "original": "あら、眠気覚ましが必要なほど、\\nこれからも夜更かしをする予定があるの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh? Are you planning to stay up late\\nagain, enough that you'll need\\nsomething to keep you awake?",
+          "status": "machine_translated"
         },
         "49": {
           "speaker": "リゼ",
           "original": "ああ、これからしばらく衣装を――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, I'll be working on a costume--",
+          "status": "machine_translated"
         },
         "50": {
           "speaker": "リゼ",
           "original": "（って！？\\n　しまったぁ！　つい口がすべって！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wait!?\\nCrap! That just slipped right out!)",
+          "status": "machine_translated"
         },
         "51": {
           "speaker": "千夜",
           "original": "いしょう？　それって服のこと？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A costume? You mean like clothes?",
+          "status": "machine_translated"
         },
         "52": {
           "speaker": "リゼ",
           "original": "（ま、まずい！\\n　ここはなんとかして誤魔化さないと！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(U-Uh oh!\\nI've got to cover this up somehow!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -327,24 +327,24 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "（ま、まずい！\\n　ここはなんとかして誤魔化さないと！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(U-Uh oh!\\nI've got to cover this up somehow!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "じ、実は最近、よく怖い夢を見るんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A-Actually, I've been having nightmares.",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "意匠に凝っているんだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I meant \"custom\", not \"costume\"!",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "聞き間違いじゃないか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Didn't you just mishear me?",
+          "status": "machine_translated"
         }
       }
     },
@@ -353,20 +353,20 @@
         "0": {
           "speaker": "リゼ",
           "original": "じ、実は最近、よく怖い夢を見るんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A-Actually, I've been having a lot of\\nnightmares lately.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "まあ、怖い夢？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh my, nightmares?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "そのせいで夜中に目が覚めるし、\\n寝直そうとしてもなかなか寝付けなくて、\\nどうにも寝不足気味なんだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "They wake me up in the middle of the\\nnight, and I can't fall back asleep,\\nso I've been pretty sleep-deprived.",
+          "status": "machine_translated"
         }
       }
     },
@@ -375,92 +375,92 @@
         "0": {
           "speaker": "千夜",
           "original": "ねえ、それってどんな夢？\\n目が覚めちゃうくらいの怖い夢なんて、\\nすごく気になるわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, what kind of dreams are they?\\nNightmares scary enough to wake you up\\nsound super intriguing.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "リゼちゃん、ぜひ聞かせて？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come on, Rize-chan, tell me all about\\nthem?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "え？\\nいや、あの……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?\\nWell, uh...",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（千夜は怪談が好きだし、これで話をそらせると\\n　予想した通りになったが――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I figured Chiya loves ghost stories,\\nso this would change the subject just\\nlike I hoped, but--)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "ねえ、どんな怖い夢なの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Come on, what kind of scary dreams?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "（これは、何か話さないと\\n　帰してもらえない流れか！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Is she not going to let me leave\\nunless I tell her something!?)",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "え、ええと……毎回、同じわけじゃないんだが、\\nこの前は、銃撃戦が繰り広げられている中に\\n武器を持たずに放り出される夢を見たな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "U-Um... It's not the same every time,\\nbut the other day I dreamed I was\\ndropped unarmed into a firefight.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "千夜",
           "original": "ああ、なるほど。\\nお化けとかじゃなくて、現実的に怖い夢なのね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, I see.\\nNot ghosts, then--a realistically\\nterrifying kind of dream.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "千夜",
           "original": "他には？\\n毎回同じじゃないってことは\\n色々あるのよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What else?\\nIf it's not the same every time, you\\nmust have plenty of others, right?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "他には……その……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What else... um...",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "あ、ああ！\\nそろそろ行かないと、\\nバイトの時間に遅れてしまうなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "O-Oh!\\nIf I don't head out soon, I'll be late\\nfor my shift!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "すまない、千夜。\\nこの話はまた今度な。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry, Chiya.\\nI'll tell you the rest another time.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "千夜",
           "original": "そう……。\\n残念だけど仕方ないわね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww...\\nThat's a shame, but I understand.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "長居して悪かった。\\nそれじゃ、またな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry for staying so long.\\nSee you later.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "千夜",
           "original": "いいのよ、気にしないで。\\nまたいつでも来てちょうだいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry about it at all.\\nCome back anytime, okay?",
+          "status": "machine_translated"
         }
       }
     },
@@ -469,32 +469,32 @@
         "0": {
           "speaker": "リゼ",
           "original": "意匠に凝っているんだ！\\n服ではなくて、趣向の方だな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I meant \"custom\", not \"costume\"!\\nCustom staging, not clothes!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "え？　どういうことかしら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? What do you mean?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "ほら、私が演劇部の助っ人をしたことは\\n覚えているだろう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You remember how I helped out the\\ndrama club before, right?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "今回は、その……\\n直接の出演でなく、\\n演出面のアイディアを求められたんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This time, uh... instead of acting,\\nthey asked me for ideas on the staging\\nand direction.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "それで色々と考えて、\\nつい夜更かしをしてしまってなぁ。\\nあ、あはははは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So I've been staying up late thinking\\nup custom concepts for them.\\nA-Ahahahaha...",
+          "status": "machine_translated"
         }
       }
     },
@@ -503,14 +503,14 @@
         "0": {
           "speaker": "千夜",
           "original": "そうだったの。\\n大変ねぇ、リゼちゃんも。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, is that what it was?\\nYou really have it rough too,\\nRize-chan.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（よしっ！\\n　どうにか誤魔化せたみたいだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Yes!\\nLooks like I managed to talk my way\\nout of that one.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -519,44 +519,44 @@
         "0": {
           "speaker": "リゼ",
           "original": "聞き間違いじゃないか？\\n私は衣装なんて言ってないぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Didn't you just mishear me?\\nI didn't say anything about a costume!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "そうかしら？\\nはっきり、衣装って聞こえたのだけど。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Really?\\nI could\\'ve sworn I clearly heard you\\nsay \"costume.\"",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "そんなことを言った覚えはない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I don't remember saying anything like\\nthat.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "千夜",
           "original": "うーん……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm...",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "千夜",
           "original": "そうね、きっと私の聞き間違いだわ。\\nごめんなさい、変なことを言って。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're right, I must have misheard you.\\nSorry for saying something so strange.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "い、いや、気にするな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-No, don't worry about it.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（……これは、誤魔化せてないな。\\n　だが、千夜がこう言ってくれてるし\\n　好意に甘えさせてもらおう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Yeah, I definitely didn't fool her.\\nStill, since she's playing along, I'll\\ngratefully take the out.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -565,20 +565,20 @@
         "0": {
           "speaker": "リゼ",
           "original": "じゃあ、そろそろバイトに行くよ。\\n長居して悪かったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, I'd better head to my shift.\\nSorry for staying so long.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "いいのよ、気にしないで。\\nまたゆっくりしたくなったら、\\nいつでも来てちょうだいね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Don't worry about it.\\nCome by anytime you want to relax,\\nokay?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "ああ、それじゃ、またな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah. See you later.",
+          "status": "machine_translated"
         }
       }
     },
@@ -587,14 +587,14 @@
         "0": {
           "speaker": "千夜",
           "original": "……リゼちゃん、もしかして。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Rize-chan, could it be...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "ううん、言うのはヤボよね。\\nふふふっ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, it'd be rude to spoil it.\\nHehehe!",
+          "status": "machine_translated"
         }
       }
     }

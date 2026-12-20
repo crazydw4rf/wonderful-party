@@ -6,50 +6,50 @@
         "0": {
           "speaker": null,
           "original": "てすと",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Test",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": null,
           "original": "好感度アップ 小",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Affection Up (Small)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": null,
           "original": "好感度アップ 大",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Affection Up (Large)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": null,
           "original": "友情度アップ 小",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Friendship Up (Small)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": null,
           "original": "友情度アップ 大",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Friendship Up (Large)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": null,
           "original": "ティッピーテスト",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Tippy Test",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": null,
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": null,
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         }
       }
     },
@@ -57,39 +57,39 @@
       "select_prompt": {
         "speaker": null,
         "original": "喫茶店イベント",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Cafe Event",
+        "status": "machine_translated"
       },
       "choices": {
         "choice_0": {
           "original": "Ａ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank A",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "Ｂ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank B",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "Ｃ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank C",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "Ｄ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank D",
+          "status": "machine_translated"
         },
         "choice_4": {
           "original": "Ｅ判定",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rank E",
+          "status": "machine_translated"
         },
         "choice_5": {
           "original": "ゲームオーバー",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Game Over",
+          "status": "machine_translated"
         }
       }
     },
@@ -98,8 +98,8 @@
         "0": {
           "speaker": null,
           "original": "チラシ選択",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Flyer Select",
+          "status": "machine_translated"
         }
       }
     },
@@ -107,29 +107,29 @@
       "select_prompt": {
         "speaker": null,
         "original": "チラシ配りイベント\\nキャラ選択",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Flyer Handout Event\\nCharacter Select",
+        "status": "machine_translated"
       },
       "choices": {
         "choice_0": {
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     },
@@ -137,53 +137,53 @@
       "choices": {
         "choice_0": {
           "original": "学校制服",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "School Uniform",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "ラビットハウス",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rabbit House",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "甘兎庵",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ama Usa An",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Lapin",
+          "status": "machine_translated"
         },
         "choice_4": {
           "original": "軍服",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Military Uniform",
+          "status": "machine_translated"
         },
         "choice_5": {
           "original": "サンタ風",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Santa Style",
+          "status": "machine_translated"
         },
         "choice_6": {
           "original": "ハロウィン風",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Halloween Style",
+          "status": "machine_translated"
         },
         "choice_7": {
           "original": "怪盗ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Phantom Thief Lapin",
+          "status": "machine_translated"
         },
         "choice_8": {
           "original": "バニー",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bunny",
+          "status": "machine_translated"
         },
         "choice_9": {
           "original": "バレンタイン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Valentine",
+          "status": "machine_translated"
         }
       }
     },
@@ -192,8 +192,8 @@
         "0": {
           "speaker": null,
           "original": "移動テスト",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Movement Test",
+          "status": "machine_translated"
         }
       }
     },
@@ -201,33 +201,33 @@
       "choices": {
         "choice_0": {
           "original": "ラビットハウス",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rabbit House",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "甘兎庵",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ama Usa An",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "フルール・ド・ラパン",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Fleur de Lapin",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "自然公園",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nature Park",
+          "status": "machine_translated"
         },
         "choice_4": {
           "original": "街角",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Street Corner",
+          "status": "machine_translated"
         },
         "choice_5": {
           "original": "市場",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Market",
+          "status": "machine_translated"
         }
       }
     },
@@ -236,8 +236,8 @@
         "0": {
           "speaker": null,
           "original": "パジャマパーティ選択",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Pajama Party Select",
+          "status": "machine_translated"
         }
       }
     },
@@ -245,23 +245,23 @@
       "choices": {
         "choice_0": {
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     },
@@ -270,8 +270,8 @@
         "0": {
           "speaker": null,
           "original": "訪問イベント",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Visit Event",
+          "status": "machine_translated"
         }
       }
     },
@@ -279,29 +279,29 @@
       "select_prompt": {
         "speaker": null,
         "original": "チラシ配りイベント\\nキャラ選択",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Flyer Handout Event\\nCharacter Select",
+        "status": "machine_translated"
       },
       "choices": {
         "choice_0": {
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "choice_1": {
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         },
         "choice_2": {
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         },
         "choice_3": {
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     },
@@ -310,8 +310,8 @@
         "0": {
           "speaker": null,
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         }
       }
     },
@@ -320,8 +320,8 @@
         "0": {
           "speaker": null,
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         }
       }
     },
@@ -330,8 +330,8 @@
         "0": {
           "speaker": null,
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         }
       }
     },
@@ -340,8 +340,8 @@
         "0": {
           "speaker": null,
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     },
@@ -350,8 +350,8 @@
         "0": {
           "speaker": null,
           "original": "マヤメグ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Maya & Megu",
+          "status": "machine_translated"
         }
       }
     },
@@ -360,8 +360,8 @@
         "0": {
           "speaker": null,
           "original": "青山",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aoyama",
+          "status": "machine_translated"
         }
       }
     },
@@ -370,8 +370,8 @@
         "0": {
           "speaker": null,
           "original": "起きないよ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Won't trigger",
+          "status": "machine_translated"
         }
       }
     },
@@ -380,8 +380,8 @@
         "0": {
           "speaker": null,
           "original": "知名度計算テスト",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Popularity Calc Test",
+          "status": "machine_translated"
         }
       }
     },
@@ -390,8 +390,8 @@
         "0": {
           "speaker": null,
           "original": "ここで変数をいじってテスト\\nｆｒｉｅｎｄ\\n閾値は２００",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Edit variable here to test\\nfriend\\nThreshold is 200",
+          "status": "machine_translated"
         }
       }
     },
@@ -400,14 +400,14 @@
         "0": {
           "speaker": null,
           "original": "ラビットハウス内 Ｘｍａｓ夜明屋内",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Inside Rabbit House (Xmas Dawn Indoor)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは、木組みの家と石畳の街。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This is a town of half-timbered houses\\nand cobblestone streets.",
+          "status": "machine_translated"
         }
       }
     },
@@ -415,29 +415,29 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "（あとは、みんなに役割を割り振るだけだが……\\n　誰に何を任せるのがいいだろう？）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Now I just need to assign everyone's roles...\\nWho should I put in charge of what?)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "ココアは……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "For Cocoa...",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "チノはこれだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino gets this one.",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "千夜にはこれをお願いしよう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll ask Chiya to handle this.",
+          "status": "machine_translated"
         },
         "*sel_0104": {
           "original": "これはシャロが適任だな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo is the right fit for this.",
+          "status": "machine_translated"
         }
       }
     },
@@ -446,14 +446,14 @@
         "0": {
           "speaker": "ココア",
           "original": "表情を指定しないと口パクしない説",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theory: no lip-sync without setting expression",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは口パクするかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Will lip-sync work here?",
+          "status": "machine_translated"
         }
       }
     },
@@ -462,14 +462,14 @@
         "0": {
           "speaker": "ココア",
           "original": "表情を指定しないと口パクしない説",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theory: no lip-sync without setting expression",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは口パクするかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Will lip-sync work here?",
+          "status": "machine_translated"
         }
       }
     },
@@ -478,14 +478,14 @@
         "0": {
           "speaker": "ココア",
           "original": "表情を指定しないと口パクしない説",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theory: no lip-sync without setting expression",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは口パクするかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Will lip-sync work here?",
+          "status": "machine_translated"
         }
       }
     },
@@ -494,14 +494,14 @@
         "0": {
           "speaker": "ココア",
           "original": "表情を指定しないと口パクしない説",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theory: no lip-sync without setting expression",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは口パクするかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Will lip-sync work here?",
+          "status": "machine_translated"
         }
       }
     },
@@ -510,8 +510,8 @@
         "0": {
           "speaker": "ココア",
           "original": "そして、選択肢合流前に表情を指定してみると\\n口パクするか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "And if we set an expression before the\\nchoice merge, does lip-sync work?",
+          "status": "machine_translated"
         }
       }
     },
@@ -520,62 +520,62 @@
         "0": {
           "speaker": null,
           "original": "バスト",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Bust",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": null,
           "original": "アップ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Close-up",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": null,
           "original": "ニー",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Knee",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": null,
           "original": "ウエスト",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Waist",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": null,
           "original": "チノ びょんびょん",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino Bounce",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": null,
           "original": "Ｂポーズ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Pose B",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": null,
           "original": "同時にポーズ変え",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Simultaneous Pose Change",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": null,
           "original": "けしてみる",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Try Hiding",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": null,
           "original": "リンク解除",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Unlink",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": null,
           "original": "チノ登場",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino Enters",
+          "status": "machine_translated"
         }
       }
     },
@@ -584,8 +584,8 @@
         "0": {
           "speaker": null,
           "original": "まつ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait?",
+          "status": "machine_translated"
         }
       }
     },
@@ -594,32 +594,32 @@
         "0": {
           "speaker": null,
           "original": "ラビットハウス内 Ｘｍａｓ夜明屋内",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Inside Rabbit House (Xmas Dawn Indoor)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "ここは、木組みの家と石畳の街。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "This is a town of half-timbered houses\\nand cobblestone streets.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "表情を指定しないと口パクしない説",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theory: no lip-sync without setting expression",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "ここは口パクするかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Will lip-sync work here?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "２つまえのセリフにバックログジャンプしてみよう！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Try backlog-jumping to 2 lines ago!",
+          "status": "machine_translated"
         }
       }
     },
@@ -628,20 +628,20 @@
         "0": {
           "speaker": "ココア",
           "original": "１２３４５６７８９０１２３４５６７８９０１２３４\\n１２３４５６７８９０１２３４５６７８９０１２３４\\n１２３４５６７８９０１２３４５６７８９０１２３４",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "123456789012345678901234\\n123456789012345678901234\\n123456789012345678901234",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "千夜",
           "original": "一２３４５６７８９０１２３４５６７８９０１２３４\\n一２３４５６７８９０１２３４５６７８９０１２３４\\n一２３４５６７８９０１２３４５６７８９０１２３４",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "123456789012345678901234\\n123456789012345678901234\\n123456789012345678901234",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "タカヒロ",
           "original": "１２３４５６７８９０１２３４５６７８９０１２３４\\n１２３４５６７８９０１２３４５６７８９０１２３４\\n１２３４５６７８９０１２３４５６７８９０１２３４",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "123456789012345678901234\\n123456789012345678901234\\n123456789012345678901234",
+          "status": "machine_translated"
         }
       }
     }

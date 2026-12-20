@@ -5,29 +5,29 @@
       "select_prompt": {
         "speaker": null,
         "original": "パジャマパーティー\\nキャラ選択",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "Pajama Party\\nCharacter Select",
+        "status": "machine_translated"
       },
       "choices": {
         "*pajama_chara_chino": {
           "original": "チノ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino",
+          "status": "machine_translated"
         },
         "*pajama_chara_chiya": {
           "original": "千夜",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chiya",
+          "status": "machine_translated"
         },
         "*pajama_chara_rize": {
           "original": "リゼ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize",
+          "status": "machine_translated"
         },
         "*pajama_chara_syaro": {
           "original": "シャロ",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sharo",
+          "status": "machine_translated"
         }
       }
     }

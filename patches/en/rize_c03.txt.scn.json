@@ -6,194 +6,194 @@
         "0": {
           "speaker": "リゼ",
           "original": "よーし！\\n今日もはりきって働くぞ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All right!\\nTime to give work my all today too!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア＆チノ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "ん？　どうした、２人とも？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? What's with you two?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "ココア",
           "original": "う、ううん！\\nなんでもないよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-Nothing!\\nIt's nothing at all!",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "チノ",
           "original": "少し気が抜けていただけです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I was just a little caught off guard.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "そうか。\\n今のうちに気持ちを切り替えておけよ？\\nきっと今日も忙しくなるからな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see.\\nBetter get your heads in the game now.\\nToday's bound to be another busy one.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "う、うん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yeah.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "リゼさん、妙に機嫌がいいですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-san seems to be in an unusually good\\nmood today.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "そうだね。\\n最近、元気ない感じだったのに。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah. Even though she looked kind of down\\nlately.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "でも、元気になってくれてよかったね。\\nやっぱり明るい笑顔が１番だもん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still, I'm glad she's feeling better!\\nA bright smile is always the best.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "（ふっふっふ！\\n　今日の私は、昨日までとは一味違うぞ？\\n　何しろ極秘任務中なんだからな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Heh heh heh!\\nI'm a whole new woman compared to\\nyesterday! I'm on a top-secret mission!)",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "（みんなの笑顔のために、\\n　この任務、必ず成功させなければ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(For the sake of everyone's smiles,\\nthis mission cannot fail!)",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "ココア",
           "original": "いらっしゃいませ！\\n２名様ですね、こちらのお席にどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Welcome!\\nTable for two? Right this way, please!",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "（おっと。\\n　任務も大事だが、仕事もきちんとしないと）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Whoa.\\nThe mission is important, sure, but I\\nstill have to do my job properly.)",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "ココア",
           "original": "チノちゃん、オーダーだよ。\\nオリジナルブレンドとケーキを２つずつ、\\nお願いしまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan, order up!\\nTwo Original Blends and two slices of\\ncake, please!",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "リゼ",
           "original": "じゃあ、ケーキはこっちでやるよ。\\nチノはコーヒーを頼む。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'll handle the cakes over here.\\nChino, you take care of the coffee.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "はい、お願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Understood. Thank you.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "リゼ",
           "original": "（今はまだタイミングが悪いな。\\n　さりげなく話題を振って、\\n　欲しい物を聞き出すんだ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Now's not the right time yet.\\nI need to bring up the topic naturally\\nand find out what they want!)",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "リゼ",
           "original": "ありがとうございました。\\nまたのお越しをお待ちしています。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much!\\nWe hope to see you again soon.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "リゼ",
           "original": "（ふう！\\n　今日も、思った以上にお客が来るな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Phew!\\nWe're getting even more customers today\\nthan I expected.)",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "女性客Ａ",
           "original": "すみませーん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me!",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "はい、注文ですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, right away! Ready to order?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "リゼ",
           "original": "チノ、オーダーだ。\\nアイスコーヒーを１つ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino, order up.\\nOne iced coffee.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "チノ",
           "original": "アイスコーヒーですね。\\nわかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "One iced coffee.\\nGot it.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "ココア",
           "original": "今日は混んでるね。\\n昨日、チラシを配ったおかげかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We're really packed today!\\nMaybe it's thanks to those flyers I\\nhanded out yesterday?",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "リゼ",
           "original": "そうだな、昨日のチラシは\\nクリスマス限定メニューのお知らせだったが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, yesterday's flyers were for the\\nspecial Christmas menu, so--",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "リゼ",
           "original": "それでラビットハウスに興味を持って、\\n下見に来てくれたのかもしれない。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Maybe people got curious about Rabbit\\nHouse and came to scope the place out.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "ココア",
           "original": "うん、きっとそうだね！\\nこれは当日も大忙しになりそうだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, I bet that's it!\\nLooks like Christmas Day is going to be\\nsuper busy too!",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "女性客Ｂ",
           "original": "すみません、お会計をお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse me, could I get the check?",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "ココア",
           "original": "あ、はーい！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, coming right up!",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "リゼ",
           "original": "（うーん……。\\n　今みたいなちょっとした話はできても、\\n　欲しい物の話題にまでは持っていけないな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Hmm...\\nWe can chat a little like that, sure, but\\nI can't steer it toward what they want.)",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "リゼ",
           "original": "（脈略なく話を振ったら怪しまれてしまうし……\\n　さて、どうしたものだろう？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(If I bring it up out of nowhere, they'll\\ndefinitely get suspicious...\\nNow what do I do?)",
+          "status": "machine_translated"
         }
       }
     }

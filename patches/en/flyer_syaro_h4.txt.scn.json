@@ -34,20 +34,20 @@
         "0": {
           "speaker": "シャロ",
           "original": "フルール・ド・ラパンでーす！\\nよろしくお願いしまーす！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Fleur de Lapin, right this way!\\nWe hope to see you soon!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "シャロ",
           "original": "ハーブティーのお店でーす。\\nおすすめのハーブをご案内しますので、\\nお気軽にどうぞ―！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We specialize in herbal tea!\\nWe'll gladly recommend the perfect blend,\\nso feel free to drop on by!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "シャロ",
           "original": "心も体も癒すお店でーす！\\nよろしくお願いしまーす！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A shop to soothe both body and soul!\\nThank you very much!",
+          "status": "machine_translated"
         }
       }
     }

@@ -6,218 +6,218 @@
         "0": {
           "speaker": "リゼ",
           "original": "ありがとうございました。\\nまたのお越しをお待ちしています。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nWe look forward to seeing you again.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（はあ、今日もお客が多いな。\\n　チラシ配り、思った以上に効果があったのか）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Phew, another packed day.\\nGuess handing out those flyers worked\\nbetter than we expected.)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "チノちゃん、オーダー！\\nカフェラテ２つ、お願いしまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan, order up!\\nTwo cafe lattes, please!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "チノ",
           "original": "……あ！\\nあ、えっと、すみません。\\nもう１度お願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh!\\nUm, I'm sorry.\\nCould you repeat that, please?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "カフェラテ２つだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Two cafe lattes.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "はい、わかりました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right away.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "チノがオーダーを聞き逃すなんて珍しいな。\\n忙しくて疲れたのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's not like you to miss an order, Chino.\\nAre you tired from the rush?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "チノ",
           "original": "いえ、ちょうどメールが来て、\\nそちらに気を取られてしまいました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, I just got a message and got\\na little distracted by it.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "仕事中にすみません。\\n千夜さんと、パーティーのことで\\nやり取りをしていまして。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry for checking it during work.\\nChiya-san and I were messaging\\nabout the party.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "ああ、そうなのか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ah, I see.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "チノ",
           "original": "はい、お互いの料理のレパートリーを出し合って、\\n作るものを決めたりしているんです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes. We've been comparing our cooking\\nrepertoires to decide what to make.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア",
           "original": "チノちゃんね、電話で打ち合わせをしながら\\nノートに色々書き出したりしてて、\\nとっても熱心なんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan's been super into it!\\nShe's been taking tons of notes while\\ntalking it over on the phone.",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "別に、熱心というほどでは……\\n材料の共通化などの工夫で、できる限り\\n節約していこうとしているだけです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I wouldn't say I'm that into it...\\nI'm just trying to save money by sharing\\ningredients across dishes where we can.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "へえ、充分すごいじゃないか。\\nやっぱり料理はチノと千夜に任せて正解だったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, that's plenty impressive.\\nPutting you and Chiya in charge of\\nthe food was definitely the right call.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "ココア",
           "original": "でしょ～？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I know, right?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "だから、どうしてココアさんが自慢げなんですか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Again, why are you acting so proud,\\nCocoa-san?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "それで？\\nそうやって自慢げにしているココアは、\\nパーティーの準備を始めているのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So? While you're busy acting proud,\\nhave you actually started prepping for\\nthe party, Cocoa?",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "もちろんだよ。\\nどんなクリスマスケーキがいいか、\\nみんなにリサーチしてるんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Of course I have! I've been polling\\neveryone on what kind of Christmas cake\\nthey want.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "ココア",
           "original": "最初はね、自分で作ってみようかとも\\n思ったんだけど、もし失敗しちゃったら\\n大変だし……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "At first I thought about baking one\\nmyself, but it'd be a disaster if\\nI messed it up...",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "せっかくのクリスマスにケーキなしなんて、\\n考えられないでしょ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I mean, you can't have Christmas\\nwithout cake, right?",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "まあ、そうだな。\\nクリスマスの料理と言えば、\\nターキーとケーキって感じだもんな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "True enough. When you think Christmas\\ndinner, it's all about turkey and cake.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "ココア",
           "original": "うん、だから、みんなに\\nどんなクリスマスケーキがいいか聞いて、\\n条件に合うものを探すことにしたんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep! So I decided to ask everyone what\\nthey want and find a cake that checks\\nall the boxes.",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "ということで！\\nリゼちゃんはどんなケーキがいい？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Which means...\\nWhat kind of cake do you want, Rize-chan?",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "リゼ",
           "original": "うーん、急に聞かれてもなぁ。\\nちなみに、他のみんなは\\nどんなケーキがいいって言ってるんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, hard to say on the spot.\\nWhat did everyone else vote for?",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "ココア",
           "original": "今のところはね、\\nオーソドックスなイチゴのケーキかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So far, classic strawberry shortcake\\nis in the lead.",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "ココア",
           "original": "でも、ブッシュ・ド・ノエルも捨てがたいし、\\n意外とクリスマスプディングもいいかもって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Though a Buche de Noel is tempting too,\\nand someone said Christmas pudding\\nmight be nice.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "リゼ",
           "original": "なるほど。\\nまあ、その中なら私もイチゴのケーキかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see. Well, out of those,\\nI'd go with strawberry shortcake too.",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "ココア",
           "original": "ふむふむ。\\nリゼちゃんはイチゴのケーキに１票、と。\\nこの調子だと、これで決まりかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Uh-huh, got it. One vote for strawberry\\nshortcake from Rize-chan. At this rate,\\nthat's probably the winner.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "ココア",
           "original": "ということは、お店はあそこがいいかな？\\nあ、でも、あっちも……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case, maybe that shop would\\nbe best? Oh, or maybe the other one...",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "（うんうん、みんな順調に\\n　準備を進めてるみたいだな。\\n　ますます当日が楽しみになってきた――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Looks like everyone's making great\\nprogress with their preparations.\\nI'm getting more excited by the day--)",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "リゼ",
           "original": "（……ん？　待てよ？\\n　何かおかしくないか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Wait. Hold on.\\nIsn't something off here?)",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "リゼ",
           "original": "（ケーキはココアで料理はチノと千夜、\\n　飲み物はシャロ、飾り付けはみんなで用意）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Cocoa's on cake, Chino and Chiya have\\nfood, Sharo's on drinks, and we're all\\nhandling decorations together.)",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "リゼ",
           "original": "（場所はラビットハウスを提供してもらえるし、\\n　費用についてはみんなで分担）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Rabbit House is providing the venue,\\nand we're splitting the costs.)",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "リゼ",
           "original": "（……私は？\\n　私は当日まで、何をすればいいんだ？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...What about me?\\nWhat am I supposed to do until\\nthe day of the party?)",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "リゼ",
           "original": "（ど、どうして今まで気づかなかったんだ！？\\n　私のやるべき作業がないじゃないかっ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(H-How did I not notice until now!?\\nI don't have a single task assigned\\nto me!)",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "リゼ",
           "original": "（私に何かできることは――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Isn't there something I can do--)",
+          "status": "machine_translated"
         }
       }
     },
@@ -225,24 +225,24 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "（私に何かできることは――）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(Isn't there something I can do--)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "そうだ、会場の警備役だ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's it--venue security!",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "味見役というのはどうだろう？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How about official taste tester?",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "演奏役なんてどうだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "What about live music?",
+          "status": "machine_translated"
         }
       }
     },
@@ -251,8 +251,8 @@
         "0": {
           "speaker": "リゼ",
           "original": "（そうだ、会場の警備役だ！\\n　私にぴったりじゃないか！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That's it--venue security!\\nThat role is practically made for me!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -261,14 +261,14 @@
         "0": {
           "speaker": "リゼ",
           "original": "（どんな悪漢が乱入してきても、\\n　私が華麗に撃退してみせるぞ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(No matter what ruffians try to crash\\nthe party, I'll fend them off in style!)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（って、そんな事態が起こるわけないだろう！\\n　落ち着け、落ち着くんだ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wait, why on earth would that happen!?\\nCalm down, get a grip!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -277,14 +277,14 @@
         "0": {
           "speaker": "リゼ",
           "original": "（味見役というのはどうだろう？\\n　ケーキも料理も飲み物も、\\n　私の舌で吟味して……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(How about official taste tester?\\nI'll carefully sample the cake, food,\\nand drinks with my own palate...)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（って、私は何様のつもりだ！？\\n　そもそも、そんな役は必要ないじゃないか！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wait, who do I think I am!?\\nWe don't even need a role like that!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -293,8 +293,8 @@
         "0": {
           "speaker": "リゼ",
           "original": "（演奏役なんてどうだ？\\n　クリスマスに合わせたムードのある曲を\\n　演奏するんだ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(What about live music?\\nI could play some classy tunes\\nto set the Christmas mood.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -303,14 +303,14 @@
         "0": {
           "speaker": "リゼ",
           "original": "（なんなら、演劇部の助っ人で鍛えた\\n　この喉を使って、歌ってもいい！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Heck, I could even sing using these\\nvocal cords I trained helping out\\nthe drama club!)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（……いや、よく考えてみたら\\n　そんなのＣＤで事足りるし、\\n　結局、当日まで出番がないじゃないか～！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...No, come to think of it, a CD\\nwould do just fine, and I'd still have\\nnothing to do until the party!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -319,254 +319,254 @@
         "0": {
           "speaker": "リゼ",
           "original": "（なんてことだ……。\\n　みんなに役割を分担することに気を取られて、\\n　自分のことをすっかり忘れていた）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(What a blunder...\\nI was so focused on dividing up tasks\\nthat I completely forgot about myself.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（これじゃ、準備をみんなに\\n　押しつけただけじゃないか！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(At this rate, I've just dumped all\\nthe prep work on everyone else!)",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "リゼちゃーん？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-chaaan?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "うわっ！？　な、なんだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whoa!? W-What is it?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "急に黙り込んじゃって、どうしたの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You went dead silent all of a sudden.\\nIs something wrong?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "いや、その……\\n重大な問題に気づいてしまったんだ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, uh...\\nI just realized we have a serious problem.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "重大な問題！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A serious problem!?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "その、クリスマスパーティーの\\n準備に関してなんだが……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's about our preparations\\nfor the Christmas party...",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "チノ",
           "original": "準備にですか？\\n落ち度があったようには思えませんが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The preparations?\\nI don't think we overlooked anything.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "いや、その、みんなに役割を分担するのに\\n気を取られて――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, well, I got so caught up in\\nassigning everyone their roles--",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "私自身が、何も役割を受け持っていないことに、\\n今更、気づいたんだ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I just now realized I didn't assign\\nmyself anything to do...",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア＆チノ",
           "original": "え？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "ココア",
           "original": "な～んだぁ！\\nリゼちゃんてば、大げさだなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, is that all?!\\nYou're making a mountain out of a\\nmolehill, Rize-chan!",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "いや、大げさじゃないだろう。\\n自分から仕切り役を買って出ておいて、\\n準備をみんなに押し付けるなんて最悪じゃないか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No, it's a big deal! Volunteering to\\norganize everything and then dumping\\nthe work on everyone is awful.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "ココア",
           "original": "押し付けられたなんて思ってないよ？\\nねえ、チノちゃん？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We don't feel like you dumped anything\\non us, right, Chino-chan?",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "チノ",
           "original": "はい。\\nむしろ、テキパキと指示してもらえて\\nとても助かっています。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Not at all. In fact, your crisp\\ndirections have been a huge help.",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "しかし……私だけ何もしていないんだぞ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Still... I'm the only one not doing\\nanything, you know?",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "ココア",
           "original": "リゼちゃんは、みんなに指示を出してるよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "You're giving everyone directions, right?",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "リゼ",
           "original": "え？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "ココア",
           "original": "指揮官として、みんなに指示を出す！\\nそれがリゼちゃんの仕事ってことで\\nいいんじゃないかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Giving everyone orders as our Commander!\\nIsn't that a great job for you, Rize-chan?",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "私が……指揮官？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Me... the Commander?",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "ココア",
           "original": "私、映画とかで見たことあるけど――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I've seen it in movies before--",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "指揮官は、みんなが行動しやすいように\\n指示を出すのがお仕事で、\\n自分が行動する必要はないんだって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "A commander's job is to give orders so\\neveryone can move smoothly. They don't\\nhave to run around themselves.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "ココア",
           "original": "だからね、リゼちゃんはどっしり構えて、\\n私たちを見守ってくれたらオッケーだよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So you can just sit back with confidence\\nand watch over us, Rize-chan!",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "ココアさん、意外と真面目に\\n物事を考えたりもできるんですね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san, you can actually think\\npretty seriously about things sometimes.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "ココア",
           "original": "わ、私はいつも真面目に考えてるよー！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "H-Hey, I'm always thinking seriously!",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "チノ",
           "original": "リゼさん。\\n私もココアさんと同じ意見です。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Rize-san, I feel the same way\\nas Cocoa-san.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "チノ",
           "original": "リゼさんのおかげで、パーティーの準備が\\nスムーズに進んでいるんです。\\n何もしていないなんて言わないでください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The party prep is going so smoothly\\nthanks to you. Please don't say you're\\nnot doing anything.",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "チノ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino...",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "ココア",
           "original": "千夜ちゃんとシャロちゃんも、\\nきっと同じように思ってるよ。\\nだから、そんなに気にすることないって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sure Chiya-chan and Sharo-chan feel\\nthe exact same way. So don't worry\\nabout it!",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "ココア",
           "original": "むしろ、これからも\\nばりばり私たちに指示を出してね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In fact, keep those orders coming\\nloud and clear!",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "リゼ",
           "original": "あ、ああ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-Yeah.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "チノ",
           "original": "……あ。\\nココアさん、あちらのお客さんが\\nお帰りみたいです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh. Cocoa-san, it looks like that\\ntable over there is ready to pay.",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "ココア",
           "original": "はーい、レジに行ってきまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Okay, heading to the register!",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "リゼ",
           "original": "なら私は、テーブルを片付けてくるよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then I'll go clear the table.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "チノ",
           "original": "よろしくお願いします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you.",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "リゼ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "リゼ",
           "original": "（指揮官、か。\\n　普段なら、調子に乗ってあれこれ指示を\\n　飛ばしていたかもしれないが、今回はな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Commander, huh. Normally I might've\\ngotten carried away barking orders,\\nbut this time is different.)",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "リゼ",
           "original": "（２人はああ言ってくれたが、\\n　私だけ何もしていないことに変わりはない）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(They were nice enough to say that,\\nbut it doesn't change the fact that\\nI'm the only one doing nothing.)",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "リゼ",
           "original": "（このままのうのうと\\n　指揮官役に収まるというのも気が引ける）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I'd feel awful just kicking back\\nand coasting as the 'Commander.')",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "リゼ",
           "original": "（今からでも、私にできることを考えないと……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Even if it's late, I need to figure out\\nsomething I can do...)",
+          "status": "machine_translated"
         }
       }
     }

@@ -6,272 +6,272 @@
         "0": {
           "speaker": "ココア",
           "original": "みんな、お待たせ。\\nごめんね、お風呂が気持ちよくて\\nついゆっくりしちゃった。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Sorry to keep you all waiting! The bath\\nfelt so nice I ended up soaking a little\\ntoo long.",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "ココアさん。\\nみんなが泊まりに来ているんですから、\\n少しは気を遣ってください。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Cocoa-san, we have guests staying over.\\nPlease be a little more considerate.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "千夜",
           "original": "いいのよ。\\nお風呂ではゆっくりしたくなるものね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It's quite alright.\\nIt's only natural to want a nice long\\nsoak in the bath.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "千夜",
           "original": "さあ、ココアちゃん。\\nこれをどうぞ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Here you go, Cocoa-chan.\\nHave some of this.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "え？　ホットミルク？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Hot milk?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "チノ",
           "original": "……ココアさんが遅いから、\\nぬるくなってしまいましたが。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Though it's gotten lukewarm because\\nyou took so long, Cocoa-san.",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "千夜",
           "original": "チノちゃんがみんなに淹れてきてくれたのよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Chino-chan made some for all of us.",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "シャロ",
           "original": "ココアが遅いから、せっかく温めたのに\\n冷めちゃうって気にしてたの。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "She was worried it'd go cold after she\\nwarmed it up, since you were taking\\nforever, Cocoa.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "そうだったんだ……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, really...?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "チノ",
           "original": "こ、ココアさんはついでです。\\n私は、家主として\\n千夜さんたちをもてなしただけですから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-You were just an extra, Cocoa-san!\\nI was only being a proper host to\\nChiya-san and the others.",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ココア",
           "original": "でもありがと、チノちゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thanks anyway, Chino-chan.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "チノ",
           "original": "は、はい……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-You're welcome...",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "さてと、みんな風呂に入って\\nすっきりしたところで、\\n本来の目的を果たすとするか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Now then, since everyone's bathed and\\nrefreshed, let's get down to our actual\\nobjective.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "この前、メールで送ったのと同じ内容を\\nプリントアウトしてきたから、改めて見てくれ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I printed out the same plan I emailed\\nearlier, so take another look.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "リゼ",
           "original": "場所や時間、各自の役割分担、\\n他にも問題があるようなら言ってほしい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Time, venue, role assignments--let me\\nknow if you see any issues with anything.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "うーん、大丈夫じゃないかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm, looks totally fine to me!",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "チノ",
           "original": "はい、特に問題はないように思います。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yes, I don't see any problems at all.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "千夜",
           "original": "そうねぇ、役割分担も\\nそれぞれに合っていると思うわ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Indeed. I think everyone's role suits\\nthem perfectly.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "シャロ",
           "original": "私も、リゼ先輩の案のままでいいと思います。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I think Rize-senpai's plan is great just\\nas it is.",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "リゼ",
           "original": "わかった。\\nみんな、ありがとう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Got it.\\nThanks, everyone.",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "リゼ",
           "original": "そうなると……\\n他に決めなくちゃいけないのは、\\nパーティーに使う予算をどうするかだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case... the only other thing we\\nneed to decide is how to handle the\\nparty budget.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "みんなで出し合うとして、\\nどれくらいの額に収めるかだが――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Assuming we all pitch in, how much\\nshould we aim to keep it under--",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "チノ",
           "original": "あの、そのことなのですが。\\n父が少し負担していいと言っていました。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Um, about that.\\nFather said he'd like to chip in a bit.",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "リゼ",
           "original": "え！？\\nいや、しかし、ただでさえ\\n店を貸してもらうのに……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?\\nNo, wait, you're already letting us use\\nthe cafe...",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "チノ",
           "original": "これは、リゼさんやココアさんが\\n普段からちゃんと働いてくれていることへの\\nボーナスみたいなもので――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "He said it's like a bonus for how hard\\nyou and Cocoa-san work every day--",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "チノ",
           "original": "だから遠慮しないでほしい、だそうです。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So he doesn't want you to hold back.",
+          "status": "machine_translated"
         },
         "26": {
           "speaker": "リゼ",
           "original": "うーん……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hmm...",
+          "status": "machine_translated"
         },
         "27": {
           "speaker": "リゼ",
           "original": "わかった。\\nなら、ありがたく厚意を受け取らせてもらうよ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright.\\nThen we'll gratefully accept his\\ngenerosity.",
+          "status": "machine_translated"
         },
         "28": {
           "speaker": "ココア",
           "original": "さすが、チノちゃんのお父さんだね。\\nさりげない気遣いがダンディで格好いいな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's Chino-chan's dad for you!\\nThat subtle thoughtfulness is so dandy\\nand cool!",
+          "status": "machine_translated"
         },
         "29": {
           "speaker": "リゼ",
           "original": "とりあえず、具体的な予算については\\nみんなに簡単な見積もりを\\n立ててもらってからになるとして――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "For now, we'll finalize the exact budget\\nonce everyone puts together a rough\\nestimate, so--",
+          "status": "machine_translated"
         },
         "30": {
           "speaker": "リゼ",
           "original": "これで、話し合うことが\\nもうなくなってしまったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Looks like we're already out of things\\nto discuss.",
+          "status": "machine_translated"
         },
         "31": {
           "speaker": "ココア",
           "original": "じゃあ作戦会議はおしまい？\\nみんな、お疲れ様～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then the strategy meeting's over?\\nGood work, everyone!",
+          "status": "machine_translated"
         },
         "32": {
           "speaker": "チノ",
           "original": "お疲れ様でした。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good work, everyone.",
+          "status": "machine_translated"
         },
         "33": {
           "speaker": "千夜",
           "original": "すんなり終わってよかったわね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm glad that went so smoothly.",
+          "status": "machine_translated"
         },
         "34": {
           "speaker": "シャロ",
           "original": "さすがはリゼ先輩の仕切りです！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's Rize-senpai's leadership for you!",
+          "status": "machine_translated"
         },
         "35": {
           "speaker": "リゼ",
           "original": "いや、しかし、こんなにあっさり\\n終わってしまって本当にいいのか？\\n特に議論もなかったし。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait, is it really okay for it to wrap\\nup this easily? We didn't even have to\\ndebate anything.",
+          "status": "machine_translated"
         },
         "36": {
           "speaker": "ココア",
           "original": "それだけ、リゼちゃんが\\nきちんと準備してきたってことじゃないかな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Doesn't that just mean you prepared\\nreally thoroughly, Rize-chan?",
+          "status": "machine_translated"
         },
         "37": {
           "speaker": "リゼ",
           "original": "そ、そうか？\\nまあ、私にかかれば\\nこれくらいのことは雑作もないさ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Y-You think so?\\nWell, something on this level is a piece\\nof cake for me.",
+          "status": "machine_translated"
         },
         "38": {
           "speaker": "ココア",
           "original": "じゃーあー、作戦会議は終わったし、\\nここからはいつも通りのお泊まり会ってことで\\nいいよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Theeen, now that the strategy meeting's\\nover, it's time for our regular sleepover\\nfun, right?",
+          "status": "machine_translated"
         },
         "39": {
           "speaker": "千夜",
           "original": "そういうことなら、せっかくだし怪談でもする？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case, how about we tell some\\nghost stories?",
+          "status": "machine_translated"
         },
         "40": {
           "speaker": "シャロ",
           "original": "なんでそうなるのよ！？\\n怪談するっていうなら、私、もう寝るから！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "How did we jump to that!?\\nIf we're telling ghost stories, I'm going\\nto bed right now!",
+          "status": "machine_translated"
         },
         "41": {
           "speaker": "ココア",
           "original": "寝ちゃだめ！\\n夜はまだこれからだよ！？\\nトランプしようよ、トランプ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No sleeping yet! The night is still\\nyoung! Let's play cards, cards!",
+          "status": "machine_translated"
         },
         "42": {
           "speaker": "チノ",
           "original": "以前、父から勧められたボードゲームもあります。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We also have a board game Father\\nrecommended to me before.",
+          "status": "machine_translated"
         },
         "43": {
           "speaker": "リゼ",
           "original": "よーし！\\nじゃあ、今夜は眠くなるまで遊び倒すか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright!\\nThen let's play till we drop tonight!",
+          "status": "machine_translated"
         },
         "44": {
           "speaker": "ココア＆チノ＆千夜＆シャロ",
           "original": "おー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah!",
+          "status": "machine_translated"
         }
       }
     }

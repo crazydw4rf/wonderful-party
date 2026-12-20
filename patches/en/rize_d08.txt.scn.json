@@ -6,62 +6,62 @@
         "0": {
           "speaker": "リゼ",
           "original": "よいしょっと……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oof, there we go...",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "うん、これで大丈夫だよな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep, this looks good, right?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "（ひとまず準備完了だな。\\n　あとはプレゼントを確認して、と）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Alright, that's step one done.\\nNow to double-check the presents.)",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（これがココア、これがチノ、\\n　シャロがこれで千夜はこっち。\\n　マヤとメグはこれとこれ）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(This one's for Cocoa, this one's for Chino,\\nSharo's is here, and Chiya's is right here.\\nAnd these two are for Maya and Megu.)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "（うん、揃ってるな。\\n　せっかくのプレゼントなんだ、\\n　渡す相手を間違えないように気をつけないと）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Yep, they're all here.\\nI went to all this trouble to get them,\\nso I better not mix up who gets what.)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "（で、これで袋を担げば……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(And now, if I sling the sack\\nover my shoulder...)",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（よしよし、完ぺきなサンタクロースだ！\\n　頑張って衣装を作ったかいがあった）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Heh, look at that--a flawless Santa Claus!\\nAll that hard work sewing this outfit\\nreally paid off.)",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（この格好を見たら、\\n　みんな、どんな反応をするだろう？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I wonder how everyone's going to react\\nwhen they see me dressed like this?)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "（やっぱり驚くか？\\n　そこでさらにプレゼントを渡したりしたら……\\n　どんな顔をしてくれるか楽しみだな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(They'll probably be surprised, right?\\nAnd then when I hand out the presents...\\nI can't wait to see the looks on their faces.)",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "さあ、そろそろ行くか。\\n楽しいクリスマスパーティーの始まりだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Alright, time to head out.\\nLet the fun Christmas party begin!",
+          "status": "machine_translated"
         }
       }
     }

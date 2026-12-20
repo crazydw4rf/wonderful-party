@@ -194,20 +194,20 @@
         "0": {
           "speaker": "リゼ",
           "original": "おいおい、目的が変わってないか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey now, didn't the objective just change?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "ココア",
           "original": "でも、リゼちゃんもお泊まり会、\\n楽しかったよね？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "But you had fun at our sleepovers too,\\nright, Rize-chan?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "ま、まあ、そうだな。\\nお泊まり会が楽しかったことは事実だし……\\nみんなの予定が合うなら、やってもいい。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-Well, yeah. I can't deny that the\\nsleepovers were a lot of fun... If\\neveryone's free, I'm down for it.",
+          "status": "machine_translated"
         }
       }
     },

@@ -4,20 +4,20 @@
     "language_name": "English",
     "dialogues": {
       "total": 17569,
-      "translated": 16133,
+      "translated": 17569,
       "proofread": 2,
-      "machine_translated": 16131,
-      "untranslated": 1436,
-      "percent_translated": 91.83,
+      "machine_translated": 17567,
+      "untranslated": 0,
+      "percent_translated": 100.0,
       "percent_proofread": 0.01
     },
     "choices": {
       "total": 862,
-      "translated": 633
+      "translated": 719
     },
     "prompts": {
       "total": 131,
-      "translated": 87
+      "translated": 102
     },
     "titles": {
       "total": 1014,
@@ -45,26 +45,26 @@
       "other": {
         "total_dialogues": 101,
         "proofread": 0,
-        "mtl": 2,
-        "untranslated": 99
+        "mtl": 101,
+        "untranslated": 0
       },
       "flyer": {
         "total_dialogues": 3659,
         "proofread": 0,
-        "mtl": 3656,
-        "untranslated": 3
+        "mtl": 3659,
+        "untranslated": 0
       },
       "flyerhap": {
         "total_dialogues": 1821,
         "proofread": 0,
-        "mtl": 1818,
-        "untranslated": 3
+        "mtl": 1821,
+        "untranslated": 0
       },
       "main": {
         "total_dialogues": 1053,
         "proofread": 0,
-        "mtl": 1052,
-        "untranslated": 1
+        "mtl": 1053,
+        "untranslated": 0
       },
       "move": {
         "total_dialogues": 1886,
@@ -81,8 +81,8 @@
       "rize": {
         "total_dialogues": 1425,
         "proofread": 0,
-        "mtl": 96,
-        "untranslated": 1329
+        "mtl": 1425,
+        "untranslated": 0
       },
       "syaro": {
         "total_dialogues": 1524,
@@ -99,8 +99,8 @@
       "visit": {
         "total_dialogues": 1018,
         "proofread": 0,
-        "mtl": 1017,
-        "untranslated": 1
+        "mtl": 1018,
+        "untranslated": 0
       }
     }
   },

@@ -6,158 +6,158 @@
         "0": {
           "speaker": "ココア",
           "original": "ふう～。\\n今日もよく働いたねぇ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Phewww.\\nWe really worked hard today, huh?",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "チノ",
           "original": "お客さんも途切れましたし、\\n今日はこれで閉店にしましょう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The rush has died down, so let's close up\\nfor the day.",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "リゼ",
           "original": "あ、ああ、そうだな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "O-Oh, right. Good idea.",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（しまった、タイミングをうかがっているうちに\\n　こんな時間に……！\\n　今日中に欲しい物を聞き出すつもりだったのに）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Crap! I waited so long for an opening\\nthat it's already this late...!\\nI meant to find out what they want today!)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "リゼ",
           "original": "（いや、まだ時間はある。\\n　店を片付けてるあいだに話を聞いて――）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(No, I still have time.\\nWhile we're cleaning up the shop, I can\\nask them--)",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "マヤ",
           "original": "やっほー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yoo-hoo!",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "メグ",
           "original": "お邪魔しまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Excuse us!",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "マヤちゃん、それにメグちゃん？\\nどうしたの？　もうお店は終わりの時間だよ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Maya-chan and Megu-chan?\\nWhat's up? We're already closing for the\\nday, you know.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "あっ！？\\nまさかバーに来たの？\\nだめだよ、子どもがバーなんて！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Wait!?\\nDon't tell me you came for the bar!?\\nNo way! Kids aren't allowed at a bar!",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "マヤ",
           "original": "あはは！\\nそんなわけないじゃん。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ahaha!\\nOf course not!",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "メグ",
           "original": "私たち、今日はチノちゃんのところに\\nお泊まりに来たんだよ～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "We're actually having a sleepover at\\nChino-chan's place tonight!",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "ココア",
           "original": "そうだったの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, really?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "チノ",
           "original": "すみません。\\n急に決まったことだったので、\\nなかなか話すタイミングがなくて。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm sorry.\\nIt was decided kind of last-minute, so I\\ndidn't get a chance to tell you.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "そんな、謝ることなんてないよ。\\nびっくりしただけだから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "No need to apologize at all!\\nI was just surprised, that's all.",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "ココア",
           "original": "でも、そういうことなら\\nチノちゃんはもう上がっていいよ？\\n片付けは私たちがやっておくから。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "In that case, you can head on upstairs,\\nChino-chan! We'll take care of cleaning\\nup down here.",
+          "status": "machine_translated"
         },
         "15": {
           "speaker": "ココア",
           "original": "ね、リゼちゃん？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Right, Rize-chan?",
+          "status": "machine_translated"
         },
         "16": {
           "speaker": "リゼ",
           "original": "ああ、それくらいのことならまかせておけ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, leave something like that to us.",
+          "status": "machine_translated"
         },
         "17": {
           "speaker": "チノ",
           "original": "ありがとうございます。\\nでは、おまかせします。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Thank you very much.\\nI'll leave it to you two, then.",
+          "status": "machine_translated"
         },
         "18": {
           "speaker": "マヤ",
           "original": "じゃあな！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "See ya!",
+          "status": "machine_translated"
         },
         "19": {
           "speaker": "メグ",
           "original": "失礼しまーす。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Good night!",
+          "status": "machine_translated"
         },
         "20": {
           "speaker": "ココア",
           "original": "いいな～、お泊まり会かぁ。\\n私もまたやりたいな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aww, a sleepover sounds so nice!\\nI wanna have one again too.",
+          "status": "machine_translated"
         },
         "21": {
           "speaker": "リゼ",
           "original": "なら、ココアも加わったらどうだ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Why don't you join them, then?",
+          "status": "machine_translated"
         },
         "22": {
           "speaker": "ココア",
           "original": "あ、そっか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, good idea!",
+          "status": "machine_translated"
         },
         "23": {
           "speaker": "リゼ",
           "original": "いや、冗談だぞ？\\n邪魔したら悪いだろ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, I was joking!\\nDon't go crashing their sleepover.",
+          "status": "machine_translated"
         },
         "24": {
           "speaker": "リゼ",
           "original": "（……ん？\\n　もしかして、これはチャンスなんじゃないか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(...Wait.\\nIsn't this actually a golden opportunity?)",
+          "status": "machine_translated"
         },
         "25": {
           "speaker": "リゼ",
           "original": "（店の片づけをしながら\\n　たわいない世間話をしてるこの流れなら、\\n　怪しまれることもないはず！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(If I work it into casual small talk\\nwhile we're cleaning up the cafe,\\nshe shouldn't suspect a thing!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -165,24 +165,24 @@
       "select_prompt": {
         "speaker": "リゼ",
         "original": "（店の片づけをしながら\\n　たわいない世間話をしてるこの流れなら、\\n　怪しまれることもないはず！）",
-        "translation": "",
-        "status": "untranslated"
+        "translation": "(If I work it into casual small talk\\nwhile we're cleaning up the cafe,\\nshe shouldn't suspect a thing!)",
+        "status": "machine_translated"
       },
       "choices": {
         "*sel_0101": {
           "original": "（まずは世間話を引き延ばそう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(First, let's drag out the small talk.)",
+          "status": "machine_translated"
         },
         "*sel_0102": {
           "original": "（よし、さっそく聞き出すぞ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(All right, let's ask her right away!)",
+          "status": "machine_translated"
         },
         "*sel_0103": {
           "original": "（さりげなく話を変えよう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Let's steer the topic subtly.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -191,86 +191,86 @@
         "0": {
           "speaker": "リゼ",
           "original": "（まずは世間話を引き延ばそう。\\n　もっと自然な感じにしないとな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(First, let's drag out the small talk.\\nI need to keep this feeling natural.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "きょ、今日はいい天気だったな！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "W-We sure had nice weather today, huh!",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "うん、そうだねぇ。\\n明日はどうだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah, we sure did!\\nI wonder what tomorrow's gonna be like?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "確か予報は晴れだったな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "The forecast said sunny, if I remember\\nright.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "そっか～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "…………。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": ".........",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（ここからどうやって\\n　欲しい物の話に持っていけばいいんだ？\\n　何か、さりげない切り口は……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(How do I pivot from here to asking what\\nshe wants? There has to be a smooth way\\nto bring it up...)",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（だめだ！\\n　どうやって話を変えたらいいか思いつかない！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(No good!\\nI can't think of a single way to change\\nthe subject!)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "冬だと晴れてても寒いよね。\\n新しいマフラー、買おうかな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Even when it's sunny, winter is still so\\ncold, huh? Maybe I should buy a new\\nscarf.",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "え！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh!?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ココア",
           "original": "ん？　どうかした？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? What's wrong?",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "いや、その、ココアはマフラーが欲しいのか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, uh... You want a scarf, Cocoa?",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "ココア",
           "original": "うん、今使ってるのもいいけど、\\n温かくてかわいいのがあったら\\n買いたいなぁって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yeah! The one I have now is fine, but if\\nI find a really warm, cute one, I'd love\\nto get it.",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "そ、そうか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I see!",
+          "status": "machine_translated"
         }
       }
     },
@@ -279,8 +279,8 @@
         "0": {
           "speaker": "リゼ",
           "original": "（よーし、結果オーライだ。\\n　見事に欲しい物を聞き出すことができたぞ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(All right, all's well that ends well!\\nI successfully extracted what she wants!)",
+          "status": "machine_translated"
         }
       }
     },
@@ -289,86 +289,86 @@
         "0": {
           "speaker": "リゼ",
           "original": "（よし、さっそく聞き出すぞ！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(All right, let's ask her right away!)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "なあココア。\\n最近、欲しいと思ってる物は何かないか？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Cocoa.\\nIs there anything you've been wanting\\nlately?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "え？　欲しいもの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Something I want?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "（し、しまった！\\n　さりげなく尋ねるつもりだったのに、\\n　思いきりストレートに聞いてしまった！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(C-Crap!\\nI meant to ask casually, and instead I\\njust blurted it right out!?)",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "あ、それってもしかして、\\nクリスマスプレゼントに欲しい物ってこと？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, wait--do you mean what I want for a\\nChristmas present?",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "いいい、いや！\\nだ、だ、断じてそういうわけじゃないぞ！\\nごく普通の一般論とでも言うかだな！？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "N-N-No!\\nA-A-Absolutely not!\\nI just meant purely in general, you know!?",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（って、ますます怪しまれるじゃないか！\\n　何をやってるんだ私は、\\n　これでは極秘任務が……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That just makes me look even more\\nsuspicious! What am I doing?\\nMy top-secret mission is gonna--)",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "ココア",
           "original": "欲しい物……。\\n最近寒いし、新しいマフラーが欲しいなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Something I want...\\nIt's been getting really cold lately, so\\nI'd love a new scarf!",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "リゼ",
           "original": "え？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh?",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "ん？　なに？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm? What?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "いや……マフラーが欲しいのか。\\nそ、そうか。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Nothing... You want a scarf, huh.\\nI-I see.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "（もしかして、今のがリサーチだと\\n　気づかれてないのか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wait... did she seriously not realize\\nI was fishing for intel just now?)",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "（さすがはココアだな。\\n　誤魔化そうとした私の言葉を\\n　疑いもしないなんて……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Leave it to Cocoa.\\nShe didn't even question my terrible\\nattempt to cover it up...)",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "リゼ",
           "original": "（なんだか悪い気がするが、なんにせよ助かった。\\n　おまけに欲しい物まで聞くことができたし）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I feel kinda bad, but either way, that\\nsaved my skin. Plus I got to find out\\nwhat she wants.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -377,74 +377,74 @@
         "0": {
           "speaker": "リゼ",
           "original": "（さりげなく話を変えよう）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Let's steer the topic subtly.)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "なあココア、例えばの話なんだが、\\n食べ物と服のどちらかがもらえるとしたら\\nどっちがいい？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hey, Cocoa, hypothetically speaking...\\nIf someone gave you either food or\\nclothes, which would you pick?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "え？　うーん……\\nお腹は減ってるけど、もうすぐ晩ご飯だから、\\nもらえるとしたら服かな？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Hmm...\\nI'm hungry, sure, but dinner's soon, so\\nif it's a gift, maybe clothes?",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "じゃあ、服と本だったら？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Then what about clothes or books?",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "ううーん、難しい選択だね。\\n……服かなぁ。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Ooh, tough choice!\\n...Probably clothes.",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "なるほど、なら次は――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I see. Then next--",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "ココア",
           "original": "何だかよくわかんないけど、\\n欲しい物の話をしてるの？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I'm not really sure what's going on, but\\nare we talking about things I want?",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "（なっ！？\\n　しまった、質問が露骨すぎてバレたか！？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wha--!?\\nCrap, were my questions too obvious?!\\nDid she figure me out!?)",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "この例え話が欲しい物のことなんだったら、\\n今はマフラーかな～。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "If this hypothetical is about what I\\nwant right now, then probably a scarf!",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "リゼ",
           "original": "……マフラー？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...A scarf?",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "ココア",
           "original": "うん。\\n最近、すっかり寒くなっちゃったからね。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Yep!\\nIt's gotten super chilly lately, after\\nall.",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "そ、そうか！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "I-I see!",
+          "status": "machine_translated"
         }
       }
     },
@@ -453,14 +453,14 @@
         "0": {
           "speaker": "リゼ",
           "original": "（もしかして、私の意図に気づいていないのか？\\n　例え話だと言ったからか？）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Wait, she didn't catch on to my real\\nintentions? Just because I called it a\\nhypothetical?)",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "（さすがココアと言うべきか……。\\n　まあ、なんにせよ、ココアが欲しいのは\\n　マフラーということか）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(That's Cocoa for you, I guess...\\nWell, either way, now I know Cocoa wants\\na scarf.)",
+          "status": "machine_translated"
         }
       }
     },
@@ -469,92 +469,92 @@
         "0": {
           "speaker": "ココア",
           "original": "……あっ！　そうだ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "...Oh! I know!",
+          "status": "machine_translated"
         },
         "1": {
           "speaker": "リゼ",
           "original": "ん？\\nせっかく片付けたのに\\nまたカップを出したりして、どうした？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Hm?\\nWe just finished putting those away.\\nWhy are you taking cups back out?",
+          "status": "machine_translated"
         },
         "2": {
           "speaker": "ココア",
           "original": "外は寒かったと思うし、\\nマヤちゃんとメグちゃんに\\n温かい飲み物を持っていってあげようかなって。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "It must've been cold outside, so I\\nthought I'd bring Maya-chan and Megu-chan\\nsomething warm to drink!",
+          "status": "machine_translated"
         },
         "3": {
           "speaker": "リゼ",
           "original": "ああ、なるほど。\\nココアは気が利くな。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Oh, good thinking.\\nThat's very considerate of you, Cocoa.",
+          "status": "machine_translated"
         },
         "4": {
           "speaker": "ココア",
           "original": "まあ、かわいい妹たちのことですからね！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Well, of course! Anything for my adorable\\nlittle sisters!",
+          "status": "machine_translated"
         },
         "5": {
           "speaker": "リゼ",
           "original": "（差し入れか……）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Bringing them refreshments, huh...)",
+          "status": "machine_translated"
         },
         "6": {
           "speaker": "リゼ",
           "original": "（まだチノからは何も聞けてないし、\\n　マヤもメグもパーティーに来るんだ。\\n　欲しい物を聞いておくべきだな）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(I still haven't asked Chino anything,\\nand Maya and Megu are coming to the party\\ntoo. I should find out what they want.)",
+          "status": "machine_translated"
         },
         "7": {
           "speaker": "リゼ",
           "original": "よし！　差し入れには私が行こう。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "All right! I'll take the drinks up to\\nthem.",
+          "status": "machine_translated"
         },
         "8": {
           "speaker": "ココア",
           "original": "え？　なんで――",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Huh? Why--",
+          "status": "machine_translated"
         },
         "9": {
           "speaker": "ココア",
           "original": "ああっ！\\nリゼちゃん、妹たちの感謝を独占する気なの！？\\nそうはさせないよ～！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Aha!\\nAre you trying to hog all my little\\nsisters' gratitude, Rize-chan?! No way!",
+          "status": "machine_translated"
         },
         "10": {
           "speaker": "リゼ",
           "original": "そうじゃない！\\nええとだな……。",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "That's not it!\\nUh, let's see...",
+          "status": "machine_translated"
         },
         "11": {
           "speaker": "リゼ",
           "original": "ほ、ほら！\\n帰る前に声をかけるついでにさ。\\nココアは、あとでいくらでも話せるだろ？",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "C-Come on! I can say bye to them before\\nI head home, right? You live here, so you\\ncan talk to them anytime!",
+          "status": "machine_translated"
         },
         "12": {
           "speaker": "リゼ",
           "original": "そういうわけだから、私にまかせておけ！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "So just leave this to me!",
+          "status": "machine_translated"
         },
         "13": {
           "speaker": "ココア",
           "original": "えええ～！\\nリゼちゃん、ずるいー！",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "Whaaaat?!\\nNo faaair, Rize-chan!",
+          "status": "machine_translated"
         },
         "14": {
           "speaker": "リゼ",
           "original": "（すまない、ココア。\\n　これもクリスマスプレゼントの\\n　ためなんだ……！）",
-          "translation": "",
-          "status": "untranslated"
+          "translation": "(Sorry, Cocoa.\\nThis is all for the Christmas\\npresents...!)",
+          "status": "machine_translated"
         }
       }
     }
